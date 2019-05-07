@@ -9,10 +9,14 @@
 
 **[EXAMPLES](Examples)**  
 
-**INTEGRATION**  
+**CONFIGURATION**  
     &nbsp;&nbsp;&nbsp;&nbsp;[APLConfiguration](SubclassingAPLConfiguration)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Export compliance](SecurityExportCompliance)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Advanced configuration](AdvancedConfiguration)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Additional functions](AdditionalFunctions)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Display overridden config](OverriddenConfiguration)  
+
+**SECURITY**
+    &nbsp;&nbsp;&nbsp;&nbsp;[Export compliance](SecurityExportCompliance)  
+
+**TESTING**
     &nbsp;&nbsp;&nbsp;&nbsp;[Automation testing](AutomationTestingConfiguration)  

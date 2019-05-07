@@ -48,7 +48,7 @@ The Appfigurate Simulator app in this repository cannot be installed onto iOS de
 
 ## Integrate Appfigurate library
 
-Use the following Quick Start Guides to integrate the Appfigurate Library into your app using [CocoaPods](./QuickStartGuide_CocoaPods.md), [Carthage](./QuickStartGuide_Carthage.md) or [manually](./QuickStartGuide_Manual.md).
+Use the following Quick Start Guides to integrate the Appfigurate Library into your app using [CocoaPods](./QuickStartGuide_CocoaPods), [Carthage](./QuickStartGuide_Carthage) or [manually](./QuickStartGuide_Manual).
 
 ## Further documentation
 

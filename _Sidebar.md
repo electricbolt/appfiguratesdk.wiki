@@ -8,6 +8,11 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[manually](QuickStartGuide_Manual) 
 
 **[EXAMPLES](Examples)**  
+    &nbsp;&nbsp;&nbsp;&nbsp;[AppfigurateExample](Examples_AppfigurateExample)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[SwiftExample](Examples_SwiftExample)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[ActionExample Extension](Examples_ActionExampleExtension)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[WatchExample](Examples_WatchExample)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[WatchExample Intent Extension](Examples_WatchExampleIntentExtension)  
 
 **CONFIGURATION**  
     &nbsp;&nbsp;&nbsp;&nbsp;[APLConfiguration](SubclassingAPLConfiguration)  

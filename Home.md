@@ -19,18 +19,18 @@ Appfigurate is a suite of tools for iOS and watchOS developers and testers, that
 
 Feature                                 | Appfigurate Simulator | Appfigurate App Store
 --------------------------------------- | --------------------- | ---------------------
-Compatible with Xcode 10.1+ | ![Tick](/Images/greentick.png) | ![Tick](/Images/greentick.png)
-Configure iOS 8.0+ apps | ![Tick](/Images/greentick.png) | ![Tick](/Images/greentick.png)
-Configure iOS 8.0+ app extensions | ![Tick](/Images/greentick.png) | ![Tick](/Images/greentick.png)
-Configure watchOS 2.0+ app extensions | ![Tick](/Images/greentick.png) | ![Tick](/Images/greentick.png)
-Configure watchOS 3.0+ app intent extensions | ![Tick](/Images/greentick.png) | ![Tick](/Images/greentick.png)
-Configure iOS UI automation tests | ![Tick](/Images/greentick.png) | ![Tick](/Images/greentick.png)
-Supports iPad multitasking | ![Tick](/Images/greentick.png) | ![Tick](/Images/greentick.png)
-Apply configuration locally | ![Tick](/Images/greentick.png) | ![Tick](/Images/greentick.png)
-Apply configuration remotely (via SMS/Email) |  | ![Tick](/Images/greentick.png)
-Your apps metadata shared across all Simulators | ![Tick](/Images/greentick.png) |
-Your apps metadata securely stored on each Device |  | ![Tick](/Images/greentick.png)
-Unlock Appfigurate with PIN/TouchID/FaceID |   | ![Tick](/Images/greentick.png)
+Compatible with Xcode 10.1+ | ![Tick](./Images/greentick.png) | ![Tick](./Images/greentick.png)
+Configure iOS 8.0+ apps | ![Tick](./Images/greentick.png) | ![Tick](./Images/greentick.png)
+Configure iOS 8.0+ app extensions | ![Tick](./Images/greentick.png) | ![Tick](./Images/greentick.png)
+Configure watchOS 2.0+ app extensions | ![Tick](./Images/greentick.png) | ![Tick](./Images/greentick.png)
+Configure watchOS 3.0+ app intent extensions | ![Tick](./Images/greentick.png) | ![Tick](./Images/greentick.png)
+Configure iOS UI automation tests | ![Tick](./Images/greentick.png) | ![Tick](./Images/greentick.png)
+Supports iPad multitasking | ![Tick](./Images/greentick.png) | ![Tick](./Images/greentick.png)
+Apply configuration locally | ![Tick](./Images/greentick.png) | ![Tick](./Images/greentick.png)
+Apply configuration remotely (via SMS/Email) |  | ![Tick](./Images/greentick.png)
+Your apps metadata shared across all Simulators | ![Tick](./Images/greentick.png) |
+Your apps metadata securely stored on each Device |  | ![Tick](./Images/greentick.png)
+Unlock Appfigurate with PIN/TouchID/FaceID |   | ![Tick](./Images/greentick.png)
 
 ## Installing Appfigurate app
 
@@ -41,7 +41,7 @@ Clone the Appfigurate repository using the terminal command:
 ### Simulator build
 To install the Appfigurate Simulator app into your iOS Simulator, open `AppfigurateWorkspace.xcworkspace` in Xcode 10.1 or above, ensure `Appfigurate` is selected in the Scheme popup, choose your Simulator device e.g. `iPhone SE` and run.
 
-![AppfigurateScheme](/Images/AppfigurateScheme.png)
+![AppfigurateScheme](./Images/AppfigurateScheme.png)
 
 ### Device build
 The Appfigurate Simulator app in this repository cannot be installed onto iOS devices. You should install the iOS device build from the [App Store](https://itunes.apple.com/us/app/appfigurate/id1332575368?ls=1&mt=8) instead.

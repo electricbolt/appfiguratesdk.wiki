@@ -22,6 +22,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[double](SubclassingAPLConfiguration_double)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NSString](SubclassingAPLConfiguration_plain_NSString)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[encrypted NSString](SubclassingAPLConfiguration_encrypted_NSString)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[String Encryption Utility](StringEncryptionUtility)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Advanced configuration](AdvancedConfiguration)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Additional functions](AdditionalFunctions)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Display overridden config](OverriddenConfiguration)  

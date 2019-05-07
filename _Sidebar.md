@@ -1,13 +1,16 @@
-[Home](./Home)
-  [CocoaPods](./QuickStartGuide_CocoaPods)
-  [Carthage](./QuickStartGuide_Carthage)
-  [manually](./QuickStartGuide_Manual).
+## Appfigurate Documentation
 
-[Examples](./Examples)
+**[HOME](Home)**
+&nbsp;&nbsp;&nbsp;&nbsp;[CocoaPods](QuickStartGuide_CocoaPods)
+&nbsp;&nbsp;&nbsp;&nbsp;[Carthage](QuickStartGuide_Carthage)
+&nbsp;&nbsp;&nbsp;&nbsp;[manually](QuickStartGuide_Manual).
 
-[Subclassing APLConfiguration](./SubclassingAPLConfiguration)
-[Security and export compliance](./SecurityExportCompliance)
-[Advanced configuration](./AdvancedConfiguration)
-[Additional library functions](./AdditionalFunctions)
-[Displaying overridden configuration](./OverriddenConfiguration)
-[Automation testing configuration](./AutomationTestingConfiguration)
+**[EXAMPLES](Examples)**
+
+**INTEGRATION**
+&nbsp;&nbsp;&nbsp;&nbsp;[Subclassing APLConfiguration](SubclassingAPLConfiguration)
+&nbsp;&nbsp;&nbsp;&nbsp;[Security and export compliance](SecurityExportCompliance)
+&nbsp;&nbsp;&nbsp;&nbsp;[Advanced configuration](AdvancedConfiguration)
+&nbsp;&nbsp;&nbsp;&nbsp;[Additional library functions](AdditionalFunctions)
+&nbsp;&nbsp;&nbsp;&nbsp;[Displaying overridden configuration](OverriddenConfiguration)
+&nbsp;&nbsp;&nbsp;&nbsp;[Automation testing configuration](AutomationTestingConfiguration)

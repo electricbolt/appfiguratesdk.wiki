@@ -15,8 +15,8 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[Additional functions](AdditionalFunctions)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Display overridden config](OverriddenConfiguration)  
 
-**SECURITY**
+**SECURITY**  
     &nbsp;&nbsp;&nbsp;&nbsp;[Export compliance](SecurityExportCompliance)  
 
-**TESTING**
+**TESTING**  
     &nbsp;&nbsp;&nbsp;&nbsp;[Automation testing](AutomationTestingConfiguration)  

@@ -10,9 +10,9 @@
 **[EXAMPLES](Examples)**  
 
 **INTEGRATION**  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Subclassing APLConfiguration](SubclassingAPLConfiguration)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Security and export compliance](SecurityExportCompliance)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[APLConfiguration](SubclassingAPLConfiguration)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Export compliance](SecurityExportCompliance)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Advanced configuration](AdvancedConfiguration)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Additional library functions](AdditionalFunctions)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Displaying overridden configuration](OverriddenConfiguration)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Automation testing configuration](AutomationTestingConfiguration)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Additional functions](AdditionalFunctions)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Display overridden config](OverriddenConfiguration)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Automation testing](AutomationTestingConfiguration)  

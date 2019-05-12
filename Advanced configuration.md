@@ -60,7 +60,7 @@ iOS app extensions don't have any additional startup requirements.
 
 Appfigurate performs method swizzling on `WKExtensionDelegate` to automatically invoke `APLApplicationDidFinishLaunching()`. Developers who prefer not to use swizzling must do the following:
 
-- Add the Boolean `APLInstallDelegateMethods=NO` in your extension's `Info.plist` file.
+- Add the Boolean [APLInstallDelegateMethods](#aplinstalldelegatemethods-optional)=NO in your extension's `Info.plist` file.
 - Call `APLApplicationDidFinishLaunching()` in your extension delegate's
   `applicationDidFinishLaunching` method.
   
@@ -135,7 +135,7 @@ To enable debug logging in the Appfigurate library early on, add the `APLLogging
 
 The default value of `APLLogging` is false. You should not need to enable this to true unless you are having trouble integrating the library. It is best practice not to ship an app with this key set to true.
 
-You can also call `APLSetLogging()` method to achieve the same result in code.
+You can also call [APLSetLogging()](Additional_functions#aplsetlogging-function) function to achieve the same result in code.
 
 #### APLKeychainAccessibility (optional)
 

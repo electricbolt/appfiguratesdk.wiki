@@ -48,20 +48,20 @@ The Appfigurate Simulator app in this repository cannot be installed onto iOS de
 
 ## Integrate Appfigurate library
 
-Use the following Quick Start Guides to integrate the Appfigurate Library into your app using [CocoaPods](./QuickStartGuide_CocoaPods.md), [Carthage](./QuickStartGuide_Carthage.md) or [manually](./QuickStartGuide_Manual.md).
+Use the following Quick Start Guides to integrate the Appfigurate Library into your app using [CocoaPods](./QuickStartGuide_CocoaPods), [Carthage](./QuickStartGuide_Carthage) or [manually](./QuickStartGuide_Manual).
 
 ## Further documentation
 
-[Examples](./Examples.md) - examples included in SDK.
+[Examples](./Examples) - examples included in SDK.
 
-[Subclassing APLConfiguration](./SubclassingAPLConfiguration.md) - methods to override in your APLConfiguration subclass.
+[Subclassing APLConfiguration](./SubclassingAPLConfiguration) - methods to override in your APLConfiguration subclass.
 
-[Security and export compliance](./SecurityExportCompliance.md) - best practices.
+[Security and export compliance](./SecurityExportCompliance) - best practices.
 
-[Advanced configuration](./AdvancedConfiguration.md) - Info.plist options and app startup.
+[Advanced configuration](./AdvancedConfiguration) - Info.plist options and app startup.
 
-[Additional library functions](./AdditionalFunctions.md) - listening for configuration changes.
+[Additional library functions](./AdditionalFunctions) - listening for configuration changes.
 
-[Displaying overridden configuration](./OverriddenConfiguration.md) - in your iOS app.
+[Displaying overridden configuration](./OverriddenConfiguration) - in your iOS app.
 
-[Automation testing configuration](./AutomationTestingConfiguration.md) - how to setup.
+[Automation testing configuration](./AutomationTestingConfiguration) - how to setup.

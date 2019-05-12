@@ -15,17 +15,17 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[WatchExample Intent Extension](WatchExample_Intent_Extension)  
 
 **CONFIGURATION**  
-    &nbsp;&nbsp;&nbsp;&nbsp;[APLConfiguration](SubclassingAPLConfiguration)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[APLConfiguration](Subclassing_APLConfiguration)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[BOOL](Subclassing_APLConfiguration_BOOL)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NSInteger](Subclassing_APLConfiguration_NSInteger)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[float](Subclassing_APLConfiguration_float)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[double](Subclassing_APLConfiguration_double)  
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NSString](Subclassing_APLConfiguration_plain_NSString)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[plain NSString](Subclassing_APLConfiguration_plain_NSString)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[encrypted NSString](Subclassing_APLConfiguration_encrypted_NSString)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[StringEncryption utility](StringEncryption_utility)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Advanced configuration](Advanced_configuration)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Additional functions](Additional_functions)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Display overridden config](Displaying_overrriden_configuration)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Display overridden config](Displaying_overridden_configuration)  
 
 **SECURITY**  
     &nbsp;&nbsp;&nbsp;&nbsp;[Export compliance](Security_and_export_compliance)  

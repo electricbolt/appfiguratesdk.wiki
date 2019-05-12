@@ -52,7 +52,7 @@ Use the following Quick Start Guides to integrate the Appfigurate Library into y
 
 [Examples](Examples) - examples included in SDK.
 
-[Subclassing APLConfiguration](SubclassingAPLConfiguration) - methods to override in your APLConfiguration subclass.
+[Subclassing APLConfiguration](Subclassing_APLConfiguration) - methods to override in your APLConfiguration subclass.
 
 [Security and export compliance](Security_and_export_compliance) - best practices.
 

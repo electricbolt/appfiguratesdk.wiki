@@ -1,5 +1,3 @@
-# Advanced configuration
-
 ## Application startup
 
 ### iOS apps

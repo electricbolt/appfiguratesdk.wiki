@@ -7,7 +7,7 @@ For Appfigurate to be able to configure app extensions the following must be obs
 * `APLConfiguration` subclass must be shared between watchOS app extension and watchOS intent extension.
 * Since the configuration is stored in the keychain, the keychain must be shared between the watchOS app extension and intent extension
 
-For more information on keychain sharing and associated `Info.plist` attributes, see [Advanced Configuration](AdvancedConfiguration).
+For more information on keychain sharing and associated `Info.plist` attributes, see [Advanced configuration](Advanced configuration).
 
 #### Setup
 

@@ -1,5 +1,3 @@
-## ActionExample Extension
-
 This example demonstrates configuring an iOS app extension. This specific example is an Action extension, but any iOS app extension type can be configured. 
 
 For Appfigurate to be able to configure app extensions the following must be observed:
@@ -7,11 +5,11 @@ For Appfigurate to be able to configure app extensions the following must be obs
 * `APLConfiguration` subclass must be shared between the iOS app and app extension.
 * Since the configuration is stored in the keychain, the keychain must be shared between the iOS app and app extension.
 
-For more information on keychain sharing and associated `Info.plist` attributes, see [Advanced Configuration](AdvancedConfiguration).
+For more information on keychain sharing and associated `Info.plist` attributes, see [Advanced Configuration](Advanced configuration).
 
 #### Setup
 
-Assuming you've followed the [AppfigurateExample](Examples_AppfigurateExample) instructions, testing the Action extension is easy.
+Assuming you've followed the [AppfigurateExample](AppfigurateExample) instructions, testing the Action extension is easy.
 
 * Select `ActionExample Extension (iOS)` in Xcode scheme. Tap run.
 * Xcode will prompt you with the following:

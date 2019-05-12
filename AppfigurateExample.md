@@ -1,7 +1,7 @@
 ## AppfigurateExample
 
 Demonstrates all possible variations of the configuration property types: `BOOL`, `String`, `NSInteger`, `float`, `double`.
-This example is written in Objective-C and generates an iOS app. For a Swift language version see [SwiftExample](Examples_SwiftExample).
+This example is written in Objective-C and generates an iOS app. For a Swift language version see [SwiftExample](SwiftExample).
 
 #### Setup
 
@@ -45,7 +45,7 @@ We are now ready to apply the updated configuration to the AppfigurateExample ap
 ![AppfigurateExample screen](./Images/iOSExampleStep3.png)
 
 * The configuration is persisted to the keychain, and will reset to defaults after 7 days.
-* The `APLConfigurationLabel` on the left hand side of the view controller is optional. For more information see [displaying overridden configuration](OverriddenConfiguration).
+* The `APLConfigurationLabel` on the left hand side of the view controller is optional. For more information see [displaying overridden configuration](Displaying overridden configuration).
 
 #### Resetting configuration
 

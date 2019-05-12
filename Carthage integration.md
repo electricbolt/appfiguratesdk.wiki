@@ -1,8 +1,4 @@
-# Appfigurate Library - Quick Start Guide
-
-## Installing the library into your own app using CocoaPods
-
-The Appfigurate library can be embedded into your own app in 4 easy steps. In this guide, replace any references to `quickstart` with your own apps project name or target name (as appropriate).
+The Appfigurate library can be embedded into your own app in 6 easy steps. In this guide, replace any references to `quickstart` with your own apps project name or target name (as appropriate).
 
 ### Step 1: Run Appfigurate Simulator
 
@@ -34,17 +30,50 @@ In your apps `Info.plist` file (right click, Open As->Source Code). Insert the `
 ```
 If you already have an existing `CFBundleURLTypes` array in your `Info.plist` file, then insert just the `<dict> ... </dict>` portion.
 
-### Step 3: Adjust Cocoapods Podfile
+### Step 3: Adjust Cartfile
 
-* Add the following to your apps Podfile:
+* Add the following to your apps Cartfile:
 
 ```
-pod 'AppfigurateLibrary'
+github "electricbolt/appfiguratesdk"
 ```
 
-* Run either the `pod install` or `pod update` from the terminal to download and build the AppfigurateLibrary pod.
+* Run the `carthage update` from the terminal to download the appfiguratesdk repository into your apps `Carthage/Checkouts` directory.
+* Note that Carthage will output the following error:
 
-### Step 4: Create APLConfiguration subclass
+```
+*** Skipped building appfiguratesdk due to the error:
+Dependency "appfiguratesdk" has no shared framework schemes
+
+If you believe this to be an error, please file an issue with the maintainers at https://github.com/electricbolt/appfiguratesdk/issues/new
+```
+
+You can ignore this error as we will be using the `Carthage/Checkouts` directory in the next step (instead of the `Carthage/Build`).
+
+### Step 4: Add libAppfigurateLibrary.a
+
+![Quick Start Configuration](./Images/QuickStartLinkLibrary.png)
+
+* Select your project `Quickstart` in the project navigator.
+* Select your target `Quickstart` in the project/targets pane.
+* Select `Build Phases` tab
+* Expand section `Link Binary with Libraries`.
+* Tap `+` button
+* On the `Choose frameworks and libaries to add` dialog, tap the `Add Other...` button.
+* Navigate to the `Carthage/Checkouts/Appfigurate/AppfigurateLibrary/` directory and select libAppfigurateLibrary.a
+
+![Quick Start Configuration](./Images/QuickStartLinkedLibrary.png)
+
+### Step 5: Apply Search Paths
+
+* Select `Build Settings` tab
+* Scroll down to `Search Paths` section
+* Add the relative path to the Appfigurate repository to the `Header Search Paths`. e.g. `../Carthage/Checkouts/Appfigurate/AppfigurateLibrary`.
+* Add the relative path to the Appfigurate repository to the `Library Search Paths`.
+
+![Quick Start Configuration](./Images/QuickStartSearchPath.png)
+
+### Step 6: Create APLConfiguration subclass
 
 > Objective-C
 

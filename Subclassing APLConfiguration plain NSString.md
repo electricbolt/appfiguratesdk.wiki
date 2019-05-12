@@ -1,5 +1,3 @@
-# Subclassing APLConfiguration - plain NSString
-
 The default value of a `NSString` is nil. You can change the default value of the property by assigning a new value in an overridden `reset` method.
 
 `@property(strong) NSString propertyName;`

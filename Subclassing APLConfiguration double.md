@@ -1,5 +1,3 @@
-# Subclassing APLConfiguration - double
-
 `double` is an 8 byte floating point type with an approximate range of 2.3E-308 to 1.7E+308. The default value of a `double` is 0.0. You can change the default value of the property by assigning a new value in an overridden `reset` method.
 
 `@property(assign) double propertyName;`

@@ -1,5 +1,3 @@
-# Subclassing APLConfiguration - NSInteger
-
 `NSInteger` is platform dependent, 32-bit signed values on 32-bit CPUs and 64-bit signed values on 64-bit CPUs. The default value of a `NSInteger` is 0. You can change the default value of the property by assigning a new value in an overridden `reset` method.
 
 `@property(assign) NSInteger propertyName;`

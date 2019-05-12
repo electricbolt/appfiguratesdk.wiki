@@ -1,5 +1,3 @@
-# Subclassing APLConfiguration - BOOL
-
 `BOOL` properties must be either `YES` or `NO`. The default value of a `BOOL` property is `NO`. You can change the default value of the property by assigning a new value in an overridden `reset` method.
 
 `BOOL` properties should be declared in your `APLConfiguration` subclass header file as follows:

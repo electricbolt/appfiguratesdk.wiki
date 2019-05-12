@@ -1,5 +1,3 @@
-# Subclassing APLConfiguration - float
-
 `float` is a 4 byte floating point type with an approximate range of 1.2E-38 to 3.4E+38. The default value of a `float` is 0.0. You can change the default value of the property by assigning a new value in an overridden `reset` method.
 
 `@property(assign) float propertyName;`

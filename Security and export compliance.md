@@ -1,4 +1,3 @@
-
 ## Export compliance for your apps
 
 libAppfigurateLibrary.a and libAppfigurateWatchLibrary.a (that you integrate into your apps) do not include or use any cryptographic routines as stated in Category 5 Part 2 of the U.S. Encryption and Export Administration Regulations (EAR).

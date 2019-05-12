@@ -1,5 +1,3 @@
-# Examples
-
 The following examples are included in the `AppfigurateExample/` directory of the SDK.
 
 * [AppfigurateExample](AppfigurateExample) - iOS app (ObjC)

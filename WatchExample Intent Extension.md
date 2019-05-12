@@ -1,5 +1,3 @@
-## WatchExample Intent Extension
-
 This example is written in Objective-C and requires watchOS 3. 
 
 For Appfigurate to be able to configure app extensions the following must be observed:

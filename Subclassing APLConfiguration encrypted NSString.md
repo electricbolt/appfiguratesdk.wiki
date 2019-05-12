@@ -1,5 +1,3 @@
-# Subclassing APLConfiguration - encrypted NSString
-
 The default value of an encrypted `NSString` is nil. You can change the default value of the property by assigning a new plain text value in an overridden `reset` method.
 
 `@property(strong) NSString propertyName;`

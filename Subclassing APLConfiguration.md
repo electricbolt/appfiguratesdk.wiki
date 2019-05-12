@@ -1,5 +1,3 @@
-# Subclassing APLConfiguration
-
 ## Supported property types
 
 Appfigurate supports the following types of properties:

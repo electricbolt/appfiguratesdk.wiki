@@ -1,5 +1,3 @@
-### Displaying overridden configuration
-
 Sometimes it is useful to display the currently applied overridden configuration in your app. We suggest you display this on your app's home screen (generally your `rootViewController`).
 
 The provided `APLConfigurationLabel` displays overridden configuration in a vertical orientation as follows:

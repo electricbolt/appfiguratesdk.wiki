@@ -3,7 +3,7 @@
 **[HOME](Home)**  
 
 **INTEGRATION**  
-    &nbsp;&nbsp;&nbsp;&nbsp;[CocoaPods](CocoaPods integration)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[CocoaPods](CocoaPods_integration)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Carthage](Carthage integration)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Manual](Manual integration) 
 

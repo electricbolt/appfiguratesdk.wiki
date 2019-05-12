@@ -5,7 +5,7 @@
 **INTEGRATION**  
     &nbsp;&nbsp;&nbsp;&nbsp;[CocoaPods](QuickStartGuide_CocoaPods)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Carthage](QuickStartGuide_Carthage)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[manually](QuickStartGuide_Manual) 
+    &nbsp;&nbsp;&nbsp;&nbsp;[Manual](QuickStartGuide_Manual) 
 
 **[EXAMPLES](Examples)**  
     &nbsp;&nbsp;&nbsp;&nbsp;[AppfigurateExample](Examples_AppfigurateExample)  

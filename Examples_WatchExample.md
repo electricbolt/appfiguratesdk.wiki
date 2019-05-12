@@ -6,7 +6,7 @@ For Appfigurate to be able to configure watchOS apps the following must be obser
 
 * `APLConfiguration` subclass can optionally be shared between the iOS app and watchOS app.
 * When configuring with Appfigurate, the app on the watch **must** be running in the  foreground.
-* If your watchOS app uses `WCSessionDelegate`, then you may need to call `APLSessionDidReceiveMessage()` programmatically. See `WCSession` section of [Advanced Configuration](AdvancedConfiguration.md).
+* If your watchOS app uses `WCSessionDelegate`, then you may need to call `APLSessionDidReceiveMessage()` programmatically. See `WCSession` section of [Advanced Configuration](AdvancedConfiguration).
 
 #### Setup
 

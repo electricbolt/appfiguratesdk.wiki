@@ -104,4 +104,4 @@ the configuration of the app or extension. You must call this method before the 
 `void APLSetLogging(BOOL logging)`
 
 When YES, debugging messages will be output to the console. The default is NO.
-See also [APLLogging Info.plist](./AdvancedConfiguration.md) key.
+See also [APLLogging Info.plist](./AdvancedConfiguration) key.

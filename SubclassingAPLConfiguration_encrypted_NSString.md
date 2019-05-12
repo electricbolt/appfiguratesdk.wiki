@@ -4,7 +4,7 @@ The default value of an encrypted `NSString` is nil. You can change the default 
 
 `@property(strong) NSString propertyName;`
 
-This page describes encrypted strings. Appfigurate also supports [plain textual strings](./SubclassingAPLConfiguration_plain_NSString.md).
+This page describes encrypted strings. Appfigurate also supports [plain textual strings](./SubclassingAPLConfiguration_plain_NSString).
 
 #### NSString editable list implementation
 
@@ -33,7 +33,7 @@ ENCRYPTED_STRING_PROPERTY_LIST_EDIT(url, @"https://[\\w\\.-]+\\.appfigurate.io/.
 
 For an iOS app where the `APLConfiguration` subclass has one public key use the `ENCRYPTED_STRING` macro for each list item in the `ENCRYPTED_STRING_PROPERTY_LIST_EDIT`.
 
-The first parameter of the `ENCRYPTED_STRING` macro is the plain text, and will be used by `DEBUG` builds. The second parameter of the `ENCRYPTED_STRING` macro is the cipher text, and will be used by `RELEASE` builds. To generate the cipher text, use the included [String Encryption](./StringEncryptionUtility.md) macOS utility.
+The first parameter of the `ENCRYPTED_STRING` macro is the plain text, and will be used by `DEBUG` builds. The second parameter of the `ENCRYPTED_STRING` macro is the cipher text, and will be used by `RELEASE` builds. To generate the cipher text, use the included [String Encryption](./StringEncryptionUtility) macOS utility.
 
 > Objective-C example
 
@@ -47,7 +47,7 @@ ENCRYPTED_STRING_PROPERTY_LIST_EDIT(url, @"https://[\\w\\.-]+\\.appfigurate.io/.
 
 For an iOS and watchOS app where the `APLConfiguration` subclass has two public keys, use the `ENCRYPTED_STRING_IOS_WATCHOS` macro for each list item in the `ENCRYPTED_STRING_PROPERTY_LIST_EDIT` macro. 
 
-The first parameter of the `ENCRYPTED_STRING` macro is the plain text, and will be used by `DEBUG` builds. The second and third parameters of the `ENCRYPTED_STRING` macro are the cipher text for iOS and watchOS apps, and will be used by `RELEASE` builds. To generate the cipher text, use the included [String Encryption](./StringEncryptionUtility.md) macOS utility.
+The first parameter of the `ENCRYPTED_STRING` macro is the plain text, and will be used by `DEBUG` builds. The second and third parameters of the `ENCRYPTED_STRING` macro are the cipher text for iOS and watchOS apps, and will be used by `RELEASE` builds. To generate the cipher text, use the included [String Encryption](./StringEncryptionUtility) macOS utility.
 
 > Objective-C example
 

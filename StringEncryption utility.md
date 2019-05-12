@@ -2,7 +2,7 @@ The StringEncryption utility is used in conjunction with the `ENCRYPTED_STRING` 
 
 The StringEncryption utility is included in the root of the repository, and is signed and notarized for macOS' Gatekeeper.
 
-![StringEncryption](./Images/StringEncryption.png)
+![StringEncryption](Images/StringEncryption.png)
 
 ### `ENCRYPTED_STRING` macro
 

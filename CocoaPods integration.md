@@ -9,7 +9,7 @@ The Appfigurate library can be embedded into your own app in 4 easy steps. In th
 * Tap the `Output .m implementation file` command, select `Console` as the output method.
 * Tap the `Output Info.plist snippet` command, select `Console` as the output method.
 
-![Quick Start Configuration](./Images/QuickStartEdit.png)
+![Quick Start Configuration](Images/QuickStartEdit.png)
 
 ### Step 2: Edit Info.plist
 
@@ -113,6 +113,6 @@ To test that you've successfully updated your app to use Appfigurate:
 * Tap the `Quickstart` row. The Simulator screen will briefly flicker as it swaps to the `Quickstart` app, reads its configuration and swaps back to Appfigurate.
 * Appfigurate will now be displayed and showing the following screen:
  
-![Quick Start Configuration](./Images/QuickStartConfiguration.png)
+![Quick Start Configuration](Images/QuickStartConfiguration.png)
 
 * Since we added a `BOOL_PROPERTY` for `debugLogging` and `STRING_PROPERTY_LIST_EDIT` for `serverURL`, you can now change these configuration items at runtime. Tap (or long tap for additional options) `Apply` to apply the configuration to the `Quickstart` app.

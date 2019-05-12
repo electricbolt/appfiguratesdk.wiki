@@ -2,7 +2,7 @@ The following examples are included in the `AppfigurateExample/` directory of th
 
 * [AppfigurateExample](AppfigurateExample) - iOS app (ObjC)
 * [SwiftExample](SwiftExample) - iOS app (Swift)
-* [ActionExample Extension](ActionExample Extension) - iOS app extension - embedded in AppfigurateExample (ObjC)
+* [ActionExample Extension](ActionExample_Extension) - iOS app extension - embedded in AppfigurateExample (ObjC)
 * [WatchExample](WatchExample) - watchOS app extension - embedded in AppfigurateExample (ObjC)
 * [WatchExample Intent Extension](Examples_WatchExampleIntentExtension) - watchOS intent extension - embedded in WatchExample (ObjC)
 

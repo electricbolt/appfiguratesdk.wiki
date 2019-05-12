@@ -6,7 +6,7 @@
 
 `FLOAT_PROPERTY_SLIDER(propertyName, minValue, maxValue, icon, description)`
 
-![FloatSlider](./Images/FloatSlider.png)
+![FloatSlider](Images/FloatSlider.png)
 
 The `float` property can be changed in Appfigurate using a `UISlider` between minimum and maximum values. You can customize the minimum and maximum images using the `icon` parameter.
 
@@ -26,7 +26,7 @@ FLOAT_PROPERTY_SLIDER(maxDecibel, 60.5, 120.41, APLIconSliderVolume, @"Clipping 
 
 `FLOAT_PROPERTY_EDIT(propertyName, minValue, maxValue, regex, description)`
 
-![FloatEdit](./Images/FloatEdit.png)
+![FloatEdit](Images/FloatEdit.png)
 
 The `float` property can be changed in Appfigurate using a `UITextField` between minimum and maximum values, and an optional regular expression validating input.
 
@@ -46,7 +46,7 @@ FLOAT_PROPERTY_EDIT(shotAccuracy, -2.1, 4.1, @"", @"Shot accuracy");
 
 `FLOAT_PROPERTY_LIST(propertyName, description, ...)`
 
-![FloatList](./Images/FloatList.png)
+![FloatList](Images/FloatList.png)
 
 The `float` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices.
 
@@ -66,7 +66,7 @@ FLOAT_PROPERTY_LIST(rating, @"Quality rating", @{@"Low":@10.0,@"Average":@50.0,@
 
 `FLOAT_PROPERTY_LIST_EDIT(propertyName, minValue, maxValue, regex, description, ...)`
 
-![FloatListEdit](./Images/FloatListEdit.png)
+![FloatListEdit](Images/FloatListEdit.png)
 
 The `float` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a `UITextField` between minimum and maximum values, and an optional regular expression validating input.
 

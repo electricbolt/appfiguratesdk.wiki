@@ -4,7 +4,7 @@ For Appfigurate to be able to configure watchOS apps the following must be obser
 
 * `APLConfiguration` subclass can optionally be shared between the iOS app and watchOS app.
 * When configuring with Appfigurate, the app on the watch **must** be running in the  foreground.
-* If your watchOS app uses `WCSessionDelegate`, then you may need to call `APLSessionDidReceiveMessage()` programmatically. See `WCSession` section of [Advanced configuration](Advanced configuration).
+* If your watchOS app uses `WCSessionDelegate`, then you may need to call `APLSessionDidReceiveMessage()` programmatically. See `WCSession` section of [Advanced configuration](Advanced_configuration).
 
 #### Setup
 
@@ -15,7 +15,7 @@ For Appfigurate to be able to configure watchOS apps the following must be obser
 * The private key used to sign configuration payloads will be generated. Depending on the speed of your device this may take a few seconds.
 * The following screen will be displayed:
 
-![Watch 0](./Images/WatchStep0.png)
+![Watch 0](Images/WatchStep0.png)
 
 * Tap `Output .m implementation file`. We're not interested in the whole file, just the public key.
 * Choose an output method, and tap `Output`.
@@ -87,7 +87,7 @@ STRING_PROPERTY_LIST_EDIT(serverURL, @"https:\\/\\/[\\w\\.-]+\\.yourappserver.co
 * Tap run to install WatchExample onto the Apple Watch, and AppfigurateExample onto the paired iPhone.
 * The Apple Watch will display the following:
 
-![Watch 1](./Images/WatchStep1.png)
+![Watch 1](Images/WatchStep1.png)
 
 * The example displays a storyboard of the current configuration.
 
@@ -98,7 +98,7 @@ STRING_PROPERTY_LIST_EDIT(serverURL, @"https:\\/\\/[\\w\\.-]+\\.yourappserver.co
 * Tap the `example` row. AppfigurateExample will now be launched on the paired iPhone. The iPhone will proxy the configuration request to the Watch.
 * The screen will briefly flash and then control will be given back to Appfigurate, at which point the current configuration of WatchExample will be displayed on the screen:
 
-![Watch 2](./Images/iOSExampleStep7.png)
+![Watch 2](Images/iOSExampleStep7.png)
 
 #### Changing and applying configuration
 

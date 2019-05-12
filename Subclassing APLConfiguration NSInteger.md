@@ -6,7 +6,7 @@
 
 `INT_PROPERTY_SLIDER(propertyName, minValue, maxValue, icon, description)`
 
-![IntSlider](./Images/IntSlider.png)
+![IntSlider](Images/IntSlider.png)
 
 The `NSInteger` property can be changed in Appfigurate using a `UISlider` between minimum and maximum values. You can customize the minimum and maximum images using the icon parameter.
 
@@ -26,7 +26,7 @@ INT_PROPERTY_SLIDER(volumeRange, 50, 100, APLIconSliderVolume, @"Limit volume le
 
 `INT_PROPERTY_EDIT(propertyName, minValue, maxValue, regex, description)`
 
-![IntSlider](./Images/IntEdit.png)
+![IntSlider](Images/IntEdit.png)
 
 The `NSInteger` property can be changed in Appfigurate using a `UITextField` between minimum and maximum values, and an optional regular expression validating input.
 
@@ -46,7 +46,7 @@ INT_PROPERTY_EDIT(gameLevels, 1, 5, @"", @"Maximum number of game levels");
 
 `INT_PROPERTY_LIST(propertyName, description, ...)`
 
-![IntList](./Images/IntList.png)
+![IntList](Images/IntList.png)
 
 The `NSInteger` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices.
 
@@ -66,7 +66,7 @@ INT_PROPERTY_LIST(rating, @"Quality rating", @{@"Low":@10,@"Average":@50,@"Excel
 
 `INT_PROPERTY_LIST_EDIT(propertyName, minValue, maxValue, regex, description, ...)`
 
-![IntListEdit](./Images/IntListEdit.png)
+![IntListEdit](Images/IntListEdit.png)
 
 The `NSInteger` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a `UITextField` between minimum and maximum values, and an optional regular expression validating input.
 

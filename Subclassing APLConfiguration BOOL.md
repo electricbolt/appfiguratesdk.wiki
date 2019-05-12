@@ -8,7 +8,7 @@
 
 `BOOL_PROPERTY(propertyName, description)`
 
-![UISwitch](./Images/UISwitch.png)
+![UISwitch](Images/UISwitch.png)
 
 Allows the `BOOL` property to be changed in Appfigurate using a `UISwitch`.
 

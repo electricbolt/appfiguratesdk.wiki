@@ -7,28 +7,28 @@ Appfigurate™ is a suite of tools for iOS and watchOS developers and testers, t
 
 ### iPhone
 
-![iPad Multitasking](./Images/LetterLearner_iPhone.png)
+![iPad Multitasking](Images/LetterLearner_iPhone.png)
 
 ### iPad multitasking
 
-![iPad Multitasking](./Images/LetterLearner_iPad.png)
+![iPad Multitasking](Images/LetterLearner_iPad.png)
 
 ## Features
 
 Feature                                 | Appfigurate Simulator | Appfigurate App Store
 --------------------------------------- | --------------------- | ---------------------
-Compatible with Xcode 10.1+ | ![Tick](./Images/greentick.png) | ![Tick](./Images/greentick.png)
-Configure iOS 8.0+ apps | ![Tick](./Images/greentick.png) | ![Tick](./Images/greentick.png)
-Configure iOS 8.0+ app extensions | ![Tick](./Images/greentick.png) | ![Tick](./Images/greentick.png)
-Configure watchOS 2.0+ app extensions | ![Tick](./Images/greentick.png) | ![Tick](./Images/greentick.png)
-Configure watchOS 3.0+ app intent extensions | ![Tick](./Images/greentick.png) | ![Tick](./Images/greentick.png)
-Configure iOS UI automation tests | ![Tick](./Images/greentick.png) | ![Tick](./Images/greentick.png)
-Supports iPad multitasking | ![Tick](./Images/greentick.png) | ![Tick](./Images/greentick.png)
-Apply configuration locally | ![Tick](./Images/greentick.png) | ![Tick](./Images/greentick.png)
-Apply configuration remotely (via SMS/Email) |  | ![Tick](./Images/greentick.png)
-Your apps metadata shared across all Simulators | ![Tick](./Images/greentick.png) |
-Your apps metadata securely stored on each Device |  | ![Tick](./Images/greentick.png)
-Unlock Appfigurate with PIN/TouchID/FaceID |   | ![Tick](./Images/greentick.png)
+Compatible with Xcode 10.1+ | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+Configure iOS 8.0+ apps | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+Configure iOS 8.0+ app extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+Configure watchOS 2.0+ app extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+Configure watchOS 3.0+ app intent extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+Configure iOS UI automation tests | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+Supports iPad multitasking | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+Apply configuration locally | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+Apply configuration remotely (via SMS/Email) |  | ![Tick](Images/greentick.png)
+Your apps metadata shared across all Simulators | ![Tick](Images/greentick.png) |
+Your apps metadata securely stored on each Device |  | ![Tick](Images/greentick.png)
+Unlock Appfigurate with PIN/TouchID/FaceID |   | ![Tick](Images/greentick.png)
 
 ## Installing Appfigurate app
 
@@ -39,14 +39,14 @@ Clone the Appfigurate repository using the terminal command:
 ### Simulator build
 To install the Appfigurate Simulator app into your iOS Simulator, open `AppfigurateWorkspace.xcworkspace` in Xcode 10.1 or above, ensure `Appfigurate` is selected in the Scheme popup, choose your Simulator device e.g. `iPhone SE` and run.
 
-![AppfigurateScheme](./Images/AppfigurateScheme.png)
+![AppfigurateScheme](Images/AppfigurateScheme.png)
 
 ### Device build
 The Appfigurate Simulator app in this repository cannot be installed onto iOS devices. You should install the iOS device build from the [App Store](https://itunes.apple.com/us/app/appfigurate/id1332575368?ls=1&mt=8) instead.
 
 ## Integrate Appfigurate library
 
-Use the following Quick Start Guides to integrate the Appfigurate Library into your app using [CocoaPods](CocoaPods integration), [Carthage](Carthage integration) or [manually](Manual integration).
+Use the following Quick Start Guides to integrate the Appfigurate Library into your app using [CocoaPods](CocoaPods_integration), [Carthage](Carthage_integration) or [manually](Manual_integration).
 
 ## Further documentation
 
@@ -54,12 +54,12 @@ Use the following Quick Start Guides to integrate the Appfigurate Library into y
 
 [Subclassing APLConfiguration](SubclassingAPLConfiguration) - methods to override in your APLConfiguration subclass.
 
-[Security and export compliance](Security and export compliance) - best practices.
+[Security and export compliance](Security_and_export_compliance) - best practices.
 
-[Advanced configuration](Advanced configuration) - Info.plist options and app startup.
+[Advanced configuration](Advanced_configuration) - Info.plist options and app startup.
 
-[Additional library functions](Additional functions) - listening for configuration changes.
+[Additional library functions](Additional_functions) - listening for configuration changes.
 
-[Displaying overridden configuration](Displaying overridden configuration) - in your iOS app.
+[Displaying overridden configuration](Displaying_overridden_configuration) - in your iOS app.
 
-[Automation testing](Automation testing) - how to setup.
+[XCUITest automation testing](Automation_testing) - using Appfigurate to simplify your automation testing.

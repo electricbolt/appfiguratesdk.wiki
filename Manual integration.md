@@ -9,7 +9,7 @@ The Appfigurate library can be embedded into your own app in 5 easy steps. In th
 * Tap the `Output .m implementation file` command, select `Console` as the output method.
 * Tap the `Output Info.plist snippet` command, select `Console` as the output method.
 
-![Quick Start Configuration](./Images/QuickStartEdit.png)
+![Quick Start Configuration](Images/QuickStartEdit.png)
 
 ### Step 2: Edit Info.plist
 
@@ -32,7 +32,7 @@ If you already have an existing `CFBundleURLTypes` array in your `Info.plist` fi
 
 ### Step 3: Add libAppfigurateLibrary.a
 
-![Quick Start Configuration](./Images/QuickStartLinkLibrary.png)
+![Quick Start Configuration](Images/QuickStartLinkLibrary.png)
 
 * Select your project `Quickstart` in the project navigator.
 * Select your target `Quickstart` in the project/targets pane.
@@ -42,7 +42,7 @@ If you already have an existing `CFBundleURLTypes` array in your `Info.plist` fi
 * On the `Choose frameworks and libaries to add` dialog, tap the `Add Other...` button.
 * Navigate to the cloned Appfigurate repository and select AppfigurateLibrary/libAppfigurateLibrary.a
 
-![Quick Start Configuration](./Images/QuickStartLinkedLibrary.png)
+![Quick Start Configuration](Images/QuickStartLinkedLibrary.png)
 
 ### Step 4: Apply Search Paths
 
@@ -51,7 +51,7 @@ If you already have an existing `CFBundleURLTypes` array in your `Info.plist` fi
 * Add the relative path to the Appfigurate repository to the `Header Search Paths`. e.g. `../Appfigurate/AppfigurateLibrary`.
 * Add the relative path to the Appfigurate repository to the `Library Search Paths`.
 
-![Quick Start Configuration](./Images/QuickStartSearchPath.png)
+![Quick Start Configuration](Images/QuickStartSearchPath.png)
 
 ### Step 5: Create APLConfiguration subclass
 
@@ -126,6 +126,6 @@ To test that you've successfully updated your app to use Appfigurate:
 * Tap the `Quickstart` row. The Simulator screen will briefly flicker as it swaps to the `Quickstart` app, reads its configuration and swaps back to Appfigurate.
 * Appfigurate will now be displayed and showing the following screen:
  
-![Quick Start Configuration](./Images/QuickStartConfiguration.png)
+![Quick Start Configuration](Images/QuickStartConfiguration.png)
 
 * Since we added a `BOOL_PROPERTY` for `debugLogging` and `STRING_PROPERTY_LIST_EDIT` for `serverURL`, you can now change these configuration items at runtime. Tap (or long tap for additional options) `Apply` to apply the configuration to the `Quickstart` app.

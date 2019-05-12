@@ -2,17 +2,17 @@
 
 Appfigurate supports the following types of properties:
 
-[BOOL](./Subclassing APLConfiguration BOOL)
+[BOOL](Subclassing_APLConfiguration_BOOL)
 
-[NSInteger](./Subclassing APLConfiguration NSInteger)
+[NSInteger](Subclassing_APLConfiguration_NSInteger)
 
-[float](./Subclassing APLConfiguration float)
+[float](Subclassing_APLConfiguration_float)
 
-[double](./Subclassing APLConfiguration double)
+[double](Subclassing_APLConfiguration_double)
 
-[NSString](./Subclassing APLConfiguration plain NSString) - plain text
+[NSString](Subclassing_APLConfiguration_plain_NSString) - plain text
 
-[NSString](./Subclassing APLConfiguration encrypted NSString) - encrypted text
+[NSString](Subclassing_APLConfiguration_encrypted_NSString) - encrypted text
 
 ## UISlider icon types
 
@@ -20,31 +20,31 @@ Appfigurate supports the following types of properties:
 
 Tortise (minimum) and Hare (maximum) images
 
-![Tortise](./Images/slow.png) ... ![Hare](./Images/fast.png)
+![Tortise](Images/slow.png) ... ![Hare](Images/fast.png)
 
 ### APLIconSliderCapacity
 
 Battery empty (minimum) and Battery full (maximum) images
 
-![Empty](./Images/LowBattery.png) ... ![Full](./Images/FullBattery.png)
+![Empty](Images/LowBattery.png) ... ![Full](Images/FullBattery.png)
 
 ### APLIconSliderNumeric
 
 0 (minimum) and 1 (maximum) images
 
-![Zero](./Images/Zero.png) ... ![One](./Images/One.png)
+![Zero](Images/Zero.png) ... ![One](Images/One.png)
 
 ### APLIconSliderBrightness
 
 Dim (minimum) and Bright (maximum) images
 
-![Dim](./Images/Dim.png) ... ![Bright](./Images/Bright.png)
+![Dim](Images/Dim.png) ... ![Bright](Images/Bright.png)
 
 ### APLIconSliderVolume
 
 Low volume (minimum) and High volume (maximum) images
 
-![Quiet](./Images/Quiet.png) ... ![Loud](./Images/Loud.png)
+![Quiet](Images/Quiet.png) ... ![Loud](Images/Loud.png)
 
 ## APLConfiguration overrides
 

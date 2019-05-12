@@ -171,7 +171,7 @@ The default value of `APLKeychainAccessibility` is `Always`.
 
 *watchOS*: In order to share configuration between a watchOS app extension and a watchOS intent extension, Keychain Sharing must be enabled in both the app extension and intent extension's Capabilities tabs.
 
-![KeychainSharing](./Images/KeychainSharing.png)
+![KeychainSharing](Images/KeychainSharing.png)
 
 The `APLKeychainAccessGroup` key must contain the same value as the Keychain Groups value.
 
@@ -193,10 +193,10 @@ If the `APLKeychainAccessGroup` key is not defined, then keychain access group f
 
 Key                                  | iOS app | iOS app extension | watchOS app extension | watchOS intent extension
 ----------------------------------------|---------|-------------------|--------------|--------------------
-APLInstallDelegateMethods | ![Tick](./Images/greentick.png) | 1 | ![Tick](./Images/greentick.png) | 2
-APLLogging | ![Tick](./Images/greentick.png) | 1 | ![Tick](./Images/greentick.png) | 2
-APLKeychainAccessibility | ![Tick](./Images/greentick.png) | 1 | ![Tick](./Images/greentick.png) | 2
-APLKeychainAccessGroup | ![Tick](./Images/greentick.png) | 1 | ![Tick](./Images/greentick.png) | 2
+APLInstallDelegateMethods | ![Tick](Images/greentick.png) | 1 | ![Tick](Images/greentick.png) | 2
+APLLogging | ![Tick](Images/greentick.png) | 1 | ![Tick](Images/greentick.png) | 2
+APLKeychainAccessibility | ![Tick](Images/greentick.png) | 1 | ![Tick](Images/greentick.png) | 2
+APLKeychainAccessGroup | ![Tick](Images/greentick.png) | 1 | ![Tick](Images/greentick.png) | 2
 
 1=iOS app extensions automatically use the `Info.plist` file from the containing app - you do not need to modify the iOS app extension's `Info.plist` file.
 

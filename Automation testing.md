@@ -2,7 +2,7 @@ Appfigurate can change the configuration of an iOS app being automation tested u
 
 An example UI testing bundle `AppfigurateExampleUITests` is available in `AppfigurateExample`. To test, ensure `AppfigurateExample (iOS)` is selected as the scheme, then long tap the run button to show more options and tap `Test` (⌘U).
 
-![Scheme Test](./Images/AppfigurateExampleUITestsSchemeTest.png)
+![Scheme Test](Images/AppfigurateExampleUITestsSchemeTest.png)
 
 ### Step 1. Add libAppfigurateLibrary.a to UI testing bundle
 
@@ -14,14 +14,14 @@ An example UI testing bundle `AppfigurateExampleUITests` is available in `Appfig
 * On the `Choose frameworks and libaries to add` dialog, tap the `Add Other...` button.
 * Navigate to the cloned Appfigurate repository and select `AppfigurateLibrary/libAppfigurateLibrary.a`
 
-![Build Phase Link Library](./Images/AppfigurateExampleUITestsLinkLibrary.png)
+![Build Phase Link Library](Images/AppfigurateExampleUITestsLinkLibrary.png)
 
 ### Step 2. Add APLConfiguration subclass to UI testing bundle
 
 * Select your `APLConfiguration` subclass `ExampleConfiguration.m` in the project navigator.
 * In the Target Membership of the utilities area, tick on `AppfigurateExampleUITests`
 
-![Target APLConfiguration Objective-C file](./Images/AppfigurateExampleUITestsTargetM.png)
+![Target APLConfiguration Objective-C file](Images/AppfigurateExampleUITestsTargetM.png)
 
 This allow the UI Testing bundle to gain access to your APLConfiguration subclass.
 

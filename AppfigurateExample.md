@@ -5,7 +5,7 @@ This example is written in Objective-C and generates an iOS app. For a Swift lan
 
 * Select `AppfigurateExample (iOS)` in Xcode scheme. Tap run to install into the Simulator (or connected device). The app will display the following screen:
 
-![AppfigurateExample screen](./Images/iOSExampleStep1.png)
+![AppfigurateExample screen](Images/iOSExampleStep1.png)
 
 * Launch Appfigurate. We will now add app metadata into Appfigurate in order to be able to configure AppfigurateExample at runtime.
 * Tap `≡` `Add app`.
@@ -19,7 +19,7 @@ This example is written in Objective-C and generates an iOS app. For a Swift lan
 * Tap the `example` row. AppfigurateExample will now be launched. In OS9+ you will need to give Appfigurate permission to launch AppfigurateExample, and vice versa (these prompts will occur only once).
 * The screen will briefly flash and control will be given back to Appfigurate. The current configuration of AppfigurateExample will be displayed:
 
-![AppfigurateExample current configuration screen](./Images/iOSExampleStep2.png) 
+![AppfigurateExample current configuration screen](Images/iOSExampleStep2.png) 
 
 In the header section, you'll see the following text:
 
@@ -40,7 +40,7 @@ We are now ready to apply the updated configuration to the AppfigurateExample ap
 * Tap the `Apply ⌄` button in navigation bar. The AppfigurateExample app will now be launched, and the configuration applied. A dialog will appear: *Appfigurate - Configuration applied*. Tap `OK` to dismiss.
 * The AppfigurateExample app should now display the following:
 
-![AppfigurateExample screen](./Images/iOSExampleStep3.png)
+![AppfigurateExample screen](Images/iOSExampleStep3.png)
 
 * The configuration is persisted to the keychain, and will reset to defaults after 7 days.
 * The `APLConfigurationLabel` on the left hand side of the view controller is optional. For more information see [displaying overridden configuration](Displaying overridden configuration).
@@ -52,7 +52,7 @@ We are now ready to apply the updated configuration to the AppfigurateExample ap
 * The screen will briefly flash and control given back to Appfigurate. The current configuration of AppfigurateExample will be displayed.
 * To reset the app's configuration back to defaults, **long press** the `Apply ⌄` button in the navigation bar. The following menu will be displayed:
 
-![Appfigurate apply menu screen](./Images/iOSExampleStep4.png)
+![Appfigurate apply menu screen](Images/iOSExampleStep4.png)
 
 * If you're running on a real device rather than the Simulator, you'll have some additional options for applying configuration remotely (through SMS/Email).
 * Tap the `Reset this device` option.
@@ -80,7 +80,7 @@ We are now ready to apply the updated configuration to the AppfigurateExample ap
 * In Appfigurate, tap `≡` `Example x.y.z`.
 * The following screen will be displayed:
 
-![Appfigurate AppfigurateExample edit app screen](./Images/iOSExampleStep5.png)
+![Appfigurate AppfigurateExample edit app screen](Images/iOSExampleStep5.png)
 
 * Tap `Output .m implementation file`. We're not interested in the whole file, just the public key.
 * Choose an output method, and tap `Output`.
@@ -148,14 +148,14 @@ STRING_PROPERTY_LIST_EDIT(serverURL, @"https:\\/\\/[\\w\\.-]+\\.yourappserver.co
 
 * The comment `// 1D 0F 15 C3 69 8D` in the `publicKey` method can be used to identify that the public key embedded in your code matches the private key inside the Appfigurate app (remember your values will differ):
 
-![Appfigurate AppfigurateExample public key hash](./Images/iOSExampleStep6.png)
+![Appfigurate AppfigurateExample public key hash](Images/iOSExampleStep6.png)
 
 * In Xcode, tap run to reinstall AppfigurateExample with the updated code.
 * Once AppfigurateExample is installed, relaunch Appfigurate.
 * Tap `Example x.y.z`. The screen will briefly flash and control will be given back to Appfigurate. The current configuration of AppfigurateExample will be displayed.
 * This confirms that your app is using the matching public key. Scroll up the table view to show the header as follows:
 
-![Appfigurate AppfigurateExample correct signature](./Images/iOSExampleStep7.png)
+![Appfigurate AppfigurateExample correct signature](Images/iOSExampleStep7.png)
 
 #### Testing using a fake private key
 

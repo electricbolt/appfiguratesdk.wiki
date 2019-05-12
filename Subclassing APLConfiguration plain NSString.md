@@ -8,7 +8,7 @@ This page describes plain textual strings. Appfigurate also supports [encrypted 
 
 `STRING_PROPERTY_EDIT(propertyName, regex, description)`
 
-![StringEdit](./Images/StringEdit.png)
+![StringEdit](Images/StringEdit.png)
 
 The `NSString` property can be changed in Appfigurate using a `UITextField` with an optional regular expression validating input.
 
@@ -28,7 +28,7 @@ STRING_PROPERTY_EDIT(usernameOverride, @"", @"Overridden session username");
 
 `STRING_PROPERTY_LIST(propertyName, description, ...)`
 
-![StringList](./Images/StringList.png)
+![StringList](Images/StringList.png)
 
 The `NSString` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices.
 
@@ -48,7 +48,7 @@ STRING_PROPERTY_LIST(backgroundColorHex, @"Color of background", @{@"LightGray":
 
 `STRING_PROPERTY_LIST_EDIT(propertyName, regex, description, ...)`
 
-![StringListEdit](./Images/StringListEdit.png)
+![StringListEdit](Images/StringListEdit.png)
 
 The `NSString` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a `UITextField` and an optional regular expression validating input.
 

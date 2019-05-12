@@ -4,31 +4,31 @@
 
 **INTEGRATION**  
     &nbsp;&nbsp;&nbsp;&nbsp;[CocoaPods](CocoaPods_integration)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Carthage](Carthage integration)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Manual](Manual integration) 
+    &nbsp;&nbsp;&nbsp;&nbsp;[Carthage](Carthage_integration)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Manual](Manual_integration) 
 
 **[EXAMPLES](Examples)**  
     &nbsp;&nbsp;&nbsp;&nbsp;[AppfigurateExample](AppfigurateExample)  
     &nbsp;&nbsp;&nbsp;&nbsp;[SwiftExample](SwiftExample)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[ActionExample Extension](ActionExample Extension)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[ActionExample Extension](ActionExample_Extension)  
     &nbsp;&nbsp;&nbsp;&nbsp;[WatchExample](WatchExample)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[WatchExample Intent Extension](WatchExample Intent Extension)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[WatchExample Intent Extension](WatchExample_Intent_Extension)  
 
 **CONFIGURATION**  
     &nbsp;&nbsp;&nbsp;&nbsp;[APLConfiguration](SubclassingAPLConfiguration)  
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[BOOL](Subclassing APLConfiguration BOOL)  
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NSInteger](Subclassing APLConfiguration NSInteger)  
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[float](Subclassing APLConfiguration float)  
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[double](Subclassing APLConfiguration double)  
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NSString](Subclassing APLConfiguration plain NSString)  
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[encrypted NSString](Subclassing APLConfiguration encrypted NSString)  
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[StringEncryption utility](StringEncryption utility)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Advanced configuration](Advanced configuration)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Additional functions](Additional functions)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Display overridden config](Displaying overrriden configuration)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[BOOL](Subclassing_APLConfiguration_BOOL)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NSInteger](Subclassing_APLConfiguration_NSInteger)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[float](Subclassing_APLConfiguration_float)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[double](Subclassing_APLConfiguration_double)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NSString](Subclassing_APLConfiguration_plain_NSString)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[encrypted NSString](Subclassing_APLConfiguration_encrypted_NSString)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[StringEncryption utility](StringEncryption_utility)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Advanced configuration](Advanced_configuration)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Additional functions](Additional_functions)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Display overridden config](Displaying_overrriden_configuration)  
 
 **SECURITY**  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Export compliance](Security and export compliance)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Export compliance](Security_and_export_compliance)  
 
 **TESTING**  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Automation testing](Automation testing)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Automation testing](Automation_testing)  

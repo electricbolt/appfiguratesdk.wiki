@@ -4,7 +4,7 @@
 
 Appfigurate performs method swizzling on `UIApplicationDelegate` to automatically invoke `APLApplicationDidFinishLaunchingWithOptions()`. Developers who prefer not to use swizzling must do the following:
 
-- Add the Boolean `APLInstallDelegateMethods=NO` in your app's `Info.plist` file.
+- Add the Boolean [APLInstallDelegateMethods](#aplinstalldelegatemethods-optional)=NO in your app's `Info.plist` file.
 - Call `APLApplicationDidFinishLaunchingWithOptions()` in your app delegate's `application:didFinishLaunchingWithOptions:` method.
 - Call `APLApplicationOpenURL()` in your app delegate's `application:openURL:sourceApplication:annotation:` method (OS8) or `application:openURL:options:` method (OS9+).
 

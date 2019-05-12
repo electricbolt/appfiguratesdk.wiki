@@ -2,7 +2,7 @@ The default value of an encrypted `NSString` is nil. You can change the default 
 
 `@property(strong) NSString propertyName;`
 
-This page describes encrypted strings. Appfigurate also supports [plain textual strings](./SubclassingAPLConfiguration_plain_NSString).
+This page describes encrypted strings. Appfigurate also supports [plain textual strings](./Subclassing_APLConfiguration_plain_NSString).
 
 #### NSString editable list implementation
 

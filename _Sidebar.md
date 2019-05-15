@@ -24,6 +24,9 @@
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[encrypted NSString](Subclassing_APLConfiguration_encrypted_NSString)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[StringEncryption utility](StringEncryption_utility)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Advanced configuration](Advanced_configuration)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[App Startup](Advanced_configuration#ios-apps)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Info.plist](Advanced_configuration#infoplist-configuration)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[WCSession](Advanced_configuration#wcsession)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Additional functions](Additional_functions)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Display overridden config](Displaying_overridden_configuration)  
 

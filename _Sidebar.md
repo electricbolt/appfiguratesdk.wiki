@@ -24,6 +24,8 @@
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[plain NSString](Subclassing_APLConfiguration_plain_NSString)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[encrypted NSString](Subclassing_APLConfiguration_encrypted_NSString)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[StringEncryption utility](StringEncryption_utility)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[UISlider icon types](Subclassing_APLConfiguration#uislider-icon-types)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[APLConfiguration overrides](Subclassing_APLConfiguration#aplconfiguration-overrides)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Advanced configuration](Advanced_configuration)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[App Startup](Advanced_configuration#ios-apps)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Info.plist](Advanced_configuration#infoplist-configuration)  

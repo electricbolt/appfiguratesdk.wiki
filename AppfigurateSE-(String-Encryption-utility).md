@@ -16,12 +16,6 @@ Follow the instructions on the `Xcode Extension Installation` tab to enable the 
 ## Standalone app
 
 To manually generate the encrypted versions of your configurable strings:
-* Select the `Manual` tab.
-* Paste the multi-line public key string from your publicKey method into the `Public Key` text field (without comments or #if statements).
-* Paste the plaintext from your ENCRYPTED_STRING macro into the `Plaintext` text field.
-* The encrypted text will be automatically generated. Tap the `Copy to clipboard` button.
-* In Xcode, paste the generated encrypted text into the 2nd parameter of the ENCRYPTED_STRING macro.
-* Repeat for each ENCRYPTED_STRING macro instance.
 
 ### `ENCRYPTED_STRING` macro
 

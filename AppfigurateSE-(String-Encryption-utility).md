@@ -1,14 +1,12 @@
 AppfigurateSE (Appfigurate String Encryption) is a standalone app and a source editor extension for Xcode that generates the encrypted versions of configurable strings in your `APLConfiguration` subclass.
 
-AppfigurateSE currently supports `APLConfiguration` subclasses written in Objective-C.
-
 AppfigurateSE is available for download from the [Mac App Store](https://apps.apple.com/us/app/appfiguratese/id1466929147?ls=1&mt=12).
 
 ![StringEncryption](Images/StringEncryption.png)
 
 ## Source Editor Extension for Xcode (Recommended method)
 
-Follow the instructions on the `Xcode Extension Installation` tab to enable the source editor extension inside Xcode.
+Follow the instructions on the `Xcode Extension Installation` tab to enable the source editor extension inside Xcode. The source editor extension currently supports `APLConfiguration` subclasses written in Objective-C only. If you have a Swift subclass, use the Standalone app instructions below.
 * In Xcode, open your `APLConfiguration` subclass .m source file.
 * Tap Editor ‣ Appfigurate ‣ Encrypt strings
 * All `ENCRYPTED_STRING` or `ENCRYPTED_STRING_IOS_WATCHOS` macro instances will be updated automatically with the generated encrypted text.

@@ -4,5 +4,7 @@ Error | Fix
 ----- | ---
 File type must be `Objective-C Source` | The Xcode source editor extension currently only supports Objective-C .m source files. Ensure the `Type` of the source file in Xcode's `Identity and Type` inspector is `Default - Objective-C Source`.
 An internal error occurred | Most likely the result of the regular expression parsing routines failing. Please file an [Issue](https://github.com/electricbolt/appfiguratesdk/issues).
-#elif TARGET_OS_WATCH missing in publicKey method | You have a `#if TARGET_OS_IOS` in your source file, but the corresponding `#elif TARGET_OS_WATCH` was not found.
+#elif TARGET_OS_WATCH missing in publicKey method | You have `#if TARGET_OS_IOS` in your source file, but the corresponding `#elif TARGET_OS_WATCH` was not found.
 #endif missing in publicKey method | You have `#if TARGET_OS_IOS` and `#elif TARGET_OS_WATCH` in your source file, but the corresponding `#endif` was not found.
+No ENCRYPTED_STRING or ENCRYPTED_STRING_IOS_WATCHOS macros found | The source file does not have any `ENCRYPTED_STRING` or `ENCRYPTED_STRING_IOS_WATCHOS` macros. Ensure you have at least 1 macro specified.
+Both ENCRYPTED_STRING and ENCRYPTED_STRING_IOS_WATCHOS macros found | The source file has both types of `ENCRYPTED_STRING` or `ENCRYPTED_STRING_IOS_WATCHOS` macros. You may have either `ENCRYPTED_STRING` or `ENCRYPTED_STRING_IOS_WATCHOS` but not both.

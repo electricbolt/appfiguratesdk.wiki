@@ -1,6 +1,6 @@
 &nbsp;&nbsp;[Export compliance for your apps](#export-compliance-for-your-apps)   
 &nbsp;&nbsp;[Appfigurate database encryption](#appfigurate-database-encryption)   
-&nbsp;&nbsp;[App metadata exports & backup](#app-metadata-exports-backup)   
+&nbsp;&nbsp;[App metadata exports & backup](#app-metadata-exports--backup)   
 &nbsp;&nbsp;[Security best practices](#security-best-practices)   
 &nbsp;&nbsp;[App Store compliance](#app-store-compliance)
 

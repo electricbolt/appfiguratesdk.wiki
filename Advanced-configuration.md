@@ -149,7 +149,7 @@ To enable debug logging in the Appfigurate library early on, add the `APLLogging
 
 The default value of `APLLogging` is false. You should not need to enable this to true unless you are having trouble integrating the library. It is best practice not to ship an app with this key set to true.
 
-You can also call [APLSetLogging()](Additional_functions#aplsetlogging-function) function to achieve the same result in code.
+You can also call [APLSetLogging()](Additional-functions#aplsetlogging-function) function to achieve the same result in code.
 
 #### APLKeychainAccessibility (optional)
 

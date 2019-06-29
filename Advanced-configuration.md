@@ -8,6 +8,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[APLLogging](#apllogging-optional)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessibility](#aplkeychainaccessibility-optional)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessGroup](#aplkeychainaccessgroup-optional)   
+&nbsp;&nbsp;[Key availability by platform](#key-availability-by-platform)
 
 ## Application startup
 

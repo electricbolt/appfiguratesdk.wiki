@@ -1,7 +1,7 @@
 Appfigurate™ is a suite of tools for iOS and watchOS developers and testers, that allow you to securely configure your apps and app extensions at runtime. Appfigurate increases your efficiency by removing the edit/compile/deploy cycle when you need to make configuration changes. Appfigurate consists of:
 
 * Appfigurate app - both a Simulator and an [App Store](https://itunes.apple.com/us/app/appfigurate/id1332575368?ls=1&mt=8) build - to allow you to configure your apps at runtime
-* AppfigurateSE - a String Encryption utility and source editor extension for Xcode (available on the Mac App Store)
+* AppfigurateSE - a [String Encryption utility](AppfigurateSE-(String-Encryption-utility)) and source editor extension for Xcode (available on the Mac App Store)
 * Appfigurate library - a tiny static library to embed into your apps
 * Examples
 * Documentation

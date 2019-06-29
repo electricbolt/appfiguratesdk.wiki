@@ -12,5 +12,5 @@ No return statement found | When parsing the `publicKey` method, for either the 
 Could not parse public key, MIIB prefix not found | Public key strings always start with the prefix `MIIB`. Ensure your public key string is output from the Appfigurate (Simulator or App Store) app unchanged.
 Could not parse public key, base64 decoding failed | The public key that was parsed could not be decoded. Ensure your public key string is output from the Appfigurate (Simulator or App Store) app unchanged.
 publicKey method not found | The `- (NSString*) publicKey` method was not found. Ensure the signature of the `publicKey` method is correctly specified.
-publicKey method incomplete | The `publicKey` method doesn't appear to be complete. Ensure you've added no additional logic to the method from what is output from the Appfigurate (Simulator or App Store) app.
-publicKey method missing } | Could not find the closing brace `}` of the `publicKey` method.
+publicKey method incomplete | The `publicKey` method doesn't appear to be complete. Ensure you've added no additional logic or multi line comments to the method from what is output from the Appfigurate (Simulator or App Store) app.
+publicKey method missing } | Could not find the closing brace `}` of the `publicKey` method. Ensure you've added no additional logic or multi line comments to the method from what is output from the Appfigurate (Simulator or App Store) app.

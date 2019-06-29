@@ -1,3 +1,14 @@
+&nbsp;&nbsp;[Application startup](#application-startup)   
+&nbsp;&nbsp;&nbsp;&nbsp;[iOS apps](#ios-apps)   
+&nbsp;&nbsp;&nbsp;&nbsp;[iOS app extensions](#ios-app-extensions)   
+&nbsp;&nbsp;&nbsp;&nbsp;[watchOS app extensions](#watchos-app-extensions)   
+&nbsp;&nbsp;&nbsp;&nbsp;[watchOS intent extensions](#watchos-intent-extensions)
+&nbsp;&nbsp;[Info.plist configuration](#info.plist-configuration)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLInstallDelegateMethods](#aplinstalldelegatemethods)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLLogging](#apllogging)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessibility](#aplkeychainaccessibility)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessGroup](#aplkeychainaccessgroup)   
+
 ## Application startup
 
 ### iOS apps

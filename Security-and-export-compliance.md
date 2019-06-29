@@ -1,3 +1,9 @@
+&nbsp;&nbsp;[Export compliance for your apps](#export-compliance-for-your-apps)   
+&nbsp;&nbsp;[Appfigurate database encryption](#appfigurate-database-encryption)   
+&nbsp;&nbsp;[App metadata exports & backup](#app-metadata-exports-backup)   
+&nbsp;&nbsp;[Security best practices](#security-best-practices)   
+&nbsp;&nbsp;[App Store compliance](#app-store-compliance)
+
 ## Export compliance for your apps
 
 libAppfigurateLibrary.a and libAppfigurateWatchLibrary.a (that you integrate into your apps) do not include or use any cryptographic routines as stated in Category 5 Part 2 of the U.S. Encryption and Export Administration Regulations (EAR).

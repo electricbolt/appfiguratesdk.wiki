@@ -1,3 +1,7 @@
+&nbsp;&nbsp;[NSString editable implementation](#nsstring-editable-implementation)   
+&nbsp;&nbsp;[NSString list implementation](#nsstring-list-implementation)   
+&nbsp;&nbsp;[NSString editable list implementation](#nsstring-editable-list-implementation)   
+
 The default value of a `NSString` is nil. You can change the default value of the property by assigning a new value in an overridden `reset` method.
 
 `@property(strong) NSString propertyName;`

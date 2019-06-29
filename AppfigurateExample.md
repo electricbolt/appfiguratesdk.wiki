@@ -1,5 +1,4 @@
-Demonstrates all possible variations of the configuration property types: [BOOL](Subclassing-APLConfiguration-BOOL), [NSInteger](Subclassing-APLConfiguration-NSInteger), [float](Subclassing-APLConfiguration-float), [double](Subclassing-APLConfiguration-double), [plain NSString](Subclassing-APLConfiguration-plain-NSString) and [encrypted NSString](Subclassing-APLConfiguration-encrypted-NSString).
-This example is written in Objective-C and generates an iOS app. For a Swift language version see [SwiftExample](SwiftExample).
+#### Contents
 
 &nbsp;&nbsp;[Setup](#Setup)   
 &nbsp;&nbsp;[Reading current configuration](#reading-current-configuration)   
@@ -8,6 +7,9 @@ This example is written in Objective-C and generates an iOS app. For a Swift lan
 &nbsp;&nbsp;[Testing allowInvalidSignatures](#testing-allowinvalidsignatures)   
 &nbsp;&nbsp;[Embedding the real public key](#embedding-the-real-public-key)   
 &nbsp;&nbsp;[Testing using a fake private key](#testing-using-a-fake-private-key)   
+
+Demonstrates all possible variations of the configuration property types: [BOOL](Subclassing-APLConfiguration-BOOL), [NSInteger](Subclassing-APLConfiguration-NSInteger), [float](Subclassing-APLConfiguration-float), [double](Subclassing-APLConfiguration-double), [plain NSString](Subclassing-APLConfiguration-plain-NSString) and [encrypted NSString](Subclassing-APLConfiguration-encrypted-NSString).
+This example is written in Objective-C and generates an iOS app. For a Swift language version see [SwiftExample](SwiftExample).
 
 #### Setup
 

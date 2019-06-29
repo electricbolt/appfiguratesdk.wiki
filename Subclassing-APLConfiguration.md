@@ -2,6 +2,13 @@
 &nbsp;&nbsp;[UISlider icon types](#uislider-icon-types)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderSpeed](#apliconsliderspeed)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderCapacity](#apliconslidercapacity)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderNumeric](#apliconslidernumeric)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderBrightness](#apliconsliderbrightness)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderVolume](#apliconslidervolume)   
+&nbsp;&nbsp;[APLConfiguration overrides](#aplconfiguration-overrides)   
+&nbsp;&nbsp;&nbsp;&nbsp;[publicKey method](#publickey-method)   
+&nbsp;&nbsp;&nbsp;&nbsp;[allowInvalidSignatures method](#allowinvalidsignatures-method-(optional))   
+&nbsp;&nbsp;&nbsp;&nbsp;[reset method](#reset-method-(optional))   
 
 ## Supported property types
 

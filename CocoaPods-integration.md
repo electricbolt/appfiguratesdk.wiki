@@ -1,3 +1,8 @@
+&nbsp;&nbsp;[Run Appfigurate Simulator](#step-1-run-appfigurate-simulator)   
+&nbsp;&nbsp;[Edit Info.plist](#step-2-edit-infoplist)   
+&nbsp;&nbsp;[Adjust Cocoapods Podfile](#step-3-adjust-cocoapods-podfile)   
+&nbsp;&nbsp;[Create APLConfiguration subclass](#step-4-create-aplconfiguration-subclass)   
+
 The Appfigurate library can be embedded into your own app in 4 easy steps. In this guide, replace any references to `quickstart` with your own apps project name or target name (as appropriate).
 
 ### Step 1: Run Appfigurate Simulator

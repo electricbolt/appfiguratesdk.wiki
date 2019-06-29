@@ -2,17 +2,12 @@
 
 Appfigurate supports the following types of properties:
 
-[BOOL](Subclassing_APLConfiguration_BOOL)
-
-[NSInteger](Subclassing_APLConfiguration_NSInteger)
-
-[float](Subclassing_APLConfiguration_float)
-
-[double](Subclassing_APLConfiguration_double)
-
-[NSString](Subclassing_APLConfiguration_plain_NSString) - plain text
-
-[NSString](Subclassing_APLConfiguration_encrypted_NSString) - encrypted text
+[BOOL](Subclassing_APLConfiguration_BOOL)   
+[NSInteger](Subclassing_APLConfiguration_NSInteger)   
+[float](Subclassing_APLConfiguration_float)   
+[double](Subclassing_APLConfiguration_double)   
+[NSString](Subclassing_APLConfiguration_plain_NSString) - plain text   
+[NSString](Subclassing_APLConfiguration_encrypted_NSString) - encrypted text   
 
 ## UISlider icon types
 

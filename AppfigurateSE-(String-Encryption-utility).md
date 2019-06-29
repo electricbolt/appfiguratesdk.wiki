@@ -11,7 +11,7 @@ Follow the instructions on the `Xcode Extension Installation` tab to enable the 
 * Tap Editor ‣ Appfigurate ‣ Encrypt strings
 * All `ENCRYPTED_STRING` or `ENCRYPTED_STRING_IOS_WATCHOS` macro instances will be updated automatically with the generated encrypted text.
 
-If the source editor extension could not parse your .m source file, an error message will be displayed at the top of the Xcode source editor window. Follow these [Troubleshooting](Troubleshooting) tips.
+If the source editor extension could not parse your .m source file, an error message will be displayed at the top of the Xcode source editor window. Follow these [Troubleshooting](Source-editor-extension-troubleshooting) tips.
 
 ## Standalone app
 

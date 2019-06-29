@@ -1,7 +1,7 @@
 &nbsp;&nbsp;[NSString editable list implementation](#nsstring-editable-list-implementation)   
-&nbsp;&nbsp;[ENCRYPTED_STRING macro](#encrypted_string-macro)
-&nbsp;&nbsp;[ENCRYPTED_STRING_IOS_WATCHOS macro](#encrypted_string_ios_watchos-macro)
-&nbsp;&nbsp;[Encryption best practice](#encryption-best-practice)
+&nbsp;&nbsp;[ENCRYPTED_STRING macro](#encrypted_string-macro)   
+&nbsp;&nbsp;[ENCRYPTED_STRING_IOS_WATCHOS macro](#encrypted_string_ios_watchos-macro)   
+&nbsp;&nbsp;[Encryption best practice](#encryption-best-practice)   
 
 The default value of an encrypted `NSString` is nil. You can change the default value of the property by assigning a new plain text value in an overridden `reset` method.
 

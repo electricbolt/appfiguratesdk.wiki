@@ -1,5 +1,3 @@
-#### Contents
-
 &nbsp;&nbsp;[Setup](#Setup)   
 &nbsp;&nbsp;[Reading current configuration](#reading-current-configuration)   
 &nbsp;&nbsp;[Changing and applying configuration](#changing-and-applying-configuration)   

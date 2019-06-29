@@ -35,7 +35,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[Display overridden config](Displaying_overridden_configuration)  
 
 **SECURITY**  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Export compliance](Security_and_export_compliance)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Export compliance](Security-and-export-compliance)  
 
 **TESTING**  
     &nbsp;&nbsp;&nbsp;&nbsp;[Automation testing](Automation_testing)  

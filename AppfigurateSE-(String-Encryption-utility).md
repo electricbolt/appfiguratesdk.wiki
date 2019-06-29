@@ -2,7 +2,7 @@ AppfigurateSE (Appfigurate String Encryption) is a standalone app and a source e
 
 AppfigurateSE currently supports APLConfiguration subclasses written in Objective-C.
 
-AppfigurateSE is available for download from the Mac App Store.
+AppfigurateSE is available for download from the [Mac App Store](https://apps.apple.com/us/app/appfiguratese/id1466929147?ls=1&mt=12).
 
 ![StringEncryption](Images/StringEncryption.png)
 

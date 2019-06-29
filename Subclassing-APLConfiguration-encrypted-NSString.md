@@ -31,7 +31,7 @@ ENCRYPTED_STRING_PROPERTY_LIST_EDIT(url, @"https://[\\w\\.-]+\\.appfigurate.io/.
 
 For an iOS app where the `APLConfiguration` subclass has one public key use the `ENCRYPTED_STRING` macro for each list item in the `ENCRYPTED_STRING_PROPERTY_LIST_EDIT`.
 
-The first parameter of the `ENCRYPTED_STRING` macro is the plain text, and will be used by `DEBUG` builds. The second parameter of the `ENCRYPTED_STRING` macro is the cipher text, and will be used by `RELEASE` builds. To generate the cipher text, use the included [String Encryption](AppfigurateSE-(String-Encryption-utility)) macOS utility.
+The first parameter of the `ENCRYPTED_STRING` macro is the plain text, and will be used by `DEBUG` builds. The second parameter of the `ENCRYPTED_STRING` macro is the cipher text, and will be used by `RELEASE` builds. To generate the cipher text, use the macOS [AppfigurateSE](AppfigurateSE-(String-Encryption-utility)) String Encryption utility or source editor extension for Xcode.
 
 > Objective-C example
 
@@ -45,7 +45,7 @@ ENCRYPTED_STRING_PROPERTY_LIST_EDIT(url, @"https://[\\w\\.-]+\\.appfigurate.io/.
 
 For an iOS and watchOS app where the `APLConfiguration` subclass has two public keys, use the `ENCRYPTED_STRING_IOS_WATCHOS` macro for each list item in the `ENCRYPTED_STRING_PROPERTY_LIST_EDIT` macro. 
 
-The first parameter of the `ENCRYPTED_STRING` macro is the plain text, and will be used by `DEBUG` builds. The second and third parameters of the `ENCRYPTED_STRING` macro are the cipher text for iOS and watchOS apps, and will be used by `RELEASE` builds. To generate the cipher text, use the included [String Encryption](AppfigurateSE-(String-Encryption-utility)) macOS utility.
+The first parameter of the `ENCRYPTED_STRING` macro is the plain text, and will be used by `DEBUG` builds. The second and third parameters of the `ENCRYPTED_STRING` macro are the cipher text for iOS and watchOS apps, and will be used by `RELEASE` builds. To generate the cipher text, use the macOS [AppfigurateSE](AppfigurateSE-(String-Encryption-utility)) String Encryption utility or source editor extension for Xcode.
 
 > Objective-C example
 

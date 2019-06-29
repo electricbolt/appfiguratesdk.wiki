@@ -1,4 +1,4 @@
-&nbsp;&nbsp;[Add libAppfigurateLibrary.a to UI testing bundle](#add-libappfiguratelibrary-a-to-ui-testing-bundle)   
+&nbsp;&nbsp;[Add libAppfigurateLibrary.a to UI testing bundle](#step-1-add-libappfiguratelibrarya-to-ui-testing-bundle)   
 &nbsp;&nbsp;[Add APLConfiguration subclass to UI testing bundle](#)   
 &nbsp;&nbsp;[Ensure allowInvalidSignatures returns YES](#)   
 &nbsp;&nbsp;[Add a UIInterruptionMonitor](#)   

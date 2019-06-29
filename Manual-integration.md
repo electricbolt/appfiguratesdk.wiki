@@ -1,3 +1,10 @@
+&nbsp;&nbsp;[Run Appfigurate Simulator](#step-1-run-appfigurate-simulator)   
+&nbsp;&nbsp;[Edit Info.plist](#step-2-edit-infoplist)   
+&nbsp;&nbsp;[Add libAppfigurateLibrary.a](#step-3-add-libappfiguratelibrarya)   
+&nbsp;&nbsp;[Apply Search Paths](#step-4-apply-search-paths)   
+&nbsp;&nbsp;[Create APLConfiguration subclass](#step-5-create-aplconfiguration-subclass)   
+&nbsp;&nbsp;[Test your configuration subclass](#test-your-configuration-subclass)  
+
 The Appfigurate library can be embedded into your own app in 5 easy steps. In this guide, replace any references to `quickstart` with your own apps project name or target name (as appropriate).
 
 ### Step 1: Run Appfigurate Simulator

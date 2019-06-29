@@ -1,3 +1,10 @@
+&nbsp;&nbsp;[APLVersion function](#aplversion-function)   
+&nbsp;&nbsp;[APLAddConfigurationUpdatedListener function](#apladdconfigurationupdatedlistener-function)   
+&nbsp;&nbsp;[APLRemoveConfigurationUpdatedListener function](#aplremoveconfigurationupdatedlistener-function)   
+&nbsp;&nbsp;[APLAddConfigurationUpdatedBlock function](#apladdconfigurationupdatedblock-function)   
+&nbsp;&nbsp;[APLRemoveConfigurationUpdatedBlock function](#aplremoveconfigurationupdatedblock-function)   
+&nbsp;&nbsp;[APLSetLogging function](#aplsetlogging-function)   
+
 ### APLVersion function
 
 `NSString* _Nonnull APLVersion(void)`

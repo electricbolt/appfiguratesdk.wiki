@@ -1,9 +1,9 @@
-`NSInteger` is platform dependent, 32-bit signed values on 32-bit CPUs and 64-bit signed values on 64-bit CPUs. 
-
 &nbsp;&nbsp;[NSInteger slider implementation](#nsinteger-slider-implementation)   
 &nbsp;&nbsp;[NSInteger editable implementation](#nsinteger-editable-implementation)   
 &nbsp;&nbsp;[NSInteger list implementation](#nsinteger-list-implementation)   
 &nbsp;&nbsp;[NSInteger editable list implementation](#nsinteger-editable-list-implementation)   
+
+`NSInteger` is platform dependent, 32-bit signed values on 32-bit CPUs and 64-bit signed values on 64-bit CPUs. 
 
 The default value of a `NSInteger` is 0. You can change the default value of the property by assigning a new value 
 in an overridden `reset` method.

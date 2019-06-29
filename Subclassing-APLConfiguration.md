@@ -9,6 +9,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[publicKey method](#publickey-method)   
 &nbsp;&nbsp;&nbsp;&nbsp;[allowInvalidSignatures method](#allowinvalidsignatures-method-optional)   
 &nbsp;&nbsp;&nbsp;&nbsp;[reset method](#reset-method-optional)   
+&nbsp;&nbsp;&nbsp;&nbsp;[customIdentifier method](#customidentifier-method-optional)
 
 ## Supported property types
 

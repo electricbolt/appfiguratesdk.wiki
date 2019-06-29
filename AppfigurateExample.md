@@ -1,4 +1,4 @@
-Demonstrates all possible variations of the configuration property types: `BOOL`, `NSString`, `NSInteger`, `float`, `double`.
+Demonstrates all possible variations of the configuration property types: `BOOL`, `NSInteger`, `float`, `double`, plain text `NSString` and encrypted text `NSString`.
 This example is written in Objective-C and generates an iOS app. For a Swift language version see [SwiftExample](SwiftExample).
 
 #### Setup

@@ -6,6 +6,10 @@ For Appfigurate to be able to configure watchOS apps the following must be obser
 * When configuring with Appfigurate, the app on the watch **must** be running in the  foreground.
 * If your watchOS app uses `WCSessionDelegate`, then you may need to call `APLSessionDidReceiveMessage()` programmatically. See `WCSession` section of [Advanced configuration](Advanced_configuration).
 
+&nbsp;&nbsp;[Setup](#Setup)   
+&nbsp;&nbsp;[Reading current configuration](#reading-current-configuration)   
+&nbsp;&nbsp;[Changing and applying configuration](#changing-and-applying-configuration)   
+
 #### Setup
 
 * Launch Appfigurate on the paired iPhone.

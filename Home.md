@@ -53,13 +53,13 @@ Use the following Quick Start Guides to integrate the Appfigurate Library into y
 
 [Examples](Examples) - examples included in SDK.
 
-[Subclassing APLConfiguration](Subclassing_APLConfiguration) - methods to override in your APLConfiguration subclass.
+[Subclassing APLConfiguration](Subclassing-APLConfiguration) - methods to override in your APLConfiguration subclass.
 
 [Security and export compliance](Security_and_export_compliance) - best practices.
 
-[Advanced configuration](Advanced_configuration) - Info.plist options and app startup.
+[Advanced configuration](Advanced-configuration) - Info.plist options and app startup.
 
-[Additional library functions](Additional_functions) - listening for configuration changes.
+[Additional library functions](Additional-functions) - listening for configuration changes.
 
 [Displaying overridden configuration](Displaying_overridden_configuration) - in your iOS app.
 

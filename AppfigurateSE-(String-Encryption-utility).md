@@ -6,7 +6,7 @@ AppfigurateSE is available for download from the [Mac App Store](https://apps.ap
 
 ## Source Editor Extension for Xcode (Recommended method)
 
-Follow the instructions on the `Xcode Extension Installation` tab to enable the source editor extension inside Xcode. The source editor extension currently supports `APLConfiguration` subclasses written in Objective-C only. If you have a Swift subclass, use the Standalone app instructions below.
+Follow the instructions on the `Xcode Extension Installation` tab to enable the source editor extension inside Xcode. The source editor extension currently supports `APLConfiguration` subclasses written in Objective-C only.
 * In Xcode, open your `APLConfiguration` subclass .m source file.
 * Tap Editor ‣ Appfigurate ‣ Encrypt strings
 * All `ENCRYPTED_STRING` or `ENCRYPTED_STRING_IOS_WATCHOS` macro instances will be updated automatically with the generated encrypted text.

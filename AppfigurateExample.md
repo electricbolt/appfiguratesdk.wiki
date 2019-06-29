@@ -3,6 +3,11 @@ This example is written in Objective-C and generates an iOS app. For a Swift lan
 
 &nbsp;&nbsp;[Setup](#Setup)   
 &nbsp;&nbsp;[Reading current configuration](#reading-current-configuration)   
+&nbsp;&nbsp;[Changing and applying configuration](#changing-and-applying-configuration)
+&nbsp;&nbsp;[Resetting configuration](#resetting-configuration)
+&nbsp;&nbsp;[Testing allowInvalidSignatures](#testing-allowinvalidsignatures)
+&nbsp;&nbsp;[Embedding the real public key](#embedding-the-real-public-key)
+&nbsp;&nbsp;[Testing using a fake private key](#testing-using-a-fake-private-key)
 
 #### Setup
 

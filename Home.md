@@ -10,9 +10,9 @@ Appfigurate™ is a suite of tools for iOS and watchOS developers and testers, t
 
 ![iPhone](Images/LetterLearner_iPhone.png)
 
-### iPad Split View & Slide Over multitasking compatible
+### iPadOS Split View & Slide Over Multitasking
 
-![iPad Multitasking](Images/LetterLearner_iPad.png)
+![iPad multitasking](Images/LetterLearner_iPad.png)
 
 ## Features
 

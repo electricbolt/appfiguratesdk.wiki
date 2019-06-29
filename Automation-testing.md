@@ -1,9 +1,9 @@
 &nbsp;&nbsp;[Add libAppfigurateLibrary.a to UI testing bundle](#step-1-add-libappfiguratelibrarya-to-ui-testing-bundle)   
-&nbsp;&nbsp;[Add APLConfiguration subclass to UI testing bundle](#)   
-&nbsp;&nbsp;[Ensure allowInvalidSignatures returns YES](#)   
-&nbsp;&nbsp;[Add a UIInterruptionMonitor](#)   
-&nbsp;&nbsp;[Create instance of APLConfiguration subclass](#)   
-&nbsp;&nbsp;[Apply configuration to XCUIApplication](#)   
+&nbsp;&nbsp;[Add APLConfiguration subclass to UI testing bundle](#step-2-add-aplconfiguration-subclass-to-ui-testing-bundle)   
+&nbsp;&nbsp;[Ensure allowInvalidSignatures returns YES](#step-3-ensure-allowinvalidsignatures-returns-yes)   
+&nbsp;&nbsp;[Add a UIInterruptionMonitor](#step-4-add-a-uiinterruptionmonitor)   
+&nbsp;&nbsp;[Create instance of APLConfiguration subclass](#step-5-create-instance-of-aplconfiguration-subclass)   
+&nbsp;&nbsp;[Apply configuration to XCUIApplication](#step-6-apply-configuration-to-xcuiapplication)   
 
 Appfigurate can change the configuration of an iOS app being automation tested using `XCTestCase`.
 

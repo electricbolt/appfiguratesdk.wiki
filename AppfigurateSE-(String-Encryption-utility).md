@@ -4,6 +4,8 @@ AppfigurateSE (Appfigurate String Encryption) is a standalone app and a source e
 &nbsp;&nbsp;[Standalone app](#standalone-app)   
 &nbsp;&nbsp;&nbsp;&nbsp;[ENCRYPTED_STRING macro](#encrypted_string-macro)   
 &nbsp;&nbsp;&nbsp;&nbsp;[ENCRYPTED_STRING_IOS_WATCHOS macro](#encrypted_string_ios_watchos-macro)   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[iOS](#ios)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[watchOS](#watchos)
 
 AppfigurateSE is available for download from the [Mac App Store](https://apps.apple.com/us/app/appfiguratese/id1466929147?ls=1&mt=12).
 

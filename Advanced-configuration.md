@@ -9,6 +9,8 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessibility](#aplkeychainaccessibility-optional)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessGroup](#aplkeychainaccessgroup-optional)   
 &nbsp;&nbsp;[Key availability by platform](#key-availability-by-platform)
+&nbsp;&nbsp;[WCSession](#wcsession)
+&nbsp;&nbsp;[Standard Info.plist behaviour](#standard-infoplist-behaviour)
 
 ## Application startup
 

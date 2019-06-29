@@ -4,7 +4,7 @@
 
 **INTEGRATION**  
     &nbsp;&nbsp;&nbsp;&nbsp;[CocoaPods](CocoaPods-integration)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Carthage](Carthage_integration)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Carthage](Carthage-integration)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Manual](Manual_integration) 
 
 **[EXAMPLES](Examples)**  

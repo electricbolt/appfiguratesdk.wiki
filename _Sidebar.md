@@ -37,6 +37,7 @@
 **SECURITY**  
     &nbsp;&nbsp;&nbsp;&nbsp;[Export compliance](Security-and-export-compliance)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Best practices](Security-and-export-compliance#security-best-practices)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[App Store compliance](Security-and-export-compliance#app-store-compliance)   
 
 **TESTING**  
     &nbsp;&nbsp;&nbsp;&nbsp;[Automation testing](Automation_testing)  

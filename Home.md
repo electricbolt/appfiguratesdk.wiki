@@ -24,7 +24,7 @@ Configure iOS 8.0+ app extensions | ![Tick](Images/greentick.png) | ![Tick](Imag
 Configure watchOS 2.0+ app extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Configure watchOS 3.0+ app intent extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Configure iOS UI automation tests | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
-Supports iPad multitasking | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+Supports iPadOS multitasking | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Apply configuration locally | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Apply configuration remotely (via SMS/Email) |  | ![Tick](Images/greentick.png)
 Your apps metadata shared across all Simulators | ![Tick](Images/greentick.png) |

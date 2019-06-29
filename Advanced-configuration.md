@@ -4,10 +4,10 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[watchOS app extensions](#watchos-app-extensions)   
 &nbsp;&nbsp;&nbsp;&nbsp;[watchOS intent extensions](#watchos-intent-extensions)
 &nbsp;&nbsp;[Info.plist configuration](#info.plist-configuration)   
-&nbsp;&nbsp;&nbsp;&nbsp;[APLInstallDelegateMethods](#aplinstalldelegatemethods)   
-&nbsp;&nbsp;&nbsp;&nbsp;[APLLogging](#apllogging)   
-&nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessibility](#aplkeychainaccessibility)   
-&nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessGroup](#aplkeychainaccessgroup)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLInstallDelegateMethods](#aplinstalldelegatemethods-optional)    
+&nbsp;&nbsp;&nbsp;&nbsp;[APLLogging](#apllogging-optional)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessibility](#aplkeychainaccessibility-optional)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessGroup](#aplkeychainaccessgroup-optional)   
 
 ## Application startup
 

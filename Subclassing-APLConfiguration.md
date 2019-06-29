@@ -1,7 +1,7 @@
-&nbsp;&nbsp;[Supported property types](supported-property-types)   
-&nbsp;&nbsp;[UISlider icon types](uislider-icon-types)   
-&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderSpeed](apliconsliderspeed)   
-&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderCapacity](apliconslidercapacity)   
+&nbsp;&nbsp;[Supported property types](#supported-property-types)   
+&nbsp;&nbsp;[UISlider icon types](#uislider-icon-types)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderSpeed](#apliconsliderspeed)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderCapacity](#apliconslidercapacity)   
 
 ## Supported property types
 

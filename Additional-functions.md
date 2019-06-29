@@ -15,7 +15,7 @@ Returns the version of the Appfigurate library in the format "major.minor.patch"
 
 `APLAddConfigurationUpdatedListener(_Nonnull id<APLConfigurationUpdated> target)`
 
-Registers a delegate method that will be called back when Appfigurate has updated the configuration of the app or extension. See also [APLAddConfigurationUpdateBlock](#apladdconfigurationupdatedblock-function) function for block based callback.
+Registers a delegate method that will be called back when Appfigurate has updated the configuration of the app or extension. See also [APLAddConfigurationUpdatedBlock](#apladdconfigurationupdatedblock-function) function for block based callback.
 
 > Objective-C example
 
@@ -56,7 +56,7 @@ func configurationUpdated(_ notification: Notification?) {
 
 `void APLRemoveConfigurationUpdatedListener(_Nonnull id<APLConfigurationUpdated> target)`
 
-Unregisters the delegate method that will be called back when Appfigurate has updated the configuration of the app or extension. See also [APLRemoveConfigurationUpdateBlock](#aplremoveconfigurationupdatedblock-function) function.
+Unregisters the delegate method that will be called back when Appfigurate has updated the configuration of the app or extension. See also [APLRemoveConfigurationUpdatedBlock](#aplremoveconfigurationupdatedblock-function) function.
 
 *iOS8*: you must call this method before deallocating the target. 
 
@@ -66,7 +66,7 @@ Unregisters the delegate method that will be called back when Appfigurate has up
 
 `id<NSObject> APLAddConfigurationUpdatedListener(_Nonnull APLConfigurationUpdatedBlock block)`
 
-Registers a block that will be called back when Appfigurate has updated the configuration of the app or extension. Returns: an opaque object to act as the observer to be passed into the `APLRemoveConfigurationUpdateBlock` function. See also [APLAddConfigurationUpdateListener](#apladdconfigurationupdatelistener-function) function for delegate based callback.
+Registers a block that will be called back when Appfigurate has updated the configuration of the app or extension. Returns: an opaque object to act as the observer to be passed into the `APLRemoveConfigurationUpdateBlock` function. See also [APLAddConfigurationUpdatedListener](#apladdconfigurationupdatedlistener-function) function for delegate based callback.
 
 > Objective-C example
 
@@ -102,7 +102,7 @@ override func viewDidLoad() {
 
 Unregisters the block that will be called back when Appfigurate has updated 
 the configuration of the app or extension. You must call this method before the block is deallocated. The observer argument is the result of 
-`APLAddConfigurationUpdatedBlock()`. See also [APLRemoveConfigurationUpdateListener](#aplremoveconfigurationupdatelistener-function) function for delegate based callback.
+`APLAddConfigurationUpdatedBlock()`. See also [APLRemoveConfigurationUpdatedListener](#aplremoveconfigurationupdatedlistener-function) function for delegate based callback.
 
 ### APLSetLogging function
 

@@ -40,4 +40,4 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[App Store compliance](Security-and-export-compliance#app-store-compliance)   
 
 **TESTING**  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Automation testing](Automation_testing)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Automation testing](Automation-testing)  

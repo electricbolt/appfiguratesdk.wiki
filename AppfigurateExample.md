@@ -1,6 +1,8 @@
 Demonstrates all possible variations of the configuration property types: [BOOL](Subclassing_APLConfiguration_BOOL), [NSInteger](Subclassing_APLConfiguration_NSInteger), [float](Subclassing_APLConfiguration_float), [double](Subclassing_APLConfiguration_double), [plain NSString](Subclassing-APLConfiguration-plain-NSString) and [encrypted NSString](Subclassing-APLConfiguration-encrypted-NSString).
 This example is written in Objective-C and generates an iOS app. For a Swift language version see [SwiftExample](SwiftExample).
 
+[Setup](#Setup)
+
 #### Setup
 
 * Select `AppfigurateExample (iOS)` in Xcode scheme. Tap run to install into the Simulator (or connected device). The app will display the following screen:

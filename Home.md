@@ -55,7 +55,7 @@ Use the following Quick Start Guides to integrate the Appfigurate Library into y
 
 [Subclassing APLConfiguration](Subclassing-APLConfiguration) - methods to override in your APLConfiguration subclass.
 
-[Security and export compliance](Security_and_export_compliance) - best practices.
+[Security and export compliance](Security-and-export-compliance) - best practices.
 
 [Advanced configuration](Advanced-configuration) - Info.plist options and app startup.
 

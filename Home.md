@@ -63,4 +63,4 @@ Use the following Quick Start Guides to integrate the Appfigurate Library into y
 
 [Displaying overridden configuration](Displaying_overridden_configuration) - in your iOS app.
 
-[XCUITest automation testing](Automation_testing) - using Appfigurate to simplify your automation testing.
+[XCUITest automation testing](Automation-testing) - using Appfigurate to simplify your automation testing.

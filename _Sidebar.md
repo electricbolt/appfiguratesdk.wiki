@@ -23,7 +23,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[double](Subclassing_APLConfiguration_double)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[plain NSString](Subclassing_APLConfiguration_plain_NSString)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[encrypted NSString](Subclassing_APLConfiguration_encrypted_NSString)  
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[StringEncryption utility](StringEncryption_utility)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[StringEncryption utility](AppfigurateSE-(String-Encryption-utility))  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[UISlider icon types](Subclassing_APLConfiguration#uislider-icon-types)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Overrides](Subclassing_APLConfiguration#aplconfiguration-overrides)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Advanced configuration](Advanced_configuration)  

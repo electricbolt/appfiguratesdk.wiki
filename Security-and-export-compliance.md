@@ -2,7 +2,11 @@
 &nbsp;&nbsp;[Appfigurate database encryption](#appfigurate-database-encryption)   
 &nbsp;&nbsp;[App metadata exports & backup](#app-metadata-exports--backup)   
 &nbsp;&nbsp;[Security best practices](#security-best-practices)   
-&nbsp;&nbsp;[App Store compliance](#app-store-compliance)
+&nbsp;&nbsp;&nbsp;&nbsp;[Protecting your app metadata](#1-protecting-your-app-metadata)   
+&nbsp;&nbsp;&nbsp;&nbsp;[Use an invalid private key for development](#2-use-an-invalid-private-key-for-development)   
+&nbsp;&nbsp;&nbsp;&nbsp;[Sharing between team members](#3-sharing-between-team-members)   
+&nbsp;&nbsp;&nbsp;&nbsp;[Release builds](#4-release-builds)   
+&nbsp;&nbsp;[App Store compliance](#app-store-compliance)   
 
 ## Export compliance for your apps
 

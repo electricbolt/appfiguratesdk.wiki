@@ -10,7 +10,7 @@
 **[EXAMPLES](Examples)**  
     &nbsp;&nbsp;&nbsp;&nbsp;[AppfigurateExample](AppfigurateExample)  
     &nbsp;&nbsp;&nbsp;&nbsp;[SwiftExample](SwiftExample)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[ActionExample Extension](ActionExample_Extension)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[ActionExample Extension](ActionExample-Extension)  
     &nbsp;&nbsp;&nbsp;&nbsp;[WatchExample](WatchExample)  
     &nbsp;&nbsp;&nbsp;&nbsp;[WatchExample Intent Extension](WatchExample_Intent_Extension)  
 

@@ -1,4 +1,4 @@
-The following error messages can be output from source editor extension:
+The following error messages can be output from the Source editor extension for Xcode:
 
 Error | Fix
 ----- | ---

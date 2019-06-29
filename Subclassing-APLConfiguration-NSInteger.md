@@ -2,6 +2,11 @@
 
 `@property(assign) NSInteger propertyName;`
 
+&nbsp;&nbsp;[NSInteger slider implementation](#nsinteger-slider-implementation)
+&nbsp;&nbsp;[NSInteger editable implementation](#nsinteger-editable-implementation)
+&nbsp;&nbsp;[NSInteger list implementation](#nsinteger-list-implementation)
+&nbsp;&nbsp;[NSInteger editable list implementation](#nsinteger-editable-list-implementation)
+
 #### NSInteger slider implementation
 
 `INT_PROPERTY_SLIDER(propertyName, minValue, maxValue, icon, description)`

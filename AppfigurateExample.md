@@ -150,6 +150,7 @@ STRING_PROPERTY_LIST_EDIT(serverURL, @"https:\\/\\/[\\w\\.-]+\\.yourappserver.co
 
 ![Appfigurate AppfigurateExample public key hash](Images/iOSExampleStep6.png)
 
+* Because the ExampleConfiguration contains encrypted string values, we'll need to regenerate the encrypted values using the newly pasted public key. To do this, use the [AppfigurateSE](AppfigurateSE-(String-Encryption-utility)) String Encryption utility's Source editor extension for Xcode. In Xcode, tap Editor > Appfigurate > Encrypt Strings.
 * In Xcode, tap run to reinstall AppfigurateExample with the updated code.
 * Once AppfigurateExample is installed, relaunch Appfigurate.
 * Tap `Example x.y.z`. The screen will briefly flash and control will be given back to Appfigurate. The current configuration of AppfigurateExample will be displayed.

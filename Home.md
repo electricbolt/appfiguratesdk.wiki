@@ -51,6 +51,8 @@ Use the following Quick Start Guides to integrate the Appfigurate Library into y
 
 ## Further documentation
 
+[API docs](https://www.electricbolt.co.nz/api/) - Objective-C & Swift.
+
 [Examples](Examples) - examples included in SDK.
 
 [Subclassing APLConfiguration](Subclassing-APLConfiguration) - methods to override in your APLConfiguration subclass.

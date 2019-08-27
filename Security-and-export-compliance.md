@@ -64,7 +64,7 @@ If you need to share an app's metadata (with the real private key) across device
 
 When including Appfigurate library into release builds (App Store/TestFlight Beta/Enterprise), you should ensure that:
 
-1. Your `APLConfiguration` subclass doesn't contain any non-public information that could be used for malicious purposes. e.g. internal server names.
+1. Your `APLConfiguration` subclass doesn't contain any non-public information that could be used for malicious purposes. e.g. internal server names. You should also consider using [encrypted strings](./Subclassing-APLConfiguration-encrypted-NSString).
 2. If you have overridden the default behaviour of `APLConfiguration.allowInvalidSignatures`, that you've checked it returns the correct value for debug and release builds. To test this, use Appfigurate to read the current configuration of your app. If the release build reports `! Debug build - App allows invalid signatures` then your implementation of `APLConfiguration.allowInvalidSignatures` is wrong.
 3. You can test applying configuration using an invalid signature by long-pressing the `Apply⌄` button, then tapping the `? Apply invalid to this device` action. Your app will be launched with a configuration payload signed by an invalid key. If the configuration is successfully applied, then your implementation of `APLConfiguration.allowInvalidSignatures` is incorrect.
 

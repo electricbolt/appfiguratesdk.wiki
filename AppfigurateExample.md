@@ -1,4 +1,12 @@
-Demonstrates all possible variations of the configuration property types: `BOOL`, `NSString`, `NSInteger`, `float`, `double`.
+&nbsp;&nbsp;[Setup](#Setup)   
+&nbsp;&nbsp;[Reading current configuration](#reading-current-configuration)   
+&nbsp;&nbsp;[Changing and applying configuration](#changing-and-applying-configuration)   
+&nbsp;&nbsp;[Resetting configuration](#resetting-configuration)   
+&nbsp;&nbsp;[Testing allowInvalidSignatures](#testing-allowinvalidsignatures)   
+&nbsp;&nbsp;[Embedding the real public key](#embedding-the-real-public-key)   
+&nbsp;&nbsp;[Testing using a fake private key](#testing-using-a-fake-private-key)   
+
+Demonstrates all possible variations of the configuration property types: [BOOL](Subclassing-APLConfiguration-BOOL), [NSInteger](Subclassing-APLConfiguration-NSInteger), [float](Subclassing-APLConfiguration-float), [double](Subclassing-APLConfiguration-double), [plain NSString](Subclassing-APLConfiguration-plain-NSString) and [encrypted NSString](Subclassing-APLConfiguration-encrypted-NSString).
 This example is written in Objective-C and generates an iOS app. For a Swift language version see [SwiftExample](SwiftExample).
 
 #### Setup
@@ -43,7 +51,7 @@ We are now ready to apply the updated configuration to the AppfigurateExample ap
 ![AppfigurateExample screen](Images/iOSExampleStep3.png)
 
 * The configuration is persisted to the keychain, and will reset to defaults after 7 days.
-* The `APLConfigurationLabel` on the left hand side of the view controller is optional. For more information see [displaying overridden configuration](Displaying overridden configuration).
+* The `APLConfigurationLabel` on the left hand side of the view controller is optional. For more information see [displaying overridden configuration](Displaying_overridden_configuration).
 
 #### Resetting configuration
 
@@ -150,6 +158,7 @@ STRING_PROPERTY_LIST_EDIT(serverURL, @"https:\\/\\/[\\w\\.-]+\\.yourappserver.co
 
 ![Appfigurate AppfigurateExample public key hash](Images/iOSExampleStep6.png)
 
+* Because the ExampleConfiguration contains encrypted string values, we'll need to regenerate the encrypted values using your newly pasted public key. To do this, use the [AppfigurateSE](AppfigurateSE-(String-Encryption-utility))  Source editor extension for Xcode. In Xcode, tap Tap Editor ‣ Appfigurate ‣ Encrypt strings. All ENCRYPTED_STRING or ENCRYPTED_STRING_IOS_WATCHOS macro instances will be updated automatically with the generated encrypted text.
 * In Xcode, tap run to reinstall AppfigurateExample with the updated code.
 * Once AppfigurateExample is installed, relaunch Appfigurate.
 * Tap `Example x.y.z`. The screen will briefly flash and control will be given back to Appfigurate. The current configuration of AppfigurateExample will be displayed.

@@ -1,3 +1,17 @@
+&nbsp;&nbsp;[Application startup](#application-startup)   
+&nbsp;&nbsp;&nbsp;&nbsp;[iOS apps](#ios-apps)   
+&nbsp;&nbsp;&nbsp;&nbsp;[iOS app extensions](#ios-app-extensions)   
+&nbsp;&nbsp;&nbsp;&nbsp;[watchOS app extensions](#watchos-app-extensions)   
+&nbsp;&nbsp;&nbsp;&nbsp;[watchOS intent extensions](#watchos-intent-extensions)   
+&nbsp;&nbsp;[Info.plist configuration](#infoplist-configuration)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLInstallDelegateMethods](#aplinstalldelegatemethods-optional)    
+&nbsp;&nbsp;&nbsp;&nbsp;[APLLogging](#apllogging-optional)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessibility](#aplkeychainaccessibility-optional)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessGroup](#aplkeychainaccessgroup-optional)   
+&nbsp;&nbsp;&nbsp;&nbsp;[Key availability by platform](#key-availability-by-platform)   
+&nbsp;&nbsp;[WCSession](#wcsession)   
+&nbsp;&nbsp;[Standard Info.plist behaviour](#standard-infoplist-behaviour)   
+
 ## Application startup
 
 ### iOS apps
@@ -135,7 +149,7 @@ To enable debug logging in the Appfigurate library early on, add the `APLLogging
 
 The default value of `APLLogging` is false. You should not need to enable this to true unless you are having trouble integrating the library. It is best practice not to ship an app with this key set to true.
 
-You can also call [APLSetLogging()](Additional_functions#aplsetlogging-function) function to achieve the same result in code.
+You can also call [APLSetLogging()](Additional-functions#aplsetlogging-function) function to achieve the same result in code.
 
 #### APLKeychainAccessibility (optional)
 

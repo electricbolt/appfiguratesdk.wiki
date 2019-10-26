@@ -5,7 +5,7 @@ For Appfigurate to be able to configure app extensions the following must be obs
 * `APLConfiguration` subclass must be shared between the iOS app and app extension.
 * Since the configuration is stored in the keychain, the keychain must be shared between the iOS app and app extension.
 
-For more information on keychain sharing and associated `Info.plist` attributes, see [Advanced Configuration](Advanced_configuration).
+For more information on keychain sharing and associated `Info.plist` attributes, see [Advanced Configuration](Advanced-configuration).
 
 #### Setup
 

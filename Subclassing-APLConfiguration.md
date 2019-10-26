@@ -1,18 +1,26 @@
+&nbsp;&nbsp;[Supported property types](#supported-property-types)   
+&nbsp;&nbsp;[UISlider icon types](#uislider-icon-types)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderSpeed](#apliconsliderspeed)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderCapacity](#apliconslidercapacity)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderNumeric](#apliconslidernumeric)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderBrightness](#apliconsliderbrightness)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderVolume](#apliconslidervolume)   
+&nbsp;&nbsp;[APLConfiguration overrides](#aplconfiguration-overrides)   
+&nbsp;&nbsp;&nbsp;&nbsp;[publicKey method](#publickey-method)   
+&nbsp;&nbsp;&nbsp;&nbsp;[allowInvalidSignatures method](#allowinvalidsignatures-method-optional)   
+&nbsp;&nbsp;&nbsp;&nbsp;[reset method](#reset-method-optional)   
+&nbsp;&nbsp;&nbsp;&nbsp;[customIdentifier method](#customidentifier-method-optional)
+
 ## Supported property types
 
 Appfigurate supports the following types of properties:
 
-[BOOL](Subclassing_APLConfiguration_BOOL)
-
-[NSInteger](Subclassing_APLConfiguration_NSInteger)
-
-[float](Subclassing_APLConfiguration_float)
-
-[double](Subclassing_APLConfiguration_double)
-
-[NSString](Subclassing_APLConfiguration_plain_NSString) - plain text
-
-[NSString](Subclassing_APLConfiguration_encrypted_NSString) - encrypted text
+[BOOL](Subclassing-APLConfiguration-BOOL)   
+[NSInteger](Subclassing-APLConfiguration-NSInteger)   
+[float](Subclassing-APLConfiguration-float)   
+[double](Subclassing-APLConfiguration-double)   
+[NSString](Subclassing-APLConfiguration-plain-NSString) - plain text   
+[NSString](Subclassing-APLConfiguration-encrypted-NSString) - encrypted text   
 
 ## UISlider icon types
 

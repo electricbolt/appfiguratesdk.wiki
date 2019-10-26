@@ -1,3 +1,13 @@
+&nbsp;&nbsp;[Export compliance for your apps](#export-compliance-for-your-apps)   
+&nbsp;&nbsp;[Appfigurate database encryption](#appfigurate-database-encryption)   
+&nbsp;&nbsp;[App metadata exports & backup](#app-metadata-exports--backup)   
+&nbsp;&nbsp;[Security best practices](#security-best-practices)   
+&nbsp;&nbsp;&nbsp;&nbsp;[Protecting your app metadata](#1-protecting-your-app-metadata)   
+&nbsp;&nbsp;&nbsp;&nbsp;[Use an invalid private key for development](#2-use-an-invalid-private-key-for-development)   
+&nbsp;&nbsp;&nbsp;&nbsp;[Sharing between team members](#3-sharing-between-team-members)   
+&nbsp;&nbsp;&nbsp;&nbsp;[Release builds](#4-release-builds)   
+&nbsp;&nbsp;[App Store compliance](#app-store-compliance)   
+
 ## Export compliance for your apps
 
 libAppfigurateLibrary.a and libAppfigurateWatchLibrary.a (that you integrate into your apps) do not include or use any cryptographic routines as stated in Category 5 Part 2 of the U.S. Encryption and Export Administration Regulations (EAR).
@@ -48,13 +58,13 @@ Delete the (real) app from Appfigurate. Generate a new app using the same URL Sc
 You will now be able to use Appfigurate for development against debug builds without requiring the real private key. Ensure that you **do not** replace the public key in the `APLConfiguration.publicKey` method with the newly generated app's public key.
 
 ### 3. Sharing between team members
-If you need to share an app's metadata (with the real private key) across devices in your team, you should limit the ability to re-export the app's metadata on the new device. You can do this when exporting from your device by setting the `Re-export` switch to off. When the app's metadata is imported to the new device, it will not be exportable from that device.
+If you need to share an app's metadata (with the real private key) across devices in your team, you should limit the ability to re-export the app's metadata on the new device. You can do this when exporting from your device by setting the `Re-export` switch to off. When the app's metadata is imported to the new device, it will not be exportable from that device. You can import/export app metadata using one of the following methods: Console, Clipboard, Mail, Message, Document Picker, Mac Finder (Simulator only), QR code, Multipeer connectivity (Wi-Fi/Bluetooth).
 
 ### 4. Release builds
 
 When including Appfigurate library into release builds (App Store/TestFlight Beta/Enterprise), you should ensure that:
 
-1. Your `APLConfiguration` subclass doesn't contain any non-public information that could be used for malicious purposes. e.g. internal server names.
+1. Your `APLConfiguration` subclass doesn't contain any non-public information that could be used for malicious purposes. e.g. internal server names. You should also consider using [encrypted strings](./Subclassing-APLConfiguration-encrypted-NSString).
 2. If you have overridden the default behaviour of `APLConfiguration.allowInvalidSignatures`, that you've checked it returns the correct value for debug and release builds. To test this, use Appfigurate to read the current configuration of your app. If the release build reports `! Debug build - App allows invalid signatures` then your implementation of `APLConfiguration.allowInvalidSignatures` is wrong.
 3. You can test applying configuration using an invalid signature by long-pressing the `Apply⌄` button, then tapping the `? Apply invalid to this device` action. Your app will be launched with a configuration payload signed by an invalid key. If the configuration is successfully applied, then your implementation of `APLConfiguration.allowInvalidSignatures` is incorrect.
 

@@ -1,4 +1,11 @@
-`double` is an 8 byte floating point type with an approximate range of 2.3E-308 to 1.7E+308. The default value of a `double` is 0.0. You can change the default value of the property by assigning a new value in an overridden `reset` method.
+&nbsp;&nbsp;[double slider implementation](#double-slider-implementation)   
+&nbsp;&nbsp;[double editable implementation](#double-editable-implementation)   
+&nbsp;&nbsp;[double list implementation](#double-list-implementation)   
+&nbsp;&nbsp;[double editable list implementation](#double-editable-list-implementation)   
+
+`double` is an 8 byte floating point type with an approximate range of 2.3E-308 to 1.7E+308. 
+
+The default value of a `double` is 0.0. You can change the default value of the property by assigning a new value in an overridden `reset` method.
 
 `@property(assign) double propertyName;`
 

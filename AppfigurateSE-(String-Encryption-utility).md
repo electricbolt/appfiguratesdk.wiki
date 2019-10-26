@@ -1,14 +1,34 @@
-The StringEncryption utility is used in conjunction with the `ENCRYPTED_STRING` and `ENCRYPTED_STRING_IOS_WATCHOS` macros. 
+&nbsp;&nbsp;[Source editor extension for Xcode](#source-editor-extension-for-xcode-recommended-method)   
+&nbsp;&nbsp;[Standalone app](#standalone-app)   
+&nbsp;&nbsp;&nbsp;&nbsp;[ENCRYPTED_STRING macro](#encrypted_string-macro)   
+&nbsp;&nbsp;&nbsp;&nbsp;[ENCRYPTED_STRING_IOS_WATCHOS macro](#encrypted_string_ios_watchos-macro)   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[iOS](#ios)   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[watchOS](#watchos)   
 
-The StringEncryption utility is included in the root of the repository, and is signed and notarized for macOS' Gatekeeper.
+AppfigurateSE (Appfigurate String Encryption) is a standalone app and a source editor extension for Xcode that generates the encrypted versions of configurable strings in your `APLConfiguration` subclass.
+
+AppfigurateSE is available for download from the [Mac App Store](https://apps.apple.com/us/app/appfiguratese/id1466929147?ls=1&mt=12).
 
 ![StringEncryption](Images/StringEncryption.png)
+
+## Source editor extension for Xcode (Recommended method)
+
+Follow the instructions on the `Xcode Extension Installation` tab to enable the source editor extension inside Xcode. The source editor extension currently supports `APLConfiguration` subclasses written in Objective-C only.
+* In Xcode, open your `APLConfiguration` subclass .m source file.
+* Tap Editor ‣ Appfigurate ‣ Encrypt strings.
+* All `ENCRYPTED_STRING` or `ENCRYPTED_STRING_IOS_WATCHOS` macro instances will be updated automatically with the generated encrypted text.
+
+If the source editor extension could not parse your .m source file, an error message will be displayed at the top of the Xcode source editor window. Follow these [Troubleshooting](Source-editor-extension-troubleshooting) tips.
+
+## Standalone app
+
+To manually generate the encrypted versions of your configurable strings:
 
 ### `ENCRYPTED_STRING` macro
 
 For an iOS app where the `APLConfiguration` subclass has one public key use the `ENCRYPTED_STRING` macro for each list item in the `ENCRYPTED_STRING_PROPERTY_LIST_EDIT`.
 
-Step 1. Copy the public key from the `publicKey` method of your APLConfiguration subclass in Xcode.
+Step 1. Copy the public key from the `publicKey` method of your `APLConfiguration` subclass in Xcode.
 
 > Objective-C
 
@@ -26,7 +46,7 @@ Step 1. Copy the public key from the `publicKey` method of your APLConfiguration
 }
 ```
 
-You can copy the multi line string including the `return` keyword and line breaks as follows:
+You can copy the multi line string including the `return` keyword and line breaks as follows (do not include any comments or #if macros):
 
 ```objc
     return @"-----BEGIN PUBLIC KEY-----\n" \
@@ -40,7 +60,7 @@ You can copy the multi line string including the `return` keyword and line break
         "-----END PUBLIC KEY-----\n";
 ```
 
-Step 2. Paste the public key into the StringEncryption app's Public Key text field. The public key will be reformatted automatically.
+Step 2. Paste the public key into AppfigurateSE's Public Key text field. The public key will be reformatted automatically.
 
 Step 3. Copy the plain text from the first parameter of the `ENCRYPTED_STRING` macro in Xcode.
 
@@ -58,11 +78,11 @@ Copy just the plain text value without surrounding quotes as follows:
 https://dev.appfigurate.io/list
 ```
 
-Step 4. Paste the plain text value into the Plain text field of the StringEncryption app.
+Step 4. Paste the plain text value into the Plain text field of the AppfigurateSE app.
 
-The cipher text will be computed automatically and placed into the Encrypted text field of the StringEncryption app.
+The cipher text will be computed automatically and placed into the Encrypted text field of the AppfigurateSE app.
 
-Step 5. Copy the Encrypted text field from the StringEncryption app and paste into the 2nd parameter of the `ENCRYPTED_STRING` macro in Xcode:
+Step 5. Copy the Encrypted text field from the AppfigurateSE app and paste into the 2nd parameter of the `ENCRYPTED_STRING` macro in Xcode:
 
 ```objc
 ENCRYPTED_STRING_PROPERTY_LIST_EDIT(
@@ -79,7 +99,7 @@ For an iOS and watchOS app where the `APLConfiguration` subclass has two public 
 
 ##### iOS
 
-Step 1. Copy the iOS public key from the `publicKey` method of your APLConfiguration subclass in Xcode.
+Step 1. Copy the iOS public key from the `publicKey` method of your `APLConfiguration` subclass in Xcode.
 
 > Objective-C
 
@@ -110,7 +130,7 @@ Step 1. Copy the iOS public key from the `publicKey` method of your APLConfigura
 }
 ```
 
-You can copy the multi line string including the `return` keyword and line breaks as follows:
+You can copy the multi line string including the `return` keyword and line breaks as follows (do not include any comments or #if macros):
 
 ```objc
     return @"-----BEGIN PUBLIC KEY-----\n" \
@@ -124,7 +144,7 @@ You can copy the multi line string including the `return` keyword and line break
         "-----END PUBLIC KEY-----\n";
 ```
 
-Step 2. Paste the iOS public key into the StringEncryption app's Public Key text field. The public key will be reformatted automatically.
+Step 2. Paste the iOS public key into AppfigurateSE's Public Key text field. The public key will be reformatted automatically.
 
 Step 3. Copy the plain text from the first parameter of the `ENCRYPTED_STRING_IOS_WATCHOS` macro in Xcode.
 
@@ -142,11 +162,11 @@ Copy just the plain text value without surrounding quotes as follows:
 https://dev.appfigurate.io/list
 ```
 
-Step 4. Paste the plain text value into the Plain text field of the StringEncryption app.
+Step 4. Paste the plain text value into the Plain text field of the AppfigurateSE app.
 
-The cipher text will be computed automatically and placed into the Encrypted text field of the StringEncryption app.
+The cipher text will be computed automatically and placed into the Encrypted text field of the AppfigurateSE app.
 
-Step 5. Copy the Encrypted text field from the StringEncryption app and paste into the 2nd parameter of the `ENCRYPTED_STRING_IOS_WATCHOS` macro in Xcode:
+Step 5. Copy the Encrypted text field from the AppfigurateSE app and paste into the 2nd parameter of the `ENCRYPTED_STRING_IOS_WATCHOS` macro in Xcode:
 
 ```objc
 ENCRYPTED_STRING_PROPERTY_LIST_EDIT(
@@ -159,7 +179,7 @@ ENCRYPTED_STRING_PROPERTY_LIST_EDIT(
 
 ##### watchOS
 
-Step 1. Copy the watchOS public key from the `publicKey` method of your APLConfiguration subclass in Xcode.
+Step 1. Copy the watchOS public key from the `publicKey` method of your `APLConfiguration` subclass in Xcode.
 
 > Objective-C
 
@@ -190,7 +210,7 @@ Step 1. Copy the watchOS public key from the `publicKey` method of your APLConfi
 }
 ```
 
-You can copy the multi line string including the `return` keyword and line breaks as follows:
+You can copy the multi line string including the `return` keyword and line breaks as follows (do not include any comments or #if macros):
 
 ```objc
     return @"-----BEGIN PUBLIC KEY-----\n" \
@@ -204,7 +224,7 @@ You can copy the multi line string including the `return` keyword and line break
         "-----END PUBLIC KEY-----\n";
 ```
 
-Step 2. Paste the watchOS public key into the StringEncryption app's Public Key text field. The public key will be reformatted automatically.
+Step 2. Paste the watchOS public key into AppfigurateSE's Public Key text field. The public key will be reformatted automatically.
 
 Step 3. Copy the plain text from the first parameter of the `ENCRYPTED_STRING_IOS_WATCHOS` macro in Xcode.
 
@@ -224,11 +244,11 @@ Copy just the plain text value without surrounding quotes as follows:
 https://dev.appfigurate.io/list
 ```
 
-Step 4. Paste the plain text value into the Plain text field of the StringEncryption app.
+Step 4. Paste the plain text value into the Plain text field of the AppfigurateSE app.
 
-The cipher text will be computed automatically and placed into the Encrypted text field of the StringEncryption app.
+The cipher text will be computed automatically and placed into the Encrypted text field of the AppfigurateSE app.
 
-Step 5. Copy the Encrypted text field from the StringEncryption app and paste into the 3rd parameter of the `ENCRYPTED_STRING_IOS_WATCHOS` macro in Xcode:
+Step 5. Copy the Encrypted text field from the AppfigurateSE app and paste into the 3rd parameter of the `ENCRYPTED_STRING_IOS_WATCHOS` macro in Xcode:
 
 ```objc
 ENCRYPTED_STRING_PROPERTY_LIST_EDIT(

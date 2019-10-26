@@ -2,8 +2,8 @@ The following examples are included in the `AppfigurateExample/` directory of th
 
 * [AppfigurateExample](AppfigurateExample) - iOS app (ObjC)
 * [SwiftExample](SwiftExample) - iOS app (Swift)
-* [ActionExample Extension](ActionExample_Extension) - iOS app extension - embedded in AppfigurateExample (ObjC)
+* [ActionExample Extension](ActionExample-Extension) - iOS app extension - embedded in AppfigurateExample (ObjC)
 * [WatchExample](WatchExample) - watchOS app extension - embedded in AppfigurateExample (ObjC)
-* [WatchExample Intent Extension](Examples_WatchExampleIntentExtension) - watchOS intent extension - embedded in WatchExample (ObjC)
+* [WatchExample Intent Extension](WatchExample-Intent-Extension) - watchOS intent extension - embedded in WatchExample (ObjC)
 
 Before running any of these examples, ensure that you have installed Appfigurate Simulator (or device build from the [App Store](https://itunes.apple.com/us/app/appfigurate/id1332575368?ls=1&mt=8)).

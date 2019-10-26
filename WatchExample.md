@@ -1,10 +1,14 @@
+&nbsp;&nbsp;[Setup](#Setup)   
+&nbsp;&nbsp;[Reading current configuration](#reading-current-configuration)   
+&nbsp;&nbsp;[Changing and applying configuration](#changing-and-applying-configuration)   
+
 This example is written in Objective-C and generates a watchOS 2+ compatible app. 
 
 For Appfigurate to be able to configure watchOS apps the following must be observed:
 
 * `APLConfiguration` subclass can optionally be shared between the iOS app and watchOS app.
 * When configuring with Appfigurate, the app on the watch **must** be running in the  foreground.
-* If your watchOS app uses `WCSessionDelegate`, then you may need to call `APLSessionDidReceiveMessage()` programmatically. See `WCSession` section of [Advanced configuration](Advanced_configuration).
+* If your watchOS app uses `WCSessionDelegate`, then you may need to call `APLSessionDidReceiveMessage()` programmatically. See `WCSession` section of [Advanced configuration](Advanced-configuration).
 
 #### Setup
 

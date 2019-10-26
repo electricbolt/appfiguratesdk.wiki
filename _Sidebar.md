@@ -16,6 +16,7 @@
 
 **CONFIGURATION**  
     &nbsp;&nbsp;&nbsp;&nbsp;[APLConfiguration](Subclassing_APLConfiguration)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[actions](Subclassing_APLConfiguration_actions)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[BOOL](Subclassing_APLConfiguration_BOOL)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NSInteger](Subclassing_APLConfiguration_NSInteger)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[float](Subclassing_APLConfiguration_float)  

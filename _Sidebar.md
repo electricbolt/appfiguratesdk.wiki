@@ -12,7 +12,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[SwiftExample](SwiftExample)  
     &nbsp;&nbsp;&nbsp;&nbsp;[ActionExample Extension](ActionExample-Extension)  
     &nbsp;&nbsp;&nbsp;&nbsp;[WatchExample](WatchExample)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[WatchExample Intent Extension](WatchExample_Intent_Extension)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[WatchExample Intent Extension](WatchExample-Intent-Extension)  
 
 **CONFIGURATION**  
     &nbsp;&nbsp;&nbsp;&nbsp;[APLConfiguration](Subclassing-APLConfiguration)  

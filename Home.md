@@ -20,9 +20,9 @@ Feature                                 | Appfigurate Simulator | Appfigurate Ap
 --------------------------------------- | --------------------- | ---------------------
 Compatible with Xcode 10.3, Xcode 11.0+ | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 [Configure iOS 8.0+ apps](AppfigurateExample) | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
-Configure iOS 8.0+ app extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
-Configure watchOS 2.0+ app extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
-Configure watchOS 3.0+ app intent extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+[Configure iOS 8.0+ app extensions](ActionExample-Extension) | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+[Configure watchOS 2.0+ app extensions](WatchExample) | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+[Configure watchOS 3.0+ app intent extensions](WatchExample-Intent-Extension) | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 [Configure iOS UI automation tests](Automation-testing) | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Supports iOS 13 dark mode & iPad split view | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Execute custom action methods locally | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)

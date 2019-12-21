@@ -10,7 +10,7 @@ Appfigurate™ is a suite of tools for iOS and watchOS developers and testers, t
 
 ![iPhone](Images/LetterLearner_iPhone.png)
 
-### iPadOS Split View & Slide Over Multitasking
+### iPad split view
 
 ![iPad multitasking](Images/LetterLearner_iPad.png)
 
@@ -18,13 +18,14 @@ Appfigurate™ is a suite of tools for iOS and watchOS developers and testers, t
 
 Feature                                 | Appfigurate Simulator | Appfigurate App Store
 --------------------------------------- | --------------------- | ---------------------
-Compatible with Xcode 10.1+, Xcode 11.0 beta 5 | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+Compatible with Xcode 10.3, Xcode 11.0+ | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Configure iOS 8.0+ apps | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Configure iOS 8.0+ app extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Configure watchOS 2.0+ app extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Configure watchOS 3.0+ app intent extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Configure iOS UI automation tests | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
-Supports iPadOS multitasking | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+Supports iOS 13 dark mode & iPad split view | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+Execute custom action methods locally | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Apply configuration locally | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Apply configuration remotely (via SMS/Email) |  | ![Tick](Images/greentick.png)
 Your apps metadata shared across all Simulators | ![Tick](Images/greentick.png) |
@@ -38,7 +39,7 @@ Clone the Appfigurate repository using the terminal command:
 >git clone https://github.com/electricbolt/appfiguratesdk.git
 
 ### Simulator build
-To install the Appfigurate Simulator app into your iOS Simulator, open `AppfigurateWorkspace.xcworkspace` in Xcode 10.1 or above, ensure `Appfigurate` is selected in the Scheme popup, choose your Simulator device e.g. `iPhone SE` and run.
+To install the Appfigurate Simulator app into your iOS Simulator, open `AppfigurateWorkspace.xcworkspace` in Xcode 10.3 or above, ensure `Appfigurate` is selected in the Scheme popup, choose your Simulator device e.g. `iPhone SE` and run.
 
 ![AppfigurateScheme](Images/AppfigurateScheme.png)
 

@@ -23,7 +23,7 @@ Configure iOS 8.0+ apps | ![Tick](Images/greentick.png) | ![Tick](Images/greenti
 Configure iOS 8.0+ app extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Configure watchOS 2.0+ app extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Configure watchOS 3.0+ app intent extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
-Configure iOS UI automation tests | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+[Configure iOS UI automation tests](Automation-testing) | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Supports iOS 13 dark mode & iPad split view | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Execute custom action methods locally | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Apply configuration locally | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)

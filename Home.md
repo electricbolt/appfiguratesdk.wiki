@@ -19,7 +19,7 @@ Appfigurate™ is a suite of tools for iOS and watchOS developers and testers, t
 Feature                                 | Appfigurate Simulator | Appfigurate App Store
 --------------------------------------- | --------------------- | ---------------------
 Compatible with Xcode 10.3, Xcode 11.0+ | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
-Configure iOS 8.0+ apps | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
+[Configure iOS 8.0+ apps](AppfigurateExample) | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Configure iOS 8.0+ app extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Configure watchOS 2.0+ app extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
 Configure watchOS 3.0+ app intent extensions | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)

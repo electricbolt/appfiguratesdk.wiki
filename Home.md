@@ -31,6 +31,7 @@ Apply configuration remotely (via SMS/Email) |  | ![Tick](Images/greentick.png)
 Your apps metadata shared across all Simulators | ![Tick](Images/greentick.png) |
 Your apps metadata securely stored on each Device |  | ![Tick](Images/greentick.png)
 Unlock Appfigurate with PIN/TouchID/FaceID |   | ![Tick](Images/greentick.png)
+Share metadata with your development team | Console, Clipboard, Mail, Message, Document Picker, Mac Finder (Simulator only), QR code, Multipeer connectivity (Wi-Fi/Bluetooth), AirDrop
 
 ## Installing Appfigurate app
 

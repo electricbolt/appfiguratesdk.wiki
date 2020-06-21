@@ -1,4 +1,5 @@
 [Upgrading Appfigurate SDK 1.4.0 to 2.0.0](#upgrading-appfigurate-sdk-140-to-200)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Cocoapods requirements](#cocoapods-requirements)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Runtime compatibility](#runtime-compatibility)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Source compatibility](#source-compatibility)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Info.plist changes](#infoplist-changes)  
@@ -11,6 +12,10 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[DEBUG active compilation condition](#debug-active-compilation-condition)  
 
 ## Upgrading Appfigurate SDK 1.4.0 to 2.0.0
+
+### Cocoapods requirements
+
+Ensure you are running Cocoapods 1.9.0 or later (to provide support for distribution of XCFrameworks).
 
 ### Runtime compatibility
 
@@ -39,6 +44,8 @@ Appfigurate 2.0.0 is mostly source compatible with 1.4.0. Some minor changes are
 - Appfigurate Library requires Swift to be linked to your target. If your Objective-C project doesn't currently have any Swift source files, you'll need to create at least one empty `.swift` file.
 
 ### Objective-C changes
+
+- References to `#import "AppfigurateLibrary.h"` need to be changed to `@import AppfigurateLibrary;`.
 
 - The configuration property macros all contain an extra `restart` parameter. The `restart` parameter is after the `description` parameter in every macro. If your configuration property requires an app restart after changing, set the value to YES.
 

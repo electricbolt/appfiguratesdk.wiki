@@ -46,6 +46,8 @@ Drag and drop `AppfigurateLibrary.xcframework` into your project.
 
 #### Step 2.2 Cocoapods integration
 
+**Note:** Ensure you are running Cocoapods 1.9.0 or later (to provide support for distribution of XCFrameworks).
+
 Add the following to your apps Podfile:
 
 ```
@@ -250,6 +252,8 @@ Drag and drop `AppfigurateLibrary.xcframework` into your project.
 <img src="Images/QuickStartLinkLibrary.png" width="720" height="249"/>
 
 #### Step 3.2 Cocoapods integration
+
+**Note:** Ensure you are running Cocoapods 1.9.0 or later (to provide support for distribution of XCFrameworks).
 
 Add the following to your apps Podfile:
 

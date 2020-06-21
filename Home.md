@@ -1,69 +1,78 @@
-Appfigurate™ is a suite of tools for iOS and watchOS developers and testers, that allow you to securely configure your apps and app extensions at runtime. Appfigurate increases your efficiency by removing the edit/compile/deploy cycle when you need to make configuration changes. Appfigurate consists of:
+Appfigurate provides the ability to change configuration properties in iOS and watchOS, apps and app extensions, securely, at runtime.
 
-* Appfigurate app - both an iOS Simulator and an [App Store](https://itunes.apple.com/us/app/appfigurate/id1332575368?ls=1&mt=8) build - to allow you to configure your apps at runtime
-* AppfigurateSE - a macOS [String Encryption utility](AppfigurateSE-(String-Encryption-utility)) and source editor extension for Xcode (available on the [Mac App Store](https://apps.apple.com/us/app/appfiguratese/id1466929147?ls=1&mt=12))
-* Appfigurate library - a tiny static library to embed into your apps
-* Examples
-* Documentation
+* Do your Xcode projects suffer from slow compilation and deployment times? Speed up development and testing by removing the edit/compile/deploy cycle, when you just need to change your apps configuration properties.
+* Multiple test environments? Reduce your Xcode projects complexity by removing custom build schemes. Build, deploy and test just one app across multiple test regions.
+
+Appfigurate SDK consists of:
+
+* Appfigurate app, both an iOS Simulator and [App Store](https://itunes.apple.com/us/app/appfigurate/id1332575368?ls=1&mt=8) build - to allow you to configure your apps configuration properties at runtime.
+* [Source editor extension for Xcode](AppfigurateSE-(String-Encryption-utility)) (available on the [Mac App Store](https://apps.apple.com/us/app/appfiguratese/id1466929147?ls=1&mt=12)) to automate the encryption of strings.
+* Appfigurate library static XCFramework to link into your iOS and watchOS app and app extensions.
+* Guides & API docs.
+* Comprehensive set of example apps demonstrating the integration of Appfigurate library.
 
 ### iPhone
 
-![iPhone](Images/LetterLearner_iPhone.png)
+<img src="Images/LetterLearner_iPhone.png" width="640" height="558"/>
 
 ### iPad split view
 
-![iPad multitasking](Images/LetterLearner_iPad.png)
+<img src="Images/LetterLearner_iPad.png" width="640" height="480"/>
 
 ## Features
 
 Feature                                 | Appfigurate Simulator | Appfigurate App Store
 --------------------------------------- | --------------------- | ---------------------
-Compatible with Xcode 10.3, Xcode 11.0+ | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
-[Configure iOS 8.0+ apps](AppfigurateExample) | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
-[Configure iOS 8.0+ app extensions](ActionExample-Extension) | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
-[Configure watchOS 2.0+ app extensions](WatchExample) | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
-[Configure watchOS 3.0+ app intent extensions](WatchExample-Intent-Extension) | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
-[Configure iOS UI automation tests](Automation-testing) | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
-Supports iOS 13 dark mode & iPad split view | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
-Execute custom action methods locally | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
-Apply configuration locally | ![Tick](Images/greentick.png) | ![Tick](Images/greentick.png)
-Apply configuration remotely (via SMS/Email) |  | ![Tick](Images/greentick.png)
-Your apps metadata shared across all Simulators | ![Tick](Images/greentick.png) |
-Your apps metadata securely stored on each Device |  | ![Tick](Images/greentick.png)
-Unlock Appfigurate with PIN/TouchID/FaceID |   | ![Tick](Images/greentick.png)
+Compatible with Xcode 11.5+ | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
+[Configure iOS 9.0+ apps](AppfigurateExample) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
+[Configure iOS 9.0+ app extensions](ActionExample-Extension) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
+[Configure watchOS 2.0+ app extensions](WatchExample) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
+[Configure watchOS 3.0+ app intent extensions](WatchExample-Intent-Extension) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
+[Configure iOS UI automation tests](Automation-testing) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
+Supports iOS 13 dark mode & iPad split view | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
+Execute custom action methods locally | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
+Apply configuration locally | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
+Apply configuration remotely (via SMS/Email) |  | <img src="Images/greentick.png" width="20" height="20"/>
+Your apps metadata shared across all Simulators | <img src="Images/greentick.png" width="20" height="20"/> |
+Your apps metadata securely stored on each Device |  | <img src="Images/greentick.png" width="20" height="20"/>
+Unlock Appfigurate with PIN/TouchID/FaceID |   | <img src="Images/greentick.png" width="20" height="20"/>
 
-## Installing Appfigurate app
+## Download the SDK
 
 Clone the Appfigurate repository using the terminal command:
 
->git clone https://github.com/electricbolt/appfiguratesdk.git
+```bash
+git clone https://github.com/electricbolt/appfiguratesdk.git
+```
 
 ### Simulator build
-To install the Appfigurate Simulator app into your iOS Simulator, open `AppfigurateWorkspace.xcworkspace` in Xcode 10.3 or above, ensure `Appfigurate` is selected in the Scheme popup, choose your Simulator device e.g. `iPhone SE` and run.
+To install the Appfigurate Simulator app into your iOS Simulator, open `AppfigurateWorkspace.xcworkspace` in Xcode 11.5 or above, ensure `Appfigurate` is selected in the Scheme popup, choose your Simulator device e.g. `iPhone SE (2nd generation)` and run.
 
-![AppfigurateScheme](Images/AppfigurateScheme.png)
+<img src="Images/AppfigurateScheme.png" width="272" height="24"/>
 
 ### Device build
-The Appfigurate Simulator app in this repository cannot be installed onto iOS devices. You should install the iOS device build from the [App Store](https://itunes.apple.com/us/app/appfigurate/id1332575368?ls=1&mt=8) instead.
+The Appfigurate Simulator app cannot be installed onto a real device, you must install the [App Store](https://itunes.apple.com/us/app/appfigurate/id1332575368?ls=1&mt=8) build instead.
 
-## Integrate Appfigurate library
+## Integrate Appfigurate Library
 
-Use the following Quick Start Guides to integrate the Appfigurate Library into your app using [CocoaPods](CocoaPods-integration), [Carthage](Carthage-integration) or [manually](Manual-integration).
+Learn how to [integrate](integration) Appfigurate Library into your app using CocoaPods, Carthage or manually using Objective-C or Swift.
 
-## Further documentation
+## Guides
 
-[API docs](https://www.electricbolt.co.nz/api/) - Objective-C & Swift.
+[Upgrading from 1.4.0 to 2.0.0](Upgrade-guide)
 
-[Examples](Examples) - examples included in SDK.
+[API docs](https://www.electricbolt.co.nz/api/) for both Objective-C & Swift.
 
-[Subclassing APLConfiguration](Subclassing-APLConfiguration) - methods to override in your APLConfiguration subclass.
+[Examples](Examples) apps included in SDK.
 
-[Security and export compliance](Security-and-export-compliance) - best practices.
+[Subclassing APLConfiguration](Subclassing-APLConfiguration) to implement your configuration properties.
 
-[Advanced configuration](Advanced-configuration) - Info.plist options and app startup.
+Best practice, [security and export compliance](Security-and-export-compliance).
 
-[Additional library functions](Additional-functions) - listening for configuration changes.
+[Advanced configuration](Advanced-configuration) - Info.plist options and app startup requirements.
 
-[Displaying overridden configuration](Displaying_overridden_configuration) - in your iOS app.
+Listening for configuration changes and [additional library functions](Additional-functions).
 
-[XCUITest automation testing](Automation-testing) - using Appfigurate to simplify your automation testing.
+[Displaying overridden configuration](Displaying_overridden_configuration) in your iOS app.
+
+Using Appfigurate to simplify your [XCUITest automation testing](Automation-testing).

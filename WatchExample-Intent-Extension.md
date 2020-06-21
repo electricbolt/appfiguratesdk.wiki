@@ -1,4 +1,5 @@
-This example is written in Objective-C and requires watchOS 3. 
+&nbsp;&nbsp;[Setup](#Setup)   
+&nbsp;&nbsp;[Changing and applying configuration](#changing-and-applying-configuration)  
 
 For Appfigurate to be able to configure app extensions the following must be observed:
 
@@ -9,30 +10,29 @@ For more information on keychain sharing and associated `Info.plist` attributes,
 
 #### Setup
 
-To test the intent extension, use the instructions for WatchExample above.
+* Assumes you've followed the [prerequisites](Examples#prerequisites) to install example app metadata.
+* Select `WatchExample (ObjC watchOS)` or `WatchExample (Swift watchOS)` in Xcode scheme drop down.
+* Tap run to install WatchExample onto the Apple Watch, and AppfigurateExample onto the paired iPhone.
+* Once WatchExample is running, long press the digital crown to invoke Siri.
 
-#### Testing
-
-Once WatchExample is running, long press the digital crown to invoke Siri.
-
-![Watch 0](Images/WatchIntent0.png)
+<img src="Images/WatchIntent0.png" width="325" height="299"/>
 
 Siri will be invoked:
 
-![Watch 1](Images/WatchIntent1.png)
+<img src="Images/WatchIntent1.png" width="184" height="224"/>
 
 Speak the following "send message using watch example".
 
-![Watch 2](Images/WatchIntent2.png)
+<img src="Images/WatchIntent2.png" width="184" height="224"/>
 
 If Siri responds with "unknown app watch example", then you should try again. Siri can take several minutes to recognise a new intent. See Xcode documentation [Test Your Intents App Extension](https://developer.apple.com/documentation/sirikit/creating_an_intents_app_extension) for more details.
 
 Speak the following "bob".
 
-![Watch 3](Images/WatchIntent3.png)
-
 In the console, you will see `NSLog` output, showing the current configuration of `boolean` property in the `ExampleConfiguration` class.
 
-![Console 0](Images/Console0.png)
+<img src="Images/Console0.png" width="640" height="250"/>
+
+#### Changing and applying configuration
 
 Using Appfigurate on the paired iPhone, change the `boolean` property to the opposite value and click `Apply`. Speak again to Siri, and notice that the `NSLog` output in console has now changed.

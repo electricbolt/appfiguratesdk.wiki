@@ -10,7 +10,7 @@
 
 ## Export compliance for your apps
 
-libAppfigurateLibrary.a and libAppfigurateWatchLibrary.a (that you integrate into your apps) do not include or use any cryptographic routines as stated in Category 5 Part 2 of the U.S. Encryption and Export Administration Regulations (EAR).
+AppfigurateLibrary.xcframework (that you integrate into your apps) do not include or use any cryptographic routines as stated in Category 5 Part 2 of the U.S. Encryption and Export Administration Regulations (EAR).
 
 ## Appfigurate database encryption
 
@@ -58,7 +58,13 @@ Delete the (real) app from Appfigurate. Generate a new app using the same URL Sc
 You will now be able to use Appfigurate for development against debug builds without requiring the real private key. Ensure that you **do not** replace the public key in the `APLConfiguration.publicKey` method with the newly generated app's public key.
 
 ### 3. Sharing between team members
-If you need to share an app's metadata (with the real private key) across devices in your team, you should limit the ability to re-export the app's metadata on the new device. You can do this when exporting from your device by setting the `Re-export` switch to off. When the app's metadata is imported to the new device, it will not be exportable from that device. You can import/export app metadata using one of the following methods: Console, Clipboard, Mail, Message, Document Picker, Mac Finder (Simulator only), QR code, Multipeer connectivity (Wi-Fi/Bluetooth).
+If you need to share an app's metadata (with the real private key) across devices in your team, you should limit the ability to re-export the app's metadata on the new device. You can do this when exporting from your device by setting the `Re-export` switch to off. When the app's metadata is imported to the new device, it will not be exportable from that device. 
+
+You can import/export app metadata using one of the following methods: Console, Clipboard, Mail, Message, Document Picker, Mac Finder (Simulator only), QR code, Multipeer connectivity (Wi-Fi/Bluetooth). You can also drag and drop an `.apc` file from the Mac's filesystem onto the iOS Simulator to start the import app metadata process.
+
+App metadata that is not re-exportable is time limited to 180 days after which the app metadata is unusable.
+
+
 
 ### 4. Release builds
 
@@ -70,6 +76,6 @@ When including Appfigurate library into release builds (App Store/TestFlight Bet
 
 ## App Store compliance
 
-To ensure you remain in compliance with [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/), you must not include any hidden or undocumented features in your app; your apps functionality should be made clear to App Review (section 2.3.1). Appfigurate must not be used to enable hidden functionality; you may only use it to change runtime configuration for testing purposes (e.g. change web service URL to a point to a testing region instead of production).
+To ensure you remain in compliance with [App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/#performance), you must not include any hidden or undocumented features in your app; your apps functionality should be made clear to App Review (section 2.3.1). Appfigurate must not be used to enable hidden functionality; you may only use it to change runtime configuration for testing purposes (e.g. change web service URL to a point to a testing region instead of production).
 
 Note that all configuration applied to a device will automatically revert to default values after 7 days. Remotely applied configuration can only be targetted to one device at a time, no wildcard targetting ability is available.

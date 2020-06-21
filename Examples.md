@@ -1,9 +1,26 @@
-The following examples are included in the `AppfigurateExample/` directory of the SDK.
+Examples that demonstrate the use of AppfigurateLibrary are available in both Objective-C and Swift languages:
 
-* [AppfigurateExample](AppfigurateExample) - iOS app (ObjC)
-* [SwiftExample](SwiftExample) - iOS app (Swift)
-* [ActionExample Extension](ActionExample-Extension) - iOS app extension - embedded in AppfigurateExample (ObjC)
-* [WatchExample](WatchExample) - watchOS app extension - embedded in AppfigurateExample (ObjC)
-* [WatchExample Intent Extension](WatchExample-Intent-Extension) - watchOS intent extension - embedded in WatchExample (ObjC)
+### Objective-C
+
+Objective-C examples are in the `ObjCExample/` directory:
+
+* [AppfigurateExample](AppfigurateExample) - iOS app
+* [ActionExample Extension](ActionExample-Extension) - iOS app extension - embedded in AppfigurateExample
+* [WatchExample](WatchExample) - watchOS app extension - embedded in AppfigurateExample
+* [WatchExample Intent Extension](WatchExample-Intent-Extension) - watchOS intent extension - embedded in WatchExample
+
+### Swift
+
+Swift examples are in the `SwiftExample/` directory, and have identical functionality to the Objective-C examples.
+
+### Prerequisites
 
 Before running any of these examples, ensure that you have installed Appfigurate Simulator (or device build from the [App Store](https://itunes.apple.com/us/app/appfigurate/id1332575368?ls=1&mt=8)).
+
+Use the `≡` ‣ `Install example apps` command in Appfigurate to add app metadata (with the correct private keys) for both iOS and watchOS examples.
+
+<img src="Images/InstallExampleApps.png" width="281" height="500"/>
+
+App metadata for an iOS app and watchOS app with public keys corresponding to those encoded into the Objective-C and Swift example apps will be added:
+
+<img src="Images/ExampleApps.png" width="281" height="500"/>

@@ -4,7 +4,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[watchOS app extensions](#watchos-app-extensions)   
 &nbsp;&nbsp;&nbsp;&nbsp;[watchOS intent extensions](#watchos-intent-extensions)   
 &nbsp;&nbsp;[Info.plist configuration](#infoplist-configuration)   
-&nbsp;&nbsp;&nbsp;&nbsp;[APLInstallDelegateMethods](#aplinstalldelegatemethods-optional)    
+&nbsp;&nbsp;&nbsp;&nbsp;[APLConfigurationClass](#aplconfigurationclass)    
 &nbsp;&nbsp;&nbsp;&nbsp;[APLLogging](#apllogging-optional)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessibility](#aplkeychainaccessibility-optional)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessGroup](#aplkeychainaccessgroup-optional)   
@@ -16,19 +16,21 @@
 
 ### iOS apps
 
-Appfigurate performs method swizzling on `UIApplicationDelegate` to automatically invoke `APLApplicationDidFinishLaunchingWithOptions()`. Developers who prefer not to use swizzling must do the following:
-
-- Add the Boolean [APLInstallDelegateMethods](#aplinstalldelegatemethods-optional)=NO in your app's `Info.plist` file.
+- Add `APLConfigurationClass` String item with the class name of your `APLConfiguration` subclass into your Info.plist file.
 - Call `APLApplicationDidFinishLaunchingWithOptions()` in your app delegate's `application:didFinishLaunchingWithOptions:` method.
-- Call `APLApplicationOpenURL()` in your app delegate's `application:openURL:sourceApplication:annotation:` method (OS8) or `application:openURL:options:` method (OS9+).
+- Call `APLApplicationOpenURL()` in your app delegate's `application:openURL:options:` method.
+- If you are using window scenes (iPadOS 13+), call `APLApplicationOpenURL()` in your scene delegate's `scene:openURLContexts:` method.
 
-> Objective-C example
+> Info.plist example
+
+```xml
+<key>APLConfigurationClass</key>
+<string>ExampleConfiguration</string>
+```
+
+> Objective-C UIApplicationDelegate example
 
 ```objc
-#import "Appfigurate.h"
-
-@implementation AppDelegate
-
 - (BOOL) application:(UIApplication *)application openURL:(NSURL *)url sourceApplication:(NSString *)sourceApplication annotation:(id)annotation {
     if (APLApplicationOpenURL(url) == YES) {
         return YES;
@@ -40,29 +42,42 @@ Appfigurate performs method swizzling on `UIApplicationDelegate` to automaticall
     APLApplicationDidFinishLaunchingWithOptions(launchOptions);
     return YES;
 }
-
-@end
 ```
 
-> Swift example
+> Objective-C UIWindowSceneDelegate example
+
+```objc
+- (void)scene:(UIScene *)scene openURLContexts:(NSSet<UIOpenURLContext *> *)URLContexts API_AVAILABLE(ios(13.0)) {
+    NSURL *url = [[[URLContexts allObjects] firstObject] URL];
+    if (url != nil) {
+        APLApplicationOpenURL(url);
+    }
+}
+```
+
+> Swift UIApplicationDelegate example
 
 ```swift
-@UIApplicationMain class AppDelegate: UIResponder, UIApplicationDelegate {
-
-    var window: UIWindow?
-
-    func application(_ application: UIApplication, open url: URL, sourceApplication: String?, annotation: Any) -> Bool {
-        if APLApplicationOpenURL(url) {
-            return true
-        }
-        return false
-    }
-
-    func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
-        APLApplicationDidFinishLaunchingWithOptions(launchOptions)
+func application(_ application: UIApplication, open url: URL, sourceApplication: String?, annotation: Any) -> Bool {
+    if APLApplicationOpenURL(url) {
         return true
     }
+    return false
+}
 
+func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplicationLaunchOptionsKey: Any]?) -> Bool {
+    APLApplicationDidFinishLaunchingWithOptions(launchOptions)
+    return true
+}
+```
+
+> Swift UIWindowSceneDelegate example
+
+```swift
+func scene(_ scene: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>) {
+    if let url = URLContexts.first?.url {
+        APLApplicationOpenURL(url)
+    }
 }
 ```
 
@@ -72,35 +87,30 @@ iOS app extensions don't have any additional startup requirements.
 
 ### watchOS app extensions
 
-Appfigurate performs method swizzling on `WKExtensionDelegate` to automatically invoke `APLApplicationDidFinishLaunching()`. Developers who prefer not to use swizzling must do the following:
-
-- Add the Boolean [APLInstallDelegateMethods](#aplinstalldelegatemethods-optional)=NO in your extension's `Info.plist` file.
+- Add `APLConfigurationClass` String item with the class name of your `APLConfiguration` subclass into your Info.plist file.
 - Call `APLApplicationDidFinishLaunching()` in your extension delegate's
   `applicationDidFinishLaunching` method.
-  
-> Objective-C example
+
+> Info.plist example
+
+```xml
+<key>APLConfigurationClass</key>
+<string>ExampleConfiguration</string>
+```
+
+> Objective-C WKExtensionDelegate example
 
 ```objc
-#import "Appfigurate.h"
-
-@implementation ExtensionDelegate
-
 - (void) applicationDidFinishLaunching {
     APLApplicationDidFinishLaunching();
 }
-
-@end
 ```
 
-> Swift example
+> Swift WKExtensionDelegate  example
 
 ```swift
-class ExtensionDelegate: WKExtensionDelegate {
-
-    func applicationDidFinishLaunching {
-        APLApplicationDidFinishLaunching()
-    }
-
+func applicationDidFinishLaunching {
+    APLApplicationDidFinishLaunching()
 }
 ```
 
@@ -110,10 +120,14 @@ watchOS intent extensions don't have any additional startup requirements.
 
 ## Info.plist configuration
 
-#### APLInstallDelegateMethods (optional)
+#### APLConfigurationClass
 
-Appfigurate performs method swizzling on `UIApplicationDelegate` and `WKExtensionDelegate` to automatically invoke the appropriate methods (e.g. `APLApplicationDidFinishLaunching()` and `APLApplicationOpenURL()`). Developers who prefer not to use swizzling must add the
-`APLInstallDelegateMethods` key to the iOS app's and watchOS app extension's Info.plist file(s).
+Appfigurate requires the name of your `APLConfiguration` subclass to be set in the `APLConfigurationClass` Info.plist item. 
+
+**Important notes for Swift implementations**
+
+- Do not specify the module name, only the class name.
+- Swift `APLConfiguration` subclasses that are not shared with Objective-C via a bridging header may use unicode characters. e.g. `🍄Configuration🌎`
 
 > Info.plist example
 
@@ -122,14 +136,10 @@ Appfigurate performs method swizzling on `UIApplicationDelegate` and `WKExtensio
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-     <key>APLInstallDelegateMethods</key>
-     <false/>
+     <key>APLConfigurationClass</key>
+     <string>ExampleConfiguration</string>
      ...
 ```
-
-The default value of `APLInstallDelegateMethods` is true.
-
-See also `APLApplicationDidFinishLaunching()`
 
 #### APLLogging (optional)
 
@@ -185,7 +195,7 @@ The default value of `APLKeychainAccessibility` is `Always`.
 
 *watchOS*: In order to share configuration between a watchOS app extension and a watchOS intent extension, Keychain Sharing must be enabled in both the app extension and intent extension's Capabilities tabs.
 
-![KeychainSharing](Images/KeychainSharing.png)
+<img src="Images/KeychainSharing.png" width="694" height="149"/>
 
 The `APLKeychainAccessGroup` key must contain the same value as the Keychain Groups value.
 
@@ -207,10 +217,10 @@ If the `APLKeychainAccessGroup` key is not defined, then keychain access group f
 
 Key                                  | iOS app | iOS app extension | watchOS app extension | watchOS intent extension
 ----------------------------------------|---------|-------------------|--------------|--------------------
-APLInstallDelegateMethods | ![Tick](Images/greentick.png) | 1 | ![Tick](Images/greentick.png) | 2
-APLLogging | ![Tick](Images/greentick.png) | 1 | ![Tick](Images/greentick.png) | 2
-APLKeychainAccessibility | ![Tick](Images/greentick.png) | 1 | ![Tick](Images/greentick.png) | 2
-APLKeychainAccessGroup | ![Tick](Images/greentick.png) | 1 | ![Tick](Images/greentick.png) | 2
+APLConfigurationClass | <img src="Images/greentick.png" width="20" height="20"/> | 1 | <img src="Images/greentick.png" width="20" height="20"/> | 2
+APLLogging | <img src="Images/greentick.png" width="20" height="20"/> | 1 | <img src="Images/greentick.png" width="20" height="20"/> | 2
+APLKeychainAccessibility | <img src="Images/greentick.png" width="20" height="20"/> | 1 | <img src="Images/greentick.png" width="20" height="20"/> | 2
+APLKeychainAccessGroup | <img src="Images/greentick.png" width="20" height="20"/> | 1 | <img src="Images/greentick.png" width="20" height="20"/> | 2
 
 1=iOS app extensions automatically use the `Info.plist` file from the containing app - you do not need to modify the iOS app extension's `Info.plist` file.
 

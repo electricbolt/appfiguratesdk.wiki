@@ -2,14 +2,12 @@
 
 **[HOME](Home)**  
 
-**INTEGRATION**  
-    &nbsp;&nbsp;&nbsp;&nbsp;[CocoaPods](CocoaPods-integration)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Carthage](Carthage-integration)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Manual](Manual-integration) 
+**[UPGRADE 1.4.0 to 2.0.0](Upgrade-guide)**  
+
+**[INTEGRATION](integration)**  
 
 **[EXAMPLES](Examples)**  
     &nbsp;&nbsp;&nbsp;&nbsp;[AppfigurateExample](AppfigurateExample)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[SwiftExample](SwiftExample)  
     &nbsp;&nbsp;&nbsp;&nbsp;[ActionExample Extension](ActionExample-Extension)  
     &nbsp;&nbsp;&nbsp;&nbsp;[WatchExample](WatchExample)  
     &nbsp;&nbsp;&nbsp;&nbsp;[WatchExample Intent Extension](WatchExample-Intent-Extension)  

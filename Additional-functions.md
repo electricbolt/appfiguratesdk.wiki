@@ -7,13 +7,33 @@
 
 ### APLVersion function
 
-`NSString* _Nonnull APLVersion(void)`
+> Objective-C
+
+```objc
+NSString* _Nonnull APLVersion(void)
+```
+
+> Swift
+
+```swift
+func APLVersion() -> String
+```
 
 Returns the version of the Appfigurate library in the format "major.minor.patch". e.g. "5.1.2"
 
 ### APLAddConfigurationUpdatedListener function
 
-`APLAddConfigurationUpdatedListener(_Nonnull id<APLConfigurationUpdated> target)`
+> Objective-C
+
+```objc
+APLAddConfigurationUpdatedListener(_Nonnull id<APLConfigurationUpdated> target)
+```
+
+> Swift
+
+```swift
+func APLAddConfigurationUpdatedListener(target: APLConfigurationUpdated)
+```
 
 Registers a delegate method that will be called back when Appfigurate has updated the configuration of the app or extension. See also [APLAddConfigurationUpdatedBlock](#apladdconfigurationupdatedblock-function) function for block based callback.
 
@@ -54,19 +74,38 @@ func configurationUpdated(_ notification: Notification?) {
 
 ### APLRemoveConfigurationUpdatedListener function
 
-`void APLRemoveConfigurationUpdatedListener(_Nonnull id<APLConfigurationUpdated> target)`
+> Objective-C
+
+```objc
+void APLRemoveConfigurationUpdatedListener(_Nonnull id<APLConfigurationUpdated> target)`
+```
+
+> Swift
+
+```swift
+func APLRemoveConfigurationUpdatedListener(target: APLConfigurationUpdated)
+
+```
 
 Unregisters the delegate method that will be called back when Appfigurate has updated the configuration of the app or extension. See also [APLRemoveConfigurationUpdatedBlock](#aplremoveconfigurationupdatedblock-function) function.
 
-*iOS8*: you must call this method before deallocating the target. 
-
-*iOS9+/watchOS2+*: you may optionally call this method before the target is deallocated.
+You may optionally call this method before the target is deallocated.
 
 ### APLAddConfigurationUpdatedBlock function
 
-`id<NSObject> APLAddConfigurationUpdatedListener(_Nonnull APLConfigurationUpdatedBlock block)`
+> Objective-C
 
-Registers a block that will be called back when Appfigurate has updated the configuration of the app or extension. Returns: an opaque object to act as the observer to be passed into the `APLRemoveConfigurationUpdateBlock` function. See also [APLAddConfigurationUpdatedListener](#apladdconfigurationupdatedlistener-function) function for delegate based callback.
+```objc
+id<NSObject> APLAddConfigurationUpdatedBlock(_Nonnull APLConfigurationUpdatedBlock block)
+```
+
+> Swift
+
+```swift
+func APLAddConfigurationUpdatedBlock(block: APLConfigurationUpdatedBlock) -> NSObjectProtocol
+```
+
+Registers a block that will be called back when Appfigurate has updated the configuration of the app or extension. Returns an opaque object to act as the observer to be passed into the `APLRemoveConfigurationUpdateBlock` function. See also [APLAddConfigurationUpdatedListener](#apladdconfigurationupdatedlistener-function) function for delegate based callback.
 
 > Objective-C example
 
@@ -98,7 +137,17 @@ override func viewDidLoad() {
 
 ### APLRemoveConfigurationUpdatedBlock function
 
-`void APLRemoveConfigurationUpdatedBlock(_Nonnull id<NSObject> observer)`
+> Objective-C
+
+```objc
+void APLRemoveConfigurationUpdatedBlock(_Nonnull id<NSObject> observer)
+```
+
+> Swift
+
+```swift
+func APLRemoveConfigurationUpdatedBlock(observer: NSObjectProtocol)
+```
 
 Unregisters the block that will be called back when Appfigurate has updated 
 the configuration of the app or extension. You must call this method before the block is deallocated. The observer argument is the result of 
@@ -106,7 +155,17 @@ the configuration of the app or extension. You must call this method before the 
 
 ### APLSetLogging function
 
-`void APLSetLogging(BOOL logging)`
+> Objective-C
+
+```objc
+void APLSetLogging(BOOL logging)
+```
+
+> Swift
+
+```swift
+func APLSetLogging(logging: Bool)
+```
 
 When YES, debugging messages will be output to the console. The default is NO.
 See also [APLLogging Info.plist](Advanced-configuration#apllogging-optional) key.

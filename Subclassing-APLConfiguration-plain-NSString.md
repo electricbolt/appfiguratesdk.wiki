@@ -1,6 +1,12 @@
-&nbsp;&nbsp;[NSString editable implementation](#nsstring-editable-implementation)   
-&nbsp;&nbsp;[NSString list implementation](#nsstring-list-implementation)   
-&nbsp;&nbsp;[NSString editable list implementation](#nsstring-editable-list-implementation)   
+&nbsp;&nbsp;[Objective-C NSString editable implementation](#objective-c-nsstring-editable-implementation)   
+&nbsp;&nbsp;[Objective-C NSString list implementation](#objective-c-nsstring-list-implementation)   
+&nbsp;&nbsp;[Objective-C NSString editable list implementation](#objective-c-nsstring-editable-list-implementation)   
+
+&nbsp;&nbsp;[Swift String editable implementation](#swift-string-editable-implementation)   
+&nbsp;&nbsp;[Swift String list implementation](#swift-string-list-implementation)   
+&nbsp;&nbsp;[Swift String editable list implementation](#swift-string-editable-list-implementation)  
+
+## Objective-C
 
 The default value of a `NSString` is nil. You can change the default value of the property by assigning a new value in an overridden `reset` method.
 
@@ -8,11 +14,9 @@ The default value of a `NSString` is nil. You can change the default value of th
 
 This page describes plain textual strings. Appfigurate also supports [encrypted strings](./Subclassing-APLConfiguration-encrypted-NSString).
 
-#### NSString editable implementation
+#### Objective-C NSString editable implementation
 
-`STRING_PROPERTY_EDIT(propertyName, regex, description)`
-
-![StringEdit](Images/StringEdit.png)
+`STRING_PROPERTY_EDIT(propertyName, regex, description, restart)`
 
 The `NSString` property can be changed in Appfigurate using a `UITextField` with an optional regular expression validating input.
 
@@ -24,15 +28,17 @@ The `NSString` property can be changed in Appfigurate using a `UITextField` with
 @end
 
 @implementation Configuration
-STRING_PROPERTY_EDIT(usernameOverride, @"", @"Overridden session username");
+STRING_PROPERTY_EDIT(usernameOverride, @"", @"Overridden session username", NO);
 ...
 ```
 
-#### NSString list implementation
+> Appfigurate UI element example
 
-`STRING_PROPERTY_LIST(propertyName, description, ...)`
+<img src="Images/StringEdit.png" width="375" height="74"/>
 
-![StringList](Images/StringList.png)
+#### Objective-C NSString list implementation
+
+`STRING_PROPERTY_LIST(propertyName, description, restart, ...)`
 
 The `NSString` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices.
 
@@ -44,15 +50,17 @@ The `NSString` property can be changed in Appfigurate by allowing the user to se
 @end
 
 @implementation Configuration
-STRING_PROPERTY_LIST(backgroundColorHex, @"Color of background", @{@"LightGray":@"#d3d3d3", @"White":@"#ffffff", @"Beige":@"f5fcdc"});
+STRING_PROPERTY_LIST(backgroundColorHex, @"Color of background", NO, @{@"LightGray":@"#d3d3d3", @"White":@"#ffffff", @"Beige":@"f5fcdc"});
 ...
 ```
 
-#### NSString editable list implementation
+> Appfigurate UI element example
 
-`STRING_PROPERTY_LIST_EDIT(propertyName, regex, description, ...)`
+<img src="Images/StringList.png" width="375" height="72"/>
 
-![StringListEdit](Images/StringListEdit.png)
+#### Objective-C NSString editable list implementation
+
+`STRING_PROPERTY_LIST_EDIT(propertyName, regex, description, restart, ...)`
 
 The `NSString` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a `UITextField` and an optional regular expression validating input.
 
@@ -64,6 +72,82 @@ The `NSString` property can be changed in Appfigurate by allowing the user to se
 @end
 
 @implementation Configuration
-STRING_PROPERTY_LIST_EDIT(foregroundColorHex, @"^#([a-f0-9]{6})$", @"Color of foreground", @{@"Black":@"#000000", @"MistyRose":@"#ffe4e1", @"LightBlue":@"add8e6"});
+STRING_PROPERTY_LIST_EDIT(foregroundColorHex, @"^#([a-f0-9]{6})$", @"Color of foreground", NO, @{@"Black":@"#000000", @"MistyRose":@"#ffe4e1", @"LightBlue":@"add8e6"});
 ...
 ```
+
+> Appfigurate UI element example
+
+<img src="Images/StringListEdit.png" width="375" height="72"/>
+
+## Swift
+
+The default value of a `String` is nil. You can change the default value of the property by assigning a new value in an overridden `reset` method.
+
+This page describes plain textual strings. Appfigurate also supports [encrypted strings](./Subclassing-APLConfiguration-encrypted-NSString).
+
+#### Swift String editable implementation
+
+```swift
+@StringPropertyEdit(regex, description, restart)
+var propertyName: String
+```
+
+The `String` property can be changed in Appfigurate using a `UITextField` with an optional regular expression validating input.
+
+> Swift example
+
+```swift
+@objcMembers class Configuration: APLConfiguration {
+    @StringPropertyEdit(regex: "", description: "Overridden session username", restart: false)
+    var usernameOverride: String
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/StringEdit.png" width="375" height="74"/>
+
+#### Swift String list implementation
+
+```swift
+@StringPropertyList(description, restart, values)
+var propertyName: String
+```
+
+The `String` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices.
+
+> Swift example
+
+```swift
+@objcMembers class Configuration: APLConfiguration {
+    @StringPropertyList(description: "Color of background", restart: false, values: ["LightGray":"#d3d3d3", "White":"#ffffff", "Beige":"f5fcdc"])
+    var backgroundColorHex: String
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/StringList.png" width="375" height="72"/>
+
+#### Swift String editable list implementation
+
+```swift
+@StringPropertyListEdit(regex, description, restart, values)
+var propertyName: String
+```
+
+The `String` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a `UITextField` and an optional regular expression validating input.
+
+> Swift example
+
+```swift
+@objcMembers class Configuration: APLConfiguration {
+    @StringPropertyListEdit(regex: "^#([a-f0-9]{6})$", description: "Color of foreground", restart: false, values: ["Black":"#000000", "MistyRose":"#ffe4e1", "LightBlue":"add8e6"])
+    var foregroundColorHex: String
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/StringListEdit.png" width="375" height="72"/>

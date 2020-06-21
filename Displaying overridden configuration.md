@@ -2,7 +2,7 @@ Sometimes it is useful to display the currently applied overridden configuration
 
 The provided `APLConfigurationLabel` displays overridden configuration in a vertical orientation as follows:
 
-![Configuration Label](Images/ConfigurationLabel.png)
+<img src="Images/ConfigurationLabel.png" width="96" height="271"/>
 
 > Objective-C
 

@@ -1,50 +1,38 @@
-&nbsp;&nbsp;[Add libAppfigurateLibrary.a to UI testing bundle](#step-1-add-libappfiguratelibrarya-to-ui-testing-bundle)   
-&nbsp;&nbsp;[Add APLConfiguration subclass to UI testing bundle](#step-2-add-aplconfiguration-subclass-to-ui-testing-bundle)   
-&nbsp;&nbsp;[Ensure allowInvalidSignatures returns YES](#step-3-ensure-allowinvalidsignatures-returns-yes)   
-&nbsp;&nbsp;[Add a UIInterruptionMonitor](#step-4-add-a-uiinterruptionmonitor)   
-&nbsp;&nbsp;[Create instance of APLConfiguration subclass](#step-5-create-instance-of-aplconfiguration-subclass)   
-&nbsp;&nbsp;[Apply configuration to XCUIApplication](#step-6-apply-configuration-to-xcuiapplication)   
+&nbsp;&nbsp;[Add APLConfiguration subclass to UI testing bundle](#step-1-add-aplconfiguration-subclass-to-ui-testing-bundle)   
+&nbsp;&nbsp;[Ensure allowInvalidSignatures returns YES](#step-2-ensure-allowinvalidsignatures-returns-yes)   
+&nbsp;&nbsp;[Add a UIInterruptionMonitor](#step-3-add-a-uiinterruptionmonitor)   
+&nbsp;&nbsp;[Create instance of APLConfiguration subclass](#step-4-create-instance-of-aplconfiguration-subclass)   
+&nbsp;&nbsp;[Apply configuration to XCUIApplication](#step-5-apply-configuration-to-xcuiapplication)   
+&nbsp;&nbsp;[Additional automation launch methods](#additional-automation-launch-methods)   
 
 Appfigurate can change the configuration of an iOS app being automation tested using `XCTestCase`.
 
-An example UI testing bundle `AppfigurateExampleUITests` is available in `AppfigurateExample`. To test, ensure `AppfigurateExample (iOS)` is selected as the scheme, then long tap the run button to show more options and tap `Test` (⌘U).
+An example UI testing bundle `AppfigurateExampleUITests` is available in `AppfigurateExample`. To test, ensure `AppfigurateExample (ObjC iOS)` or `AppfigurateExample (Swift iOS)` is selected as the scheme, then long tap the run button to show more options and tap `Test` (⌘U).
 
-![Scheme Test](Images/AppfigurateExampleUITestsSchemeTest.png)
+<img src="Images/AppfigurateExampleUITestsSchemeTest.png" width="478" height="123"/>
 
-### Step 1. Add libAppfigurateLibrary.a to UI testing bundle
+As your target app links `AppfigurateLibrary.xcframework`, Xcode will automatically make the framework available for the testing target.
 
-* Select your project `AppfigurateExampleUITests ` in the project navigator.
-* Select your target `AppfigurateExampleUITests ` in the project/targets pane.
-* Select `Build Phases` tab
-* Expand section `Link Binary with Libraries`.
-* Tap `+` button
-* On the `Choose frameworks and libaries to add` dialog, tap the `Add Other...` button.
-* Navigate to the cloned Appfigurate repository and select `AppfigurateLibrary/libAppfigurateLibrary.a`
+### Step 1. Add APLConfiguration subclass to UI testing bundle
 
-![Build Phase Link Library](Images/AppfigurateExampleUITestsLinkLibrary.png)
+Tap on your `APLConfiguration` subclass in the project navigator. In File inspector ‣ Target membership, tick on your UI testing bundle.
 
-### Step 2. Add APLConfiguration subclass to UI testing bundle
+<img src="Images/AppfigurateExampleUITestsTarget.png" width="260" height="350"/>
 
-* Select your `APLConfiguration` subclass `ExampleConfiguration.m` in the project navigator.
-* In the Target Membership of the utilities area, tick on `AppfigurateExampleUITests`
+### Step 2. Ensure allowInvalidSignatures returns YES
 
-![Target APLConfiguration Objective-C file](Images/AppfigurateExampleUITestsTargetM.png)
+In your `APLConfiguration` subclass, ensure that your [allowInvalidSignatures](https://www.electricbolt.co.nz/api/Classes/APLConfiguration.html#/c:objc(cs)APLConfiguration(im)allowInvalidSignatures) method returns `YES` when running automation tests. (Test schemes are by default run with a DEBUG build).
 
-This allow the UI Testing bundle to gain access to your APLConfiguration subclass.
+### Step 3. Add a UIInterruptionMonitor
 
-### Step 3. Ensure allowInvalidSignatures returns YES
-
-In your `APLConfiguration` subclass, ensure that your `allowInvalidSignatures` method returns `YES` when running automation tests. Check `AppfigurateLibrary/Appfigurate.h` for default implementation details. (`Test` schemes are by default run with a `Debug` build).
-
-### Step 4. Add a UIInterruptionMonitor
-
-When the configuration is applied to the application on launch, the standard Appfigurate 'Configuration applied' alert is displayed. You can optionally add an UIInterruptionMonitor to your XCTestCase to automatically dismiss this alert.
+When the configuration is applied to the application on launch, the standard Appfigurate 'Configuration applied' alert is displayed. You can optionally add an `UIInterruptionMonitor` to your `XCTestCase` to automatically dismiss this alert.
 
 > Objective-C example
 
 ```objective-c
 [self addUIInterruptionMonitorWithDescription: @"Appfigurate" handler: ^(XCUIElement *alert) {
   [alert.buttons[@"OK"] tap];
+  [alert.buttons[@"Ignore"] tap];
   return YES;
 }];
 ```
@@ -54,11 +42,12 @@ When the configuration is applied to the application on launch, the standard App
 ```swift
 addUIInterruptionMonitor(withDescription: "Appfigurate") { alert -> Bool in
   alert.buttons["OK"].tap()
+  alert.buttons["Ignore"].tap()
   return true
 }
 ```
 
-### Step 5. Create instance of APLConfiguration subclass
+### Step 4. Create instance of APLConfiguration subclass
 
 * Create an instance of your `APLConfiguration` subclass in your `XCTestCase`. A good place to do this in the setUp method.
 * Set the properties required to be applied to your app to allow it to be tested correctly.
@@ -79,9 +68,9 @@ c.boolean = false
 c.string_Textfield = "thursday"
 ```
 
-### Step 6. Apply configuration to XCUIApplication
+### Step 5. Apply configuration to XCUIApplication
 
-* Apply the result of `APLConfiguration`'s `automationLaunchArguments` method to `XCUIApplication`'s `launchArguments` property.
+* Apply the result of `APLConfiguration` [automationLaunchArguments](https://www.electricbolt.co.nz/api/Classes/APLConfiguration.html#/c:objc(cs)APLConfiguration(im)automationLaunchArguments) method to `XCUIApplication launchArguments` property.
 * Launch your app.
 
 > Objective-C example
@@ -100,4 +89,8 @@ app.launchArguments = c.automationLaunchArguments()
 app.launch()
 ```
 
-Once your app is launched, the configuration you set in Step 5 will be applied before executing each test case.
+Once your app is launched, the configuration you set in Step 3 will be applied before executing each test case.
+
+### Additional automation launch methods
+
+See also [automationLaunchArgumentsReset](https://www.electricbolt.co.nz/api/Classes/APLConfiguration.html#/c:objc(cs)APLConfiguration(im)automationLaunchArgumentsReset) and [automationLaunchArgumentsWithAction](https://www.electricbolt.co.nz/api/Classes/APLConfiguration.html#/c:objc(cs)APLConfiguration(im)automationLaunchArgumentsWithAction) methods of `APLConfiguration`.

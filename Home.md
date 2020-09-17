@@ -46,7 +46,7 @@ git clone https://github.com/electricbolt/appfiguratesdk.git
 ```
 
 ### Simulator build
-To install the Appfigurate Simulator app into your iOS Simulator, open `AppfigurateWorkspace.xcworkspace` in Xcode 11.5 or above, ensure `Appfigurate` is selected in the Scheme popup, choose your Simulator device e.g. `iPhone SE (2nd generation)` and run.
+To install the Appfigurate Simulator app into your iOS Simulator, open `AppfigurateWorkspace.xcworkspace` in Xcode 12.0 or above, ensure `Appfigurate` is selected in the Scheme popup, choose your Simulator device e.g. `iPhone SE (2nd generation)` and run.
 
 <img src="Images/AppfigurateScheme.png" width="272" height="24"/>
 

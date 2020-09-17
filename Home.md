@@ -76,3 +76,5 @@ Listening for configuration changes and [additional library functions](Additiona
 [Displaying overridden configuration](Displaying_overridden_configuration) in your iOS app.
 
 Using Appfigurate to simplify your [XCUITest automation testing](Automation-testing).
+
+[Release history](https://github.com/electricbolt/appfiguratesdk/blob/master/VERSIONS.md).

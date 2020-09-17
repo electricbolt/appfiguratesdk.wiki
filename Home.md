@@ -23,11 +23,11 @@ Appfigurate SDK consists of:
 
 Feature                                 | Appfigurate Simulator | Appfigurate App Store
 --------------------------------------- | --------------------- | ---------------------
-Compatible with Xcode 11.5+ | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
+Compatible with Xcode 12.0+ | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
 [Configure iOS 9.0+ apps](AppfigurateExample) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
 [Configure iOS 9.0+ app extensions](ActionExample-Extension) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
-[Configure watchOS 2.0+ app extensions](WatchExample) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
-[Configure watchOS 3.0+ app intent extensions](WatchExample-Intent-Extension) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
+[Configure watchOS 3.0+ app extensions](WatchExample) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
+[Configure watchOS 3.2+ app intent extensions](WatchExample-Intent-Extension) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
 [Configure iOS UI automation tests](Automation-testing) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
 Supports iOS 13 dark mode & iPad split view | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
 Execute custom action methods locally | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
@@ -55,7 +55,7 @@ The Appfigurate Simulator app cannot be installed onto a real device, you must i
 
 ## Integrate Appfigurate Library
 
-Learn how to [integrate](integration) Appfigurate Library into your app using CocoaPods, Carthage or manually using Objective-C or Swift.
+Learn how to [integrate](integration) Appfigurate Library into your app using Swift Package Manager, CocoaPods, Carthage or manually using Objective-C or Swift.
 
 ## Guides
 

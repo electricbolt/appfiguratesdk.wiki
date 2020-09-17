@@ -1,5 +1,4 @@
 [Upgrading Appfigurate SDK 1.4.0 to 2.0.0](#upgrading-appfigurate-sdk-140-to-200)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Cocoapods requirements](#cocoapods-requirements)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Runtime compatibility](#runtime-compatibility)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Source compatibility](#source-compatibility)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Info.plist changes](#infoplist-changes)  
@@ -12,10 +11,6 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[DEBUG active compilation condition](#debug-active-compilation-condition)  
 
 ## Upgrading Appfigurate SDK 1.4.0 to 2.0.0
-
-### Cocoapods requirements
-
-Ensure you are running Cocoapods 1.9.0 or later (to provide support for distribution of XCFrameworks).
 
 ### Runtime compatibility
 
@@ -37,7 +32,7 @@ Appfigurate 2.0.0 is mostly source compatible with 1.4.0. Some minor changes are
 
 - Delete the old `libAppfigurateLibrary.a` and/or `libAppfigurateLibraryWatch.a` files from your project. Remove any search paths that pertain to Appfigurate under the `App target` ‣ `Build Settings` ‣ `Library Search Paths/Header Search Paths`.
 
-- Add `AppfiguateLibrary.xcframework` to your project by dragging the `.xcframework` bundle over the top of the project navigator into your projects `Frameworks` directory. You can also continue to use Cocoapods or Carthage.
+- Add `AppfiguateLibrary.xcframework` to your project by dragging the `.xcframework` bundle over the top of the project navigator into your projects `Frameworks` directory. You can also continue to use [Swift Package Manager, Cocoapods or Carthage](integration).
 
 <img src="Images/DragDropXCFramework.png" width="765" height="325"/>
 

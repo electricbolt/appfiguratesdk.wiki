@@ -37,6 +37,7 @@ Choose one of the following integration methods:
 [Manual integration](#step-21-manual-integration)  
 [Cocoapods integration](#step-22-cocoapods-integration)  
 [Carthage integration](#step-23-carthage-integration)  
+[Swift Package Manager integration](#step-24-swift-package-manager-integration)
 
 #### Step 2.1 Manual integration
 
@@ -79,6 +80,11 @@ You can ignore this error as we will be using the `Carthage/Checkouts` directory
 Drag and drop `AppfigurateLibrary.xcframework` from the `Carthage/Checkouts/` directory into your project.
 
 <img src="Images/QuickStartLinkLibrary.png" width="720" height="249"/>
+
+#### Step 2.4 Swift Package Manager integration
+
+* Swift Package Manager support requires Xcode 12.0+
+* Add a package dependency `File ‣ Swift Packages ‣ Add Package Dependency` with the URL `https://github.com/electricbolt/appfiguratesdk`
 
 ### Step 3: Create APLConfiguration subclass
 
@@ -244,6 +250,7 @@ Choose one of the following integration methods:
 [Manual integration](#step-31-manual-integration)  
 [Cocoapods integration](#step-32-cocoapods-integration)  
 [Carthage integration](#step-33-carthage-integration)  
+[Swift Package Manager integration](#step-34-swift-package-manager-integration)  
 
 #### Step 3.1 Manual integration
 
@@ -286,6 +293,11 @@ You can ignore this error as we will be using the `Carthage/Checkouts` directory
 Drag and drop `AppfigurateLibrary.xcframework` from the `Carthage/Checkouts/` directory into your project.
 
 <img src="Images/QuickStartLinkLibrary.png" width="720" height="249"/>
+
+#### Step 3.4 Swift Package Manager integration
+
+* Swift Package Manager support requires Xcode 12.0+
+* Add a package dependency `File ‣ Swift Packages ‣ Add Package Dependency` with the URL `https://github.com/electricbolt/appfiguratesdk`
 
 ### Step 4: Create APLConfiguration subclass
 

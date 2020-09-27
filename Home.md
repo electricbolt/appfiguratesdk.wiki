@@ -24,8 +24,9 @@ Appfigurate SDK consists of:
 Feature                                 | Appfigurate Simulator | Appfigurate App Store
 --------------------------------------- | --------------------- | ---------------------
 Compatible with Xcode 12.0+ | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
-[Configure iOS 9.0+ apps](AppfigurateExample) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
-[Configure iOS 9.0+ app extensions](ActionExample-Extension) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
+Full support for Apple Silicon.<br/>(Tested with Xcode 12.2 beta on Mac DTK) | <img src="Images/greentick.png" width="20" height="20"/> | 
+[Configure iOS 10.0+ apps](AppfigurateExample) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
+[Configure iOS 10.0+ app extensions](ActionExample-Extension) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
 [Configure watchOS 3.0+ app extensions](WatchExample) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
 [Configure watchOS 3.2+ app intent extensions](WatchExample-Intent-Extension) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
 [Configure iOS UI automation tests](Automation-testing) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
@@ -46,7 +47,7 @@ git clone https://github.com/electricbolt/appfiguratesdk.git
 ```
 
 ### Simulator build
-To install the Appfigurate Simulator app into your iOS Simulator, open `AppfigurateWorkspace.xcworkspace` in Xcode 11.5 or above, ensure `Appfigurate` is selected in the Scheme popup, choose your Simulator device e.g. `iPhone SE (2nd generation)` and run.
+To install the Appfigurate Simulator app into your iOS Simulator, open `AppfigurateWorkspace.xcworkspace` in Xcode 12.0 or above, ensure `Appfigurate` is selected in the Scheme popup, choose your Simulator device e.g. `iPhone SE (2nd generation)` and run.
 
 <img src="Images/AppfigurateScheme.png" width="272" height="24"/>
 

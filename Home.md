@@ -24,7 +24,7 @@ Appfigurate SDK consists of:
 Feature                                 | Appfigurate Simulator | Appfigurate App Store
 --------------------------------------- | --------------------- | ---------------------
 Compatible with Xcode 12.0+ | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
-Full support for Apple Silicon<br/>(Tested with Xcode 12.2 beta on Mac DTK) | <img src="Images/greentick.png" width="20" height="20"/> | 
+Support for Apple Silicon Macs | <img src="Images/greentick.png" width="20" height="20"/> | 
 [Configure iOS 10.0+ apps](AppfigurateExample) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
 [Configure iOS 10.0+ app extensions](ActionExample-Extension) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
 [Configure watchOS 3.0+ app extensions](WatchExample) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>

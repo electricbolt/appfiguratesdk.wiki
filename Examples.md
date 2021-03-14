@@ -2,7 +2,7 @@ Examples that demonstrate the use of AppfigurateLibrary are available in both Ob
 
 ### Objective-C
 
-Objective-C examples are in the `ObjCExample/` directory:
+Objective-C examples are in the git repository [appfiguratesdk-objcexample](https://github.com/electricbolt/appfiguratesdk-objcexample).
 
 * [AppfigurateExample](AppfigurateExample) - iOS app
 * [ActionExample Extension](ActionExample-Extension) - iOS app extension - embedded in AppfigurateExample
@@ -11,7 +11,7 @@ Objective-C examples are in the `ObjCExample/` directory:
 
 ### Swift
 
-Swift examples are in the `SwiftExample/` directory, and have identical functionality to the Objective-C examples.
+Swift examples are in the git repository [appfiguratesdk-swiftexample](https://github.com/electricbolt/appfiguratesdk-swiftexample), and have identical functionality to the Objective-C examples.
 
 ### Prerequisites
 

@@ -237,28 +237,22 @@ The output will appear in the Xcode console output:
 
 <img src="Images/QuickStartConsole.png" width="720" height="229"/>
 
-### Step 2: DEBUG active compilation condition
-
-Ensure that `DEBUG` is set into your targets `Swift Compiler - Custom Flags` ‣ `Active Compilation Conditions` ‣ `Debug` as follows:
-
-![Empty](Images/SwiftDebug.png)
-
-### Step 3: Add AppfigurateLibrary.xcframework
+### Step 2: Add AppfigurateLibrary.xcframework
 
 Choose one of the following integration methods:
 
-[Manual integration](#step-31-manual-integration)  
-[Cocoapods integration](#step-32-cocoapods-integration)  
-[Carthage integration](#step-33-carthage-integration)  
-[Swift Package Manager integration](#step-34-swift-package-manager-integration)  
+[Manual integration](#step-21-swift-manual-integration)  
+[Cocoapods integration](#step-22-swift-cocoapods-integration)  
+[Carthage integration](#step-23-swift-carthage-integration)  
+[Swift Package Manager integration](#step-24-swift-package-manager-integration)  
 
-#### Step 3.1 Manual integration
+#### Step 2.1 Swift manual integration
 
 Drag and drop `AppfigurateLibrary.xcframework` into your project.
 
 <img src="Images/QuickStartLinkLibrary.png" width="720" height="249"/>
 
-#### Step 3.2 Cocoapods integration
+#### Step 2.2 Swift Cocoapods integration
 
 **Note:** Ensure you are running Cocoapods 1.9.0 or later (to provide support for distribution of XCFrameworks).
 
@@ -270,7 +264,7 @@ pod 'AppfigurateLibrary'
 
 Run either the `pod install` or `pod update` from the terminal to download and build the AppfigurateLibrary pod.
 
-#### Step 3.3 Carthage integration
+#### Step 2.3 Swift Carthage integration
 
 * Add the following to your apps Cartfile:
 
@@ -294,12 +288,11 @@ Drag and drop `AppfigurateLibrary.xcframework` from the `Carthage/Checkouts/` di
 
 <img src="Images/QuickStartLinkLibrary.png" width="720" height="249"/>
 
-#### Step 3.4 Swift Package Manager integration
+#### Step 2.4 Swift Package Manager integration
 
-* Swift Package Manager support requires Xcode 12.0+
 * Add a package dependency `File ‣ Swift Packages ‣ Add Package Dependency` with the URL `https://github.com/electricbolt/appfiguratesdk`
 
-### Step 4: Create APLConfiguration subclass
+### Step 3: Create APLConfiguration subclass
 
 In your app, add a new Swift class, subclassing `APLConfiguration`, called `Configuration`.
 
@@ -318,11 +311,7 @@ import AppfigurateLibrary
 	var serverURL: String
 
 	override func allowInvalidSignatures() -> Bool {
-#if DEBUG
-		return true
-#else
-		return false
-#endif
+           return ENCRYPTED();
 	}
 
 	override func publicKey() -> String {
@@ -348,7 +337,7 @@ import AppfigurateLibrary
 
 See also [Advanced configuration - Subclassing](subclassing-aplconfiguration).
 
-### Step 5: Edit Info.plist
+### Step 4: Edit Info.plist
 
 In your apps `Info.plist` file (right click, Open As ‣ Source Code). Paste the `Info.plist` snippet output to the Console in step 1.
 
@@ -371,7 +360,7 @@ If you already have an existing `CFBundleURLTypes` array in your `Info.plist` fi
 
 See also [Advanced configuration - APLConfigurationClass](advanced-configuration#aplconfigurationclass).
 
-### Step 6: Update UIApplicationDelegate
+### Step 5: Update UIApplicationDelegate
 
 In your apps `AppDelegate.m` file, include calls to `APLApplicationOpenURL` and `APLDidFinishLaunchingWithOptions`
 
@@ -388,7 +377,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 
 See also [Advanced configuration - iOS apps](advanced-configuration#ios-apps).
 
-### Step 7: Update UIWindowSceneDelegate
+### Step 6: Update UIWindowSceneDelegate
 
 If your app targets iPadOS 13+, in your apps `SceneDelegate.m ` file, include a call to `APLApplicationOpenURL`
 
@@ -402,7 +391,7 @@ func scene(_ scene: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>)
 
 See also [Advanced configuration - iOS apps](advanced-configuration#ios-apps).
 
-### Step 8: Test your configuration subclass
+### Step 7: Test your configuration subclass
 
 To test that you've successfully updated your app to use Appfigurate:
 

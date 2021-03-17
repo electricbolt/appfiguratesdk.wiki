@@ -154,8 +154,7 @@ override func publicKey() -> String {
 override func allowInvalidSignatures() -> Bool
 ```
 
-Override if required. Return `YES` if invalid signatures are allowed to
-apply configuration, or `NO` if only a correct signature is acceptable.
+Override if required. Return `YES` if invalid signatures are allowed to apply configuration, or `NO` if only a correct signature is acceptable.
 
 It is best practice to make release builds to only allow correct signatures.
 
@@ -178,21 +177,13 @@ The default implementation of `allowInvalidSignatures` is as follows:
 
 > Swift example
 
+Unlike Objective-C, Swift doesn't have a DEBUG active compilation condition by default, instead we use the provided `ENCRYPTED()` function. Ensure you negate the output as follows:
+
 ```swift
 override func allowInvalidSignatures() -> Bool {
-#if DEBUG
-    return true
-#else
-    return false
-#endif
+    return !ENCRYPTED()
 }
 ```
-
-**Important note for Swift implementations**
-
-Ensure that `DEBUG` is set into your targets `Swift Compiler - Custom Flags` ‣ `Active Compilation Conditions` ‣ `Debug` as follows:
-
-<img src="Images/SwiftDebug.png" width="709" height="100"/>
 
 ### reset method (optional)
 

@@ -95,7 +95,7 @@ import AppfigurateLibrary
 	var serverURL: String
 
 	override func allowInvalidSignatures() -> Bool {
-                return !ENCRYPTED()
+		return !ENCRYPTED()
 	}
 
 	override func publicKey() -> String {

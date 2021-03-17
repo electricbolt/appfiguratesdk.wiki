@@ -4,7 +4,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[watchOS app extensions](#watchos-app-extensions)   
 &nbsp;&nbsp;&nbsp;&nbsp;[watchOS intent extensions](#watchos-intent-extensions)   
 &nbsp;&nbsp;[Info.plist configuration](#infoplist-configuration)   
-&nbsp;&nbsp;&nbsp;&nbsp;[APLConfigurationClass](#aplconfigurationclass)    
 &nbsp;&nbsp;&nbsp;&nbsp;[APLLogging](#apllogging-optional)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessibility](#aplkeychainaccessibility-optional)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessGroup](#aplkeychainaccessgroup-optional)   
@@ -16,7 +15,6 @@
 
 ### iOS apps
 
-- Add `APLConfigurationClass` String item with the class name of your `APLConfiguration` subclass into your Info.plist file.
 - Call `APLApplicationDidFinishLaunchingWithOptions()` in your app delegate's `application:didFinishLaunchingWithOptions:` method.
 - Call `APLApplicationOpenURL()` in your app delegate's `application:openURL:options:` method.
 - If you are using window scenes (iPadOS 13+), call `APLApplicationOpenURL()` in your scene delegate's `scene:openURLContexts:` method.
@@ -24,8 +22,6 @@
 > Info.plist example
 
 ```xml
-<key>APLConfigurationClass</key>
-<string>ExampleConfiguration</string>
 ```
 
 > Objective-C UIApplicationDelegate example
@@ -87,15 +83,12 @@ iOS app extensions don't have any additional startup requirements.
 
 ### watchOS app extensions
 
-- Add `APLConfigurationClass` String item with the class name of your `APLConfiguration` subclass into your Info.plist file.
 - Call `APLApplicationDidFinishLaunching()` in your extension delegate's
   `applicationDidFinishLaunching` method.
 
 > Info.plist example
 
 ```xml
-<key>APLConfigurationClass</key>
-<string>ExampleConfiguration</string>
 ```
 
 > Objective-C WKExtensionDelegate example
@@ -119,27 +112,6 @@ func applicationDidFinishLaunching {
 watchOS intent extensions don't have any additional startup requirements.
 
 ## Info.plist configuration
-
-#### APLConfigurationClass
-
-Appfigurate requires the name of your `APLConfiguration` subclass to be set in the `APLConfigurationClass` Info.plist item. 
-
-**Important notes for Swift implementations**
-
-- Do not specify the module name, only the class name.
-- Swift `APLConfiguration` subclasses that are not shared with Objective-C via a bridging header may use unicode characters. e.g. `🍄Configuration🌎`
-
-> Info.plist example
-
-```xml
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-     <key>APLConfigurationClass</key>
-     <string>ExampleConfiguration</string>
-     ...
-```
 
 #### APLLogging (optional)
 

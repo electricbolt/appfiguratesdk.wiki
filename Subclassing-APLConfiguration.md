@@ -11,6 +11,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[reset method](#reset-method-optional)   
 &nbsp;&nbsp;&nbsp;&nbsp;[customIdentifier method](#customidentifier-method-optional)   
 &nbsp;&nbsp;[Mandatory functions](#mandatory-functions)   
+&nbsp;&nbsp;&nbsp;&nbsp;[APLConfigurationClass function](#aplconfigurationclass-function-mandatory)   
 
 ## Supported property types
 

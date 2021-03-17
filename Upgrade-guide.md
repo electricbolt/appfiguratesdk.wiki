@@ -57,7 +57,7 @@ DOUBLE_PROPERTY_SLIDER(maxDecibel, 60.5, 120.41, APLIconSliderVolume, @"Clipping
 STRING_PROPERTY_LIST(backgroundColorHex, @"Color of background", NO, @{@"LightGray":@"#d3d3d3", @"White":@"#ffffff", @"Beige":@"f5fcdc"});
 ```
 
-- Add an implementation of the `APLConfigurationClass` function (prototype available in `Appfigurate.h` header) to the bottom of your `APLConfiguration` subclass:
+- Add an implementation of the C `APLConfigurationClass` function (prototype available in `Appfigurate.h` header) to the bottom of your `APLConfiguration` subclass:
 
 ```objc
 ...

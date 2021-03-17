@@ -60,7 +60,7 @@ STRING_PROPERTY_LIST(backgroundColorHex, @"Color of background", NO, @{@"LightGr
 
 ## Upgrading your APLConfiguration subclass from Objective-C ‣ Swift
 
-One of the key features of Appfigurate 2.2.0 is support for Swift 5.2 using property wrappers. It is relatively simple to upgrade your `APLConfiguration` subclass from Objective-C to Swift:
+One of the key features of Appfigurate 2.2.0 is support for Swift 5.3 using property wrappers. It is relatively simple to upgrade your `APLConfiguration` subclass from Objective-C to Swift:
 
 ### Output Swift implementation
 

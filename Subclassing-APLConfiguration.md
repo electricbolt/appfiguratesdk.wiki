@@ -257,3 +257,41 @@ override func customIdentifier() -> String? {
 	return myAppRegistration.hardwareIdentity
 }
 ```
+
+## Mandatory functions
+
+The C `APLConfigurationClass` function must be implemented in your app otherwise a linker error will be issued. The recommended place to implement is at the bottom of your `APLConfiguration` subclass.
+
+### APLConfigurationClass function (mandatory)
+
+> Objective-C
+
+```objc
+Class _Nonnull APLConfigurationClass(void)
+```
+
+> Swift
+
+```swift
+@_cdecl("APLConfigurationClass")
+func APLConfigurationClass() -> AnyClass
+```
+
+Implement the C `APLConfigurationClass` function to return your APLConfiguration subclass for this app.
+
+> Objective-C example
+
+```objc
+Class APLConfigurationClass() {
+    return [ExampleConfiguration class];
+}
+```
+
+> Swift example
+
+```swift
+@_cdecl("APLConfigurationClass")
+func APLConfigurationClass() -> AnyClass {
+    return ExampleConfiguration.self
+}
+```

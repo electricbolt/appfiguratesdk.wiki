@@ -141,6 +141,10 @@ STRING_PROPERTY_LIST_EDIT(serverURL, @"https:\\/\\/[\\w\\.-]+\\.yourappserver.co
 }
 
 @end
+
+Class APLConfigurationClass() {
+    return [Configuration class];
+}
 ```
 
 See also [Advanced configuration - Subclassing](subclassing-aplconfiguration).
@@ -150,8 +154,6 @@ See also [Advanced configuration - Subclassing](subclassing-aplconfiguration).
 In your apps `Info.plist` file (right click, Open As ‣ Source Code). Paste the `Info.plist` snippet output to the Console in step 1.
 
 ```xml
-<key>APLConfigurationClass</key>
-<string>Configuration</string>
 <key>CFBundleURLTypes</key>
 <array>
 	<dict>

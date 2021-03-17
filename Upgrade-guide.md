@@ -50,7 +50,7 @@ DOUBLE_PROPERTY_SLIDER(maxDecibel, 60.5, 120.41, APLIconSliderVolume, @"Clipping
 STRING_PROPERTY_LIST(backgroundColorHex, @"Color of background", @{@"LightGray":@"#d3d3d3", @"White":@"#ffffff", @"Beige":@"f5fcdc"});
 ```
 
-> SDK 2.0.0 examples (after)
+> SDK 2.2.0 examples (after)
 
 ```objc
 BOOL_PROPERTY(logging, @"Enable debug logging to console", NO);

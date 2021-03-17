@@ -61,9 +61,8 @@ STRING_PROPERTY_LIST(backgroundColorHex, @"Color of background", NO, @{@"LightGr
 
 ```objc
 ...
-    self.double_List = -50.0;
-    self.double_Textfield_List = 80.0;
-    self.double_RegexTextfield_List = 365.0;
+   self.debugLogging = YES;
+   self.serverURL = @"https://www.yourappserver.com/api";
 }
 
 @end

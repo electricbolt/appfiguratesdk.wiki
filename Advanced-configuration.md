@@ -15,6 +15,7 @@
 
 ### iOS apps
 
+- Add Info.plist URL scheme mapping.
 - Call `APLApplicationDidFinishLaunchingWithOptions()` in your app delegate's `application:didFinishLaunchingWithOptions:` method.
 - Call `APLApplicationOpenURL()` in your app delegate's `application:openURL:options:` method.
 - If you are using window scenes (iPadOS 13+), call `APLApplicationOpenURL()` in your scene delegate's `scene:openURLContexts:` method.
@@ -22,6 +23,17 @@
 > Info.plist example
 
 ```xml
+<key>CFBundleURLTypes</key>
+<array>
+    <dict>
+        <key>CFBundleURLName</key>
+        <string>appfigurate.Example</string>
+        <key>CFBundleURLSchemes</key>
+        <array>
+            <string>example</string>
+        </array>
+    </dict>
+</array>
 ```
 
 > Objective-C UIApplicationDelegate example
@@ -85,11 +97,6 @@ iOS app extensions don't have any additional startup requirements.
 
 - Call `APLApplicationDidFinishLaunching()` in your extension delegate's
   `applicationDidFinishLaunching` method.
-
-> Info.plist example
-
-```xml
-```
 
 > Objective-C WKExtensionDelegate example
 

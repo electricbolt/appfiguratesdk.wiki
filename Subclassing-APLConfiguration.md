@@ -277,7 +277,7 @@ Class _Nonnull APLConfigurationClass(void)
 func APLConfigurationClass() -> AnyClass
 ```
 
-Implement the C `APLConfigurationClass` function to return your APLConfiguration subclass for this app.
+Implement the C `APLConfigurationClass` function to return your `APLConfiguration` subclass for this app.
 
 > Objective-C example
 

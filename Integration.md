@@ -168,7 +168,7 @@ In your apps `Info.plist` file (right click, Open As ‣ Source Code). Paste the
 ```
 If you already have an existing `CFBundleURLTypes` array in your `Info.plist` file, then insert just the `<dict> ... </dict>` portion.
 
-See also [Advanced configuration - APLConfigurationClass](advanced-configuration#aplconfigurationclass).
+See also [Advanced configuration](advanced-configuration#infoplist-configuration).
 
 ### Step 5: Update UIApplicationDelegate
 
@@ -363,7 +363,7 @@ In your apps `Info.plist` file (right click, Open As ‣ Source Code). Paste the
 ```
 If you already have an existing `CFBundleURLTypes` array in your `Info.plist` file, then insert just the `<dict> ... </dict>` portion.
 
-See also [Advanced configuration - APLConfigurationClass](advanced-configuration#aplconfigurationclass).
+See also [Advanced configuration](advanced-configuration#infoplist-configuration).
 
 ### Step 5: Update UIApplicationDelegate
 

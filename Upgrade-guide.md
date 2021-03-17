@@ -8,7 +8,6 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[Output Swift implementation](#output-swift-implementation)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Macros ‣ Property wrappers](#macros--property-wrappers)  
     &nbsp;&nbsp;&nbsp;&nbsp;[@objcMembers/@objc](#objcmembersobjc)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[DEBUG active compilation condition](#debug-active-compilation-condition)  
 
 ## Upgrading Appfigurate SDK 1.4.0 to 2.2.0
 

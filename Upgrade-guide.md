@@ -194,9 +194,3 @@ class Configuration: APLConfiguration {
     @objc var logging: Bool
     ...
 ```
-
-### DEBUG active compilation condition
-
-Ensure that `DEBUG` is set into your targets `Swift Compiler - Custom Flags` ‣ `Active Compilation Conditions` ‣ `Debug` as follows:
-
-![Empty](Images/SwiftDebug.png)

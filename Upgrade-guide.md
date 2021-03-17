@@ -1,4 +1,4 @@
-[Upgrading Appfigurate SDK 1.4.0 to 2.0.0](#upgrading-appfigurate-sdk-140-to-200)  
+[Upgrading Appfigurate SDK 1.4.0 to 2.2.0](#upgrading-appfigurate-sdk-140-to-220)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Runtime compatibility](#runtime-compatibility)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Source compatibility](#source-compatibility)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Info.plist changes](#infoplist-changes)  
@@ -10,21 +10,19 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[@objcMembers/@objc](#objcmembersobjc)  
     &nbsp;&nbsp;&nbsp;&nbsp;[DEBUG active compilation condition](#debug-active-compilation-condition)  
 
-## Upgrading Appfigurate SDK 1.4.0 to 2.0.0
+## Upgrading Appfigurate SDK 1.4.0 to 2.2.0
 
 ### Runtime compatibility
 
-Appfigurate app 2.0.0 is backwardly runtime compatible with apps and app extensions linked against Appfigurate library 1.4.0.
+Appfigurate app 2.2.0 is backwardly runtime compatible with apps and app extensions linked against Appfigurate library 1.4.0.
 
 ### Source compatibility
 
-Appfigurate 2.0.0 is mostly source compatible with 1.4.0. Some minor changes are required:
+Appfigurate 2.2.0 is mostly source compatible with 1.4.0. Some minor changes are required:
 
 ### Info.plist changes
 
 - Remove the `APLInstallDelegateMethods` key/value pair if it exists. Appfigurate Library no longer supports swizzling `UIApplicationDelegate` or `WKExtensionDelegate`. Instead you must programmatically call [APLApplicationDidFinishLaunchingWithOptions](advanced-configuration#ios-apps), `APLApplicationDidFinishLaunching` and `APLApplicationOpenURL` at the appropriate times.
-
-- Add the `APLConfigurationClass` key/value pair with the name of your [APLConfigurationClass](advanced-configuration#aplconfigurationclass) subclass.
 
 ### Project changes
 
@@ -62,7 +60,7 @@ STRING_PROPERTY_LIST(backgroundColorHex, @"Color of background", NO, @{@"LightGr
 
 ## Upgrading your APLConfiguration subclass from Objective-C ‣ Swift
 
-One of the key features of Appfigurate 2.0.0 is support for Swift 5.2 using property wrappers. It is relatively simple to upgrade your `APLConfiguration` subclass from Objective-C to Swift:
+One of the key features of Appfigurate 2.2.0 is support for Swift 5.2 using property wrappers. It is relatively simple to upgrade your `APLConfiguration` subclass from Objective-C to Swift:
 
 ### Output Swift implementation
 
@@ -82,11 +80,7 @@ import AppfigurateLibrary
 	var serverURL: String
 
 	override func allowInvalidSignatures() -> Bool {
-#if DEBUG
-		return true
-#else
-		return false
-#endif
+                return !ENCRYPTED()
 	}
 
 	override func publicKey() -> String {
@@ -107,6 +101,11 @@ import AppfigurateLibrary
 		serverURL = "https://www.yourappserver.com/api"
 	}
 
+}
+
+@_cdecl("APLConfigurationClass")
+func APLConfigurationClass() -> AnyClass {
+    return ExampleConfiguration.self
 }
 ```
 

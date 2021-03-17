@@ -313,7 +313,7 @@ import AppfigurateLibrary
 	var serverURL: String
 
 	override func allowInvalidSignatures() -> Bool {
-           return ENCRYPTED()
+           return !ENCRYPTED()
 	}
 
 	override func publicKey() -> String {
@@ -335,6 +335,11 @@ import AppfigurateLibrary
 	}
 
 }
+
+@_cdecl("APLConfigurationClass")
+func APLConfigurationClass() -> AnyClass {
+    return Configuration.self
+}
 ```
 
 See also [Advanced configuration - Subclassing](subclassing-aplconfiguration).
@@ -344,8 +349,6 @@ See also [Advanced configuration - Subclassing](subclassing-aplconfiguration).
 In your apps `Info.plist` file (right click, Open As ‣ Source Code). Paste the `Info.plist` snippet output to the Console in step 1.
 
 ```xml
-<key>APLConfigurationClass</key>
-<string>Configuration</string>
 <key>CFBundleURLTypes</key>
 <array>
 	<dict>

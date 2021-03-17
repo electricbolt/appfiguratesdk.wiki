@@ -58,6 +58,22 @@ DOUBLE_PROPERTY_SLIDER(maxDecibel, 60.5, 120.41, APLIconSliderVolume, @"Clipping
 STRING_PROPERTY_LIST(backgroundColorHex, @"Color of background", NO, @{@"LightGray":@"#d3d3d3", @"White":@"#ffffff", @"Beige":@"f5fcdc"});
 ```
 
+- Add an implementation of the APLConfigurationClass() function (prototype available in Appfigurate.h header) to the bottom of your APLConfiguration subclass:
+
+```objc
+...
+    self.double_List = -50.0;
+    self.double_Textfield_List = 80.0;
+    self.double_RegexTextfield_List = 365.0;
+}
+
+@end
+
+Class APLConfigurationClass() {
+    return [ExampleConfiguration class];
+}
+```
+
 ## Upgrading your APLConfiguration subclass from Objective-C ‣ Swift
 
 One of the key features of Appfigurate 2.2.0 is support for Swift 5.3 using property wrappers. It is relatively simple to upgrade your `APLConfiguration` subclass from Objective-C to Swift:

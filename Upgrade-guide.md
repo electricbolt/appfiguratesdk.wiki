@@ -4,6 +4,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[Info.plist changes](#infoplist-changes)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Project changes](#project-changes)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Objective-C changes](#objective-c-changes)  
+[Upgrading Appfigurate SDK 2.0.0 to 2.2.0](#upgrading-appfigurate-sdk-200-to-220)
 [Upgrading your APLConfiguration subclass from Objective-C ‣ Swift](#upgrading-your-aplconfiguration-subclass-from-objective-c--swift)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Output Swift implementation](#output-swift-implementation)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Macros ‣ Property wrappers](#macros--property-wrappers)  

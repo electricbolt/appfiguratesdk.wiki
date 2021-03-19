@@ -3,7 +3,7 @@
 **[HOME](Home)**  
 
 **[UPGRADE 1.4.0 to 2.2.0](Upgrade-guide#upgrading-appfigurate-sdk-140-to-220)**  
-**[UPGRADE 2.0.0 to 2.2.0](Upgrade-guide#upgrading-appfigurate-sdk-211-to-220)**  
+**[UPGRADE 2.1.1 to 2.2.0](Upgrade-guide#upgrading-appfigurate-sdk-211-to-220)**  
 
 **[INTEGRATION](integration)**  
 

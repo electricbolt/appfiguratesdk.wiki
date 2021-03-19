@@ -68,7 +68,7 @@ STRING_PROPERTY_LIST(backgroundColorHex, @"Color of background", NO, @{@"LightGr
 
 @end
 
-Class APLConfigurationClass() {
+Class APLConfigurationClass(void) {
     return [ExampleConfiguration class];
 }
 ```

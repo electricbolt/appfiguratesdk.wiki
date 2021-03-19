@@ -85,11 +85,11 @@ Appfigurate 2.2.0 is mostly source compatible with 2.0.0. Some minor changes are
 
 ### Info.plist changes
 
-- Remove the `APLConfigurationClass` key/value pair. In order to improve reliability and startup time of your app, Appfigurate Library no longer uses the APLConfigurationClass key/value pair to instantiate your APLConfiguration subclass. Instead it calls the APLConfigurationClass() function that you implement (see Objective-C/Swift changes below):
+- Remove the `APLConfigurationClass` key/value pair. In order to improve reliability and startup time of your app, Appfigurate Library no longer uses the `APLConfigurationClass` key/value pair to instantiate your `APLConfiguration` subclass. Instead it calls the `APLConfigurationClass` function that you implement (see Objective-C/Swift changes below):
 
 ### Objective-C/Swift changes
 
-- Add a new C function APLConfigurationClass to the bottom of your APLConfiguration subclass:
+- Add a new C function `APLConfigurationClass` to the bottom of your APLConfiguration subclass:
 
 > Objective-C example
 

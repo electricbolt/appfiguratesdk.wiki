@@ -3,6 +3,7 @@
 **[HOME](Home)**  
 
 **[UPGRADE 1.4.0 to 2.2.0](Upgrade-guide)**  
+**[UPGRADE 2.0.0 to 2.2.0](Upgrade-guide)**  
 
 **[INTEGRATION](integration)**  
 

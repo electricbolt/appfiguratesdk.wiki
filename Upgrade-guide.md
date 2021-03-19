@@ -4,7 +4,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[Info.plist changes](#infoplist-changes)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Project changes](#project-changes)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Objective-C changes](#objective-c-changes)  
-[Upgrading Appfigurate SDK 2.0.0 to 2.2.0](#upgrading-appfigurate-sdk-200-to-220)  
+[Upgrading Appfigurate SDK 2.1.1 to 2.2.0](#upgrading-appfigurate-sdk-211-to-220)  
 [Upgrading your APLConfiguration subclass from Objective-C ‣ Swift](#upgrading-your-aplconfiguration-subclass-from-objective-c--swift)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Output Swift implementation](#output-swift-implementation)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Macros ‣ Property wrappers](#macros--property-wrappers)  
@@ -73,15 +73,15 @@ Class APLConfigurationClass() {
 }
 ```
 
-## Upgrading Appfigurate SDK 2.0.0 to 2.2.0
+## Upgrading Appfigurate SDK 2.1.1 to 2.2.0
 
 ### Runtime compatibility
 
-Appfigurate app 2.2.0 is backwardly runtime compatible with apps and app extensions linked against Appfigurate library 2.0.0.
+Appfigurate app 2.2.0 is backwardly runtime compatible with apps and app extensions linked against Appfigurate library 2.1.1.
 
 ### Source compatibility
 
-Appfigurate 2.2.0 is mostly source compatible with 2.0.0. Some minor changes are required:
+Appfigurate 2.2.0 is mostly source compatible with 2.1.1. Some minor changes are required:
 
 ### Info.plist changes
 

@@ -72,6 +72,41 @@ Class APLConfigurationClass() {
 }
 ```
 
+## Upgrading Appfigurate SDK 2.0.0 to 2.2.0
+
+### Runtime compatibility
+
+Appfigurate app 2.2.0 is backwardly runtime compatible with apps and app extensions linked against Appfigurate library 2.0.0.
+
+### Source compatibility
+
+Appfigurate 2.2.0 is mostly source compatible with 2.0.0. Some minor changes are required:
+
+### Info.plist changes
+
+- Remove the `APLConfigurationClass` key/value pair if it exists.
+
+### Objective-C/Swift changes
+
+- Add a new C function APLConfigurationClass to the bottom of your APLConfiguration subclass:
+
+> Objective-C example
+
+```objective-c
+Class APLConfigurationClass(void) {
+    return [ExampleConfiguration class];
+}
+```
+
+> Swift example
+
+```swift
+@_cdecl("APLConfigurationClass")
+func APLConfigurationClass() -> AnyClass {
+    return ExampleConfiguration.self
+}
+```
+
 ## Upgrading your APLConfiguration subclass from Objective-C ‣ Swift
 
 One of the key features of Appfigurate 2.2.0 is support for Swift 5.3 using property wrappers. It is relatively simple to upgrade your `APLConfiguration` subclass from Objective-C to Swift:

@@ -20,7 +20,9 @@
 
 #### Objective-C BOOL switch implementation
 
-`BOOL_PROPERTY(propertyName, description, restart)`
+```objc
+BOOL_PROPERTY(propertyName, description, restart)`
+```
 
 Allows the `BOOL` property to be changed in Appfigurate using a switch. If `restart` is `YES`, then the app will be restarted if the property value changes.
 

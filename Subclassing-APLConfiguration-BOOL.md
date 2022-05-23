@@ -105,7 +105,7 @@ public class AppConfiguration extends Configuration {
     ...
 ```
 
-## Flutter (iOS & Android)
+## Flutter (iOS, Android)
 
 > :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in private beta test. SDK and Documentation is  subject to change.
 

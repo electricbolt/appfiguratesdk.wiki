@@ -2,6 +2,8 @@
 
 &nbsp;&nbsp;[Swift Bool switch implementation](#swift-bool-switch-implementation)   
 
+&nbsp;&nbsp;[Java boolean switch implementation](#java-boolean-switch-implementation)
+
 > Appfigurate UI element example
 
 <img src="Images/UISwitch.png" width="375" height="72"/>

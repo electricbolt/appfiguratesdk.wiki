@@ -36,10 +36,13 @@ Allows the `BOOL` property to be changed in Appfigurate using a switch. If `rest
 @import AppfigurateLibrary;
 
 @interface Configuration : APLConfiguration
+
 @property(nonatomic, assign) BOOL logging;
+
 @end
 
 @implementation Configuration
+
 BOOL_PROPERTY(logging, @"Enable debug logging to console", NO);
 ...
 ```
@@ -64,6 +67,7 @@ Allows the `Bool` property to be changed in Appfigurate using a switch. If `rest
 import AppfigurateLibrary
 
 @objcMembers class Configuration: APLConfiguration {
+
     @BoolProperty(description: "Enable debug logging to console", restart: false)
     var logging: Bool
     ...

@@ -6,10 +6,6 @@
 
 &nbsp;&nbsp;[Flutter bool switch implementation](#flutter-bool-switch-implementation)    
 
-> Appfigurate UI element example
-
-<img src="Images/UISwitch.png" width="375" height="72"/>
-
 ## Objective-C (iOS, watchOS)
 
 `BOOL` properties must be either `YES` or `NO`. The default value of a `BOOL` property is `NO`. You can change the default value of the property by assigning a new value in an overridden `reset` method.
@@ -47,6 +43,10 @@ BOOL_PROPERTY(logging, @"Enable debug logging to console", NO);
 ...
 ```
 
+> Appfigurate UI element example
+
+<img src="Images/UISwitch.png" width="375" height="72"/>
+
 ## Swift (iOS, watchOS)
 
 `Bool` properties must be either `true` or `false`. The default value of a `Bool` property is `false`. You can change the default value of the property by assigning a new value in an overridden `reset` method.
@@ -72,6 +72,10 @@ import AppfigurateLibrary
     var logging: Bool
     ...
 ```
+
+> Appfigurate UI element example
+
+<img src="Images/UISwitch.png" width="375" height="72"/>
 
 ## Java (Android)
 

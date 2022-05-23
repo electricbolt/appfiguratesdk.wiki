@@ -4,7 +4,7 @@
 
 &nbsp;&nbsp;[Java boolean switch implementation](#java-boolean-switch-implementation)    
 
-&nbsp;&nbsp;[Flutter bool switch implementation](#flutter-bool-switch-implementation)    
+&nbsp;&nbsp;[Flutter bool implementation](#flutter-bool-implementation)    
 
 ## Objective-C (iOS, watchOS)
 

@@ -2,7 +2,9 @@
 
 &nbsp;&nbsp;[Swift Bool switch implementation](#swift-bool-switch-implementation)   
 
-&nbsp;&nbsp;[Java boolean switch implementation](#java-boolean-switch-implementation)
+&nbsp;&nbsp;[Java boolean switch implementation](#java-boolean-switch-implementation)    
+
+&nbsp;&nbsp;[Flutter bool switch implementation](#flutter-bool-switch-implementation)    
 
 > Appfigurate UI element example
 

@@ -338,7 +338,7 @@ public class AppConfiguration extends Configuration {
 
 <img src="Images/IntListEdit.png" width="375" height="72"/>
 
-## Dart (Flutter iOS, Flutter Android)
+## Dart (Flutter for iOS, Flutter for Android)
 
 > :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in private beta test. SDK and Documentation is  subject to change.
 

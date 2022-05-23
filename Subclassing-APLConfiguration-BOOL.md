@@ -4,7 +4,7 @@
 
 &nbsp;&nbsp;[Java boolean switch implementation](#java-boolean-switch-implementation)    
 
-&nbsp;&nbsp;[Dart/Flutter bool implementation](#dart-flutter-bool-implementation)    
+&nbsp;&nbsp;[Flutter bool implementation](#flutter-bool-implementation)    
 
 ## Objective-C (iOS, watchOS)
 
@@ -105,13 +105,13 @@ public class AppConfiguration extends Configuration {
     ...
 ```
 
-## Dart/Flutter (iOS, Android)
+## Flutter (iOS, Android)
 
 > :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in private beta test. SDK and Documentation is  subject to change.
 
 `bool` properties must be either `true` or `false`. The flutter `APLNativeConfiguration` class defers to the underlying platform `APLConfiguration` (iOS) or `nz.co.electricbolt.appfiguratelibrary.Configuration` (Android) subclass.
 
-#### Dart/Flutter bool implementation
+#### Flutter bool implementation
 
 ```dart
 bool get propertyName => nativeBool('propertyName');

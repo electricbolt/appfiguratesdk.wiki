@@ -8,6 +8,11 @@
 &nbsp;&nbsp;[Swift Int list implementation](#swift-int-list-implementation)   
 &nbsp;&nbsp;[Swift Int editable list implementation](#swift-int-editable-list-implementation)  
 
+&nbsp;&nbsp;[Java int slider implementation](#java-int-slider-implementation)   
+&nbsp;&nbsp;[Java int editable implementation](#java-int-editable-implementation)   
+&nbsp;&nbsp;[Java int list implementation](#java-int-list-implementation)   
+&nbsp;&nbsp;[Java int editable list implementation](#java-int-editable-list-implementation)  
+
 ## Objective-C (iOS, watchOS)
 
 `NSInteger` is platform dependent, 32-bit signed values on 32-bit CPUs and 64-bit signed values on 64-bit CPUs. 

@@ -67,6 +67,8 @@ import AppfigurateLibrary
 
 ## Java (Android)
 
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in private beta test. SDK and Documentation is  subject to change.
+
 `boolean` properties must be either `true` or `false`. The default value of a `boolean` property is `false`. You can change the default value of the property by assigning a new value in an overridden `reset` method.
 
 #### Java boolean switch implementation
@@ -92,6 +94,8 @@ public class AppConfiguration extends Configuration {
 ```
 
 ## Flutter (iOS & Android)
+
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in private beta test. SDK and Documentation is  subject to change.
 
 `bool` properties must be either `true` or `false`. The flutter `APLNativeConfiguration` class defers to the underlying platform `APLConfiguration` (iOS) or `Configuration` (Android) subclass.
 

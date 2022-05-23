@@ -62,7 +62,7 @@ Learn how to [integrate](integration) Appfigurate Library into your app using Sw
 
 ## Guides
 
-[Upgrading from 1.4.0 to 2.2.0](Upgrade-guide)
+[Upgrading guides](Upgrade-guide)
 
 [API docs](https://www.electricbolt.co.nz/api/) for both Objective-C & Swift.
 

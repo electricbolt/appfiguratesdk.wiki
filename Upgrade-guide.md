@@ -242,4 +242,4 @@ Appfigurate app 3.0.0 is backwardly runtime compatible with apps and app extensi
 
 Appfigurate 3.0.0 is mostly source compatible with 2.2.1. Some minor changes are required:
 
-- The [APLConfiguration customIdentifier] method is no longer supported and should be deleted.
+- The `[APLConfiguration customIdentifier]` method is no longer supported and should be deleted.

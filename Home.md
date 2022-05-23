@@ -1,4 +1,4 @@
-> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in private beta test.
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in private beta test. Any documentation referencing version 3 is subject to change.
 
 Appfigurate provides the ability to change configuration properties in iOS and watchOS, apps and app extensions, securely, at runtime.
 

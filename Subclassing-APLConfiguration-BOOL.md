@@ -109,9 +109,9 @@ public class AppConfiguration extends Configuration {
 
 > :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in private beta test. SDK and Documentation is  subject to change.
 
-`bool` properties must be either `true` or `false`. The flutter `APLNativeConfiguration` class defers to the underlying platform `APLConfiguration` (iOS) or `Configuration` (Android) subclass.
+`bool` properties must be either `true` or `false`. The flutter `APLNativeConfiguration` class defers to the underlying platform `APLConfiguration` (iOS) or `nz.co.electricbolt.appfiguratelibrary.Configuration` (Android) subclass.
 
-#### Flutter bool switch implementation
+#### Flutter bool implementation
 
 ```dart
 bool get propertyName => nativeBool('propertyName');

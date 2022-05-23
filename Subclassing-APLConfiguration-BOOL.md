@@ -79,7 +79,7 @@ import AppfigurateLibrary
 
 ## Java (Android)
 
-> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in private beta test. SDK and Documentation is  subject to change.
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
 
 `boolean` properties must be either `true` or `false`. The default value of a `boolean` property is `false`. You can change the default value of the property by assigning a new value in an overridden `reset` method.
 

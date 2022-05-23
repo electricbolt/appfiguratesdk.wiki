@@ -232,7 +232,7 @@ class Configuration: APLConfiguration {
 
 ## Upgrading Appfigurate SDK 2.2.1 to 3.0.0
 
-> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in private beta test. Any documentation referencing version 3 is subject to change.
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in private beta test. SDK and Documentation is  subject to change.
 
 ### Runtime compatibility
 

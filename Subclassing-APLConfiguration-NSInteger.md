@@ -300,7 +300,7 @@ The `int` property can be changed in Appfigurate by allowing the user to select 
 
 ```java
 import nz.co.electricbolt.appfiguratelibrary.Configuration;
-import nz.co.electricbolt.appfiguratelibrary.annotations.IntPropertyEdit;
+import nz.co.electricbolt.appfiguratelibrary.annotations.IntPropertyList;
 
 public class AppConfiguration extends Configuration {
 

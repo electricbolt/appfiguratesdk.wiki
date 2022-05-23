@@ -13,6 +13,8 @@
 &nbsp;&nbsp;[Java int list implementation](#java-int-list-implementation)   
 &nbsp;&nbsp;[Java int editable list implementation](#java-int-editable-list-implementation)  
 
+&nbsp;&nbsp;[Dart int implementation](#dart-int-implementation)  
+
 ## Objective-C (iOS, watchOS)
 
 `NSInteger` is platform dependent, 32-bit signed values on 32-bit CPUs and 64-bit signed values on 64-bit CPUs. 

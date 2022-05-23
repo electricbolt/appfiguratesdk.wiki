@@ -338,13 +338,13 @@ public class AppConfiguration extends Configuration {
 
 <img src="Images/IntListEdit.png" width="375" height="72"/>
 
-## Flutter (iOS, Android)
+## Dart (Flutter iOS, Flutter Android)
 
 > :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in private beta test. SDK and Documentation is  subject to change.
 
-The flutter `APLNativeConfiguration` class defers to the underlying platform `APLConfiguration` (iOS) or `Configuration` (Android) subclass.
+The flutter `APLNativeConfiguration` class defers to the underlying platform `APLConfiguration` (iOS) or `nz.co.electricbolt.appfiguratelibrary.Configuration` (Android) subclass to read property values.
 
-#### Flutter bool switch implementation
+#### Dart int implementation
 
 ```dart
 int get propertyName => nativeInt('propertyName');
@@ -357,6 +357,6 @@ import 'package:appfiguratelibrary/appfiguratelibrary.dart';
 
 public class Configuration extends APLNativeConfiguration {
 
-    bool get volumeRange => nativeBool('volumeRange');
+    int get volumeRange => nativeInt('volumeRange');
     ...
 ```

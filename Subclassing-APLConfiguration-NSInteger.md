@@ -301,9 +301,12 @@ The `int` property can be changed in Appfigurate by allowing the user to select 
 > Java example
 
 ```java
-@IntPropertyListEdit(description = "Duration in days emails are available", minValue = 0,
-            maxValue = 365, regularExpression = "^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$",
-            keys = {"7 days", "1 month", "1 Year"}, values = {7, 30, 365})
+import nz.co.electricbolt.appfiguratelibrary.Configuration;
+import nz.co.electricbolt.appfiguratelibrary.annotations.IntPropertyListEdit;
+
+public class AppConfiguration extends Configuration {
+
+    @IntPropertyListEdit(description = "Duration in days emails are available", minValue = 0, maxValue = 365, regularExpression = "^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", keys = {"7 days", "1 month", "1 Year"}, values = {7, 30, 365})
     int availablityDuration;
 ```
 

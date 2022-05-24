@@ -8,6 +8,8 @@
 &nbsp;&nbsp;[Swift ENCRYPTED_STRING function](#swift-encrypted_string-function)   
 &nbsp;&nbsp;[Swift ENCRYPTED_STRING_IOS_WATCHOS function](#swift-encrypted_string_ios_watchos-function)   
 
+&nbsp;&nbsp;[Java BuildConfig.ENCRYPTED constant](#java-buildconfigencrypted-build-constant)   
+
 ## Encryption best practice
 
 #### iOS, watchOS

@@ -96,7 +96,7 @@ The `NSInteger` property can be changed in Appfigurate by allowing the user to s
 
 @implementation Configuration
 
-INT_PROPERTY_LIST(rating, @"Quality rating", NO, @{@"Low":@10,@"Average":@50,@"Excellent":@95});
+INT_PROPERTY_LIST(rating, @"Quality rating", NO, @{@"Low": @10, @"Average": @50, @"Excellent": @95});
 ...
 ```
 
@@ -123,7 +123,7 @@ The `NSInteger` property can be changed in Appfigurate by allowing the user to s
 
 @implementation Configuration
 
-INT_PROPERTY_LIST_EDIT(availablityDuration, 0, 365, @"^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", @"Duration in days emails are available", NO, @{@"7 days":@7,@"1 month":@30,@"1 Year":@365});
+INT_PROPERTY_LIST_EDIT(availablityDuration, 0, 365, @"^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", @"Duration in days emails are available", NO, @{@"7 days": @7, @"1 month": @30, @"1 Year": @365});
 ...
 ```
 
@@ -203,7 +203,7 @@ import AppfigurateLibrary
 
 @objcMembers class Configuration: APLConfiguration {
 
-    @IntPropertyList(description: "Quality rating", restart: false, values: ["Low":10,"Average":50,"Excellent":95])
+    @IntPropertyList(description: "Quality rating", restart: false, values: ["Low": 10,"Average": 50,"Excellent": 95])
     var rating: Int
     ...
 ```
@@ -228,7 +228,7 @@ import AppfigurateLibrary
 
 @objcMembers class Configuration: APLConfiguration {
 
-    @IntPropertyListEdit(min: 0, max: 365, regex: "^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", description: "Duration in days emails are available", restart: false, values: ["7 days":7,"1 month":30,"1 Year":365])
+    @IntPropertyListEdit(min: 0, max: 365, regex: "^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", description: "Duration in days emails are available", restart: false, values: ["7 days": 7, "1 month": 30, "1 Year": 365])
     var availablityDuration: Int
     ...
 ```

@@ -96,7 +96,7 @@ The `NSInteger` property can be changed in Appfigurate by allowing the user to s
 
 @implementation Configuration
 
-INT_PROPERTY_LIST(rating, @"Quality rating", NO, @{@"Low":@10,@"Average":@50,@"Excellent":@95});
+INT_PROPERTY_LIST(rating, @"Quality rating", NO, @{@"Low": @10, @"Average": @50, @"Excellent": @95});
 ...
 ```
 
@@ -123,7 +123,7 @@ The `NSInteger` property can be changed in Appfigurate by allowing the user to s
 
 @implementation Configuration
 
-INT_PROPERTY_LIST_EDIT(availablityDuration, 0, 365, @"^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", @"Duration in days emails are available", NO, @{@"7 days":@7,@"1 month":@30,@"1 Year":@365});
+INT_PROPERTY_LIST_EDIT(availablityDuration, 0, 365, @"^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", @"Duration in days emails are available", NO, @{@"7 days": @7, @"1 month": @30, @"1 Year": @365});
 ...
 ```
 
@@ -203,7 +203,7 @@ import AppfigurateLibrary
 
 @objcMembers class Configuration: APLConfiguration {
 
-    @IntPropertyList(description: "Quality rating", restart: false, values: ["Low":10,"Average":50,"Excellent":95])
+    @IntPropertyList(description: "Quality rating", restart: false, values: ["Low": 10, "Average": 50, "Excellent": 95])
     var rating: Int
     ...
 ```
@@ -228,7 +228,7 @@ import AppfigurateLibrary
 
 @objcMembers class Configuration: APLConfiguration {
 
-    @IntPropertyListEdit(min: 0, max: 365, regex: "^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", description: "Duration in days emails are available", restart: false, values: ["7 days":7,"1 month":30,"1 Year":365])
+    @IntPropertyListEdit(min: 0, max: 365, regex: "^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", description: "Duration in days emails are available", restart: false, values: ["7 days": 7, "1 month": 30, "1 Year": 365])
     var availablityDuration: Int
     ...
 ```
@@ -326,7 +326,7 @@ public class AppConfiguration extends Configuration {
 
 ```java
 @IntPropertyListEdit(description, regularExpression, minValue, maxValue, keys, values, restart)
-var propertyName: Int
+int propertyName;
 ```
 
 The `int` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a text field between minimum and maximum values, and an optional regular expression validating input. If `restart` is `true`, then the app will be restarted if the property value changes.
@@ -340,7 +340,7 @@ import nz.co.electricbolt.appfiguratelibrary.annotations.IntPropertyListEdit;
 public class AppConfiguration extends Configuration {
 
     @IntPropertyListEdit(description = "Duration in days emails are available", minValue = 0, maxValue = 365, regularExpression = "^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", keys = {"7 days", "1 month", "1 Year"}, values = {7, 30, 365})
-    int availablityDuration;
+    public int availablityDuration;
 ```
 
 > Appfigurate UI element example

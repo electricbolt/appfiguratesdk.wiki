@@ -203,7 +203,7 @@ import AppfigurateLibrary
 
 @objcMembers class Configuration: APLConfiguration {
 
-    @IntPropertyList(description: "Quality rating", restart: false, values: ["Low": 10,"Average": 50,"Excellent": 95])
+    @IntPropertyList(description: "Quality rating", restart: false, values: ["Low": 10, "Average": 50, "Excellent": 95])
     var rating: Int
     ...
 ```

@@ -326,7 +326,7 @@ public class AppConfiguration extends Configuration {
 
 ```java
 @IntPropertyListEdit(description, regularExpression, minValue, maxValue, keys, values, restart)
-var propertyName: Int
+int propertyName;
 ```
 
 The `int` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a text field between minimum and maximum values, and an optional regular expression validating input. If `restart` is `true`, then the app will be restarted if the property value changes.
@@ -340,7 +340,7 @@ import nz.co.electricbolt.appfiguratelibrary.annotations.IntPropertyListEdit;
 public class AppConfiguration extends Configuration {
 
     @IntPropertyListEdit(description = "Duration in days emails are available", minValue = 0, maxValue = 365, regularExpression = "^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", keys = {"7 days", "1 month", "1 Year"}, values = {7, 30, 365})
-    int availablityDuration;
+    public int availablityDuration;
 ```
 
 > Appfigurate UI element example

@@ -149,7 +149,10 @@ The `Int` property can be changed in Appfigurate using a slider between minimum 
 > Swift example
 
 ```swift
+import AppfigurateLibrary
+
 @objcMembers class Configuration: APLConfiguration {
+
     @IntPropertySlider(min: 50, max: 100, icon: .volume, description: "Limit volume level", restart: true)
     var volumeRange: Int
     ...
@@ -174,6 +177,7 @@ The `Int` property can be changed in Appfigurate using a text field between mini
 import AppfigurateLibrary
 
 @objcMembers class Configuration: APLConfiguration {
+
     @IntPropertyEdit(min: 1, max: 5, regex: "", description: "Maximum number of game levels", restart: false)
     var gameLevels: Int
     ...
@@ -198,6 +202,7 @@ The `Int` property can be changed in Appfigurate by allowing the user to select 
 import AppfigurateLibrary
 
 @objcMembers class Configuration: APLConfiguration {
+
     @IntPropertyList(description: "Quality rating", restart: false, values: ["Low":10,"Average":50,"Excellent":95])
     var rating: Int
     ...
@@ -222,6 +227,7 @@ The `Int` property can be changed in Appfigurate by allowing the user to select 
 import AppfigurateLibrary
 
 @objcMembers class Configuration: APLConfiguration {
+
     @IntPropertyListEdit(min: 0, max: 365, regex: "^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", description: "Duration in days emails are available", restart: false, values: ["7 days":7,"1 month":30,"1 Year":365])
     var availablityDuration: Int
     ...
@@ -251,6 +257,7 @@ The `int` property can be changed in Appfigurate using a slider between minimum 
 ```java
 import nz.co.electricbolt.appfiguratelibrary.Configuration;
 import nz.co.electricbolt.appfiguratelibrary.annotations.IntPropertySlider;
+import nz.co.electricbolt.appfiguratelibrary.annotations.IconSlider;
 
 public class AppConfiguration extends Configuration {
 
@@ -306,7 +313,7 @@ import nz.co.electricbolt.appfiguratelibrary.annotations.IntPropertyList;
 
 public class AppConfiguration extends Configuration {
 
-    @IntPropertyList(description = "Quality rating", keys = {"Low","Average","Excellent"}, values = {10,50,95}, restart = false)
+    @IntPropertyList(description = "Quality rating", keys = {"Low", "Average", "Excellent"}, values = {10, 50, 95}, restart = false)
     public int rating;
     ...
 ```

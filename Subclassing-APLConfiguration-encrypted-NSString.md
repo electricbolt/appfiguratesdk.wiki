@@ -8,7 +8,9 @@
 &nbsp;&nbsp;[Swift ENCRYPTED_STRING function](#swift-encrypted_string-function)   
 &nbsp;&nbsp;[Swift ENCRYPTED_STRING_IOS_WATCHOS function](#swift-encrypted_string_ios_watchos-function)   
 
-#### Encryption best practice
+## Encryption best practice
+
+#### iOS, watchOS
 
 Using `ENCRYPTED_STRING` and `ENCRYPTED_STRING_IOS_WATCHOS` guarantees that the plain text of the list item values will not be included in the resulting application binary, only the cipher text. The cipher text can only be decrypted by Appfigurate using the correct private key.
 
@@ -24,11 +26,35 @@ You can verify that the plain text is not included in the `RELEASE` application 
 
 It is best practice to use `ENCRYPTED_STRING` and `ENCRYPTED_STRING_IOS_WATCHOS` to encrypt sensitive information such as server urls (e.g. internal test environments), rather than expose them as plain text.
 
-## Objective-C
+#### Android
+
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
+
+Using a combination of BuildConfig.ENCRYPTED and ProGuard guarantees that the plain text of the list item values will not be included in the resulting application binary, only the cipher text. The cipher text can only be decrypted by Appfigurate using the correct private key.
+
+You can verify that the plain text is not included in the **Release** build variant APK or AAB using the macOS strings tool as follows:
+
+> Terminal
+
+```csh
+> cd AppfigurateExample/build/outputs/apk/release
+> unzip AppfigurateExample-release.apk
+> d2j-dex2jar -f classes.dex
+> unzip classes-dex2jar.jar
+> cd nz/co/electricbolt/appfigurateexample
+> strings - ExampleConfiguration.class | grep "https://dev.appfigurate.io/list" // no results
+> strings - ExampleConfiguration.class | grep "jm9SM4MEYa4FR...glwMGnpRI4JAQ==" // prints jm9SM4MEYa4FR...glwMGnpRI4JAQ==
+```
+
+> The dex2jar tool can be installed using brew.
+
+## Objective-C (iOS, watchOS)
 
 The default value of an encrypted `NSString` is nil. You can change the default value of the property by assigning a new plain text value in an overridden `reset` method.
 
-`@property(strong) NSString propertyName;`
+```objc
+@property(strong) NSString* propertyName;
+```
 
 This page describes encrypted strings. Appfigurate also supports [plain textual strings](./Subclassing-APLConfiguration-plain-NSString).
 
@@ -36,13 +62,17 @@ This page describes encrypted strings. Appfigurate also supports [plain textual 
 
 `ENCRYPTED_STRING_PROPERTY_LIST_EDIT(propertyName, regex, description, restart, ...)`
 
-The `NSString` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a `UITextField` and a regular expression validating input.
+The `NSString` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a text field and a regular expression validating input.
 
 > Objective-C example
 
 ```objc
+@import AppfigurateLibrary;
+
 @interface Configuration : APLConfiguration
-@property(nonatomic, strong) NSString url;
+
+@property(nonatomic, strong) NSString* url;
+
 @end
 
 @implementation Configuration
@@ -92,7 +122,7 @@ ENCRYPTED_STRING_PROPERTY_LIST_EDIT(url, @"https://[\\w\\.-]+\\.appfigurate.io/.
     @"Prod": ENCRYPTED_STRING_IOS_WATCHOS(@"https://m.appfigurate.io/list",@"IxrJFFUarMg6p...E7OWYOC2uJ1AQ==",@"aZSDIMSaasiaM...8SKS1MMahfpIa=")});
 ```
 
-## Swift
+## Swift (iOS, watchOS)
 
 The default value of an encrypted `String` is nil. You can change the default value of the property by assigning a new plain text value in an overridden `reset` method.
 
@@ -105,9 +135,11 @@ This page describes encrypted strings. Appfigurate also supports [plain textual 
 var propertyName: String
 ```
 
-The `String` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a `UITextField` and a regular expression validating input. The `encrypted` parameter of `EncryptedStringPropertyListEdit` must be the result of calling the `ENCRYPTED()` function. e.g. 
+The `String` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a text field and a regular expression validating input. 
 
-`... description: "url", encrypted: ENCRYPTED(), restart: ...`
+- The `encrypted` parameter of `EncryptedStringPropertyListEdit` must be the result of calling the `ENCRYPTED()` function. e.g. 
+
+ `... description: "url", encrypted: ENCRYPTED(), restart: ...`
 
 > Swift example
 
@@ -187,3 +219,152 @@ func isEncrypted() {
 Then call your own `isEncrypted()` function instead of the provided `ENCRYPTED()` function e.g.
 
 `... description: "url", encrypted: isEncrypted(), restart: ...`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Java (Android)
+
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
+
+The default value of an encrypted `String` is null. You can change the default value of the property by assigning a new plain text value in an overridden `reset` method.
+
+This page describes encrypted strings. Appfigurate also supports [plain textual strings](./Subclassing-APLConfiguration-plain-NSString).
+
+#### Java `BuildConfig.ENCRYPTED` build constant
+
+In your application's `build.gradle`:
+
+- Add `buildConfigField("boolean", "ENCRYPTED", "false")` to the `android ‣ buildTypes ‣ debug` section.
+- Add `buildConfigField("boolean", "ENCRYPTED", "true")` to the `android ‣ buildTypes ‣ release` section.
+- Ensure ProGuard runs on a **Release** build variant so that `BuildConfig.ENCRYPTED == false` dead code is stripped from the resulting APK or AAB (this will ensure the plain text values are removed).
+
+e.g.
+
+```gradle
+apply plugin: 'com.android.application'
+
+android {
+    compileSdkVersion 32
+    defaultConfig {
+        ...
+    }
+    buildTypes {
+        debug {
+            debuggable true
+            minifyEnabled false
+            zipAlignEnabled false
+            buildConfigField("boolean", "ENCRYPTED", "false")
+        }
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.debug
+            buildConfigField("boolean", "ENCRYPTED", "true")
+        }
+    }
+}
+...
+```
+
+Once you've modified `build.gradle` and synced the Gradle project, ensure the generated `BuildConfig.java` contains the following for a **Debug** build variant:
+
+`public static final boolean ENCRYPTED = false;`
+
+or the following for a **Release** build variant:
+
+`public static final boolean ENCRYPTED = true;`
+
+To generate the cipher text, use the macOS [AppfigurateSE](AppfigurateSE-(String-Encryption-utility)) String Encryption utility or source editor extension for Xcode.
+
+#### Java String editable list implementation
+
+```java
+@EncryptedStringPropertyListEdit(description, regularExpression, encrypted, restart)
+String propertyName;
+
+static Map<String, String> _propertyNameValues = new HashMap<>();
+
+static {
+    _propertyNameValues.put("key1", BuildConfig.ENCRYPTED ? "cipher1" : "plain1");
+}
+
+public Map<String, String> propertyNameValues() {
+    return _propertyNameValues;
+}
+
+```
+
+The `String` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a text field and a regular expression validating input. 
+
+- The `encrypted` parameter of `EncryptedStringPropertyListEdit` must be the result of calling `BuildConfig.ENCRYPTED`. e.g. 
+
+ `... description = "url", encrypted = BuildConfig.ENCRYPTED, restart: ...`
+
+- You must implement a method with the same name as the property, but ending with `Values`. e.g. if your property name is `url`, your method must be named `urlValues`. The method must return a `HashMap<String, String>` of the possible property values.
+
+> Java example
+
+```java
+import nz.co.electricbolt.appfiguratelibrary.Configuration;
+import nz.co.electricbolt.appfiguratelibrary.annotations.EncryptedStringPropertyListEdit;
+
+public class AppConfiguration extends Configuration {
+
+    @EncryptedStringPropertyListEdit(description: "url", regularExpression = #"https://[\w\.-]+\.appfigurate.io/.*"#, encrypted: BuildConfig.ENCRYPTED, restart: false)
+    var url: String;
+    
+    static Map<String, String> _urlValues = new HashMap<>();
+
+    static {
+        _urlValues("Dev", BuildConfig.ENCRYPTED ? "H7o9Lgqd4RgMJ...rtJQGh8DiiSAQ==" : "https://dev.appfigurate.io/list");
+        _urlValues("Test", BuildConfig.ENCRYPTED ? "PL+UtWB9WHuO7...aX5BdNqEcbmQE=" : "https://test.appfigurate.io/list");
+        _urlValues("Prod", BuildConfig.ENCRYPTED ? "IxrJFFUarMg6p...E7OWYOC2uJ1AQ==" : "https://m.appfigurate.io/list");
+    }
+
+    public Map<String, String> urlValues() {
+        return _urlValues;
+    } 
+...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/EncryptedStringListEdit.png" width="375" height="72"/>
+
+## Dart (Flutter for iOS, Flutter for Android)
+
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
+
+The flutter `APLNativeConfiguration` class defers to the underlying platform `APLConfiguration` (iOS) or `nz.co.electricbolt.appfiguratelibrary.Configuration` (Android) subclass to read property values.
+
+The underlying platform property value can either be a [plain textual string](./Subclassing-APLConfiguration-plain-NSString) or an encrypted string.
+
+#### Dart implementation
+
+```dart
+String get propertyName => nativeString('propertyName');
+```
+
+> Dart example
+
+```dart
+import 'package:appfiguratelibrary/appfiguratelibrary.dart';
+
+public class Configuration extends APLNativeConfiguration {
+
+    String get foregroundColorHex => nativeString('foregroundColorHex');
+    ...
+```

@@ -11,6 +11,8 @@
 &nbsp;&nbsp;[Java BuildConfig.ENCRYPTED constant](#java-buildconfigencrypted-build-constant)   
 &nbsp;&nbsp;[Java String editable list implementation](#java-string-editable-list-implementation)    
 
+&nbsp;&nbsp;[Dart implementation](#dart-implementation)    
+
 ## Encryption best practice
 
 #### iOS, watchOS

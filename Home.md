@@ -25,7 +25,7 @@ Appfigurate SDK consists of:
 
 Feature                                 | Appfigurate Simulator | Appfigurate App Store
 --------------------------------------- | --------------------- | ---------------------
-Compatible with Xcode 12.4+, Xcode 13 | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
+Compatible with Xcode 13.4 | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
 Support for Apple Silicon Macs | <img src="Images/greentick.png" width="20" height="20"/> | 
 [Configure iOS 10.0+ apps](AppfigurateExample) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
 [Configure iOS 10.0+ app extensions](ActionExample-Extension) | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
@@ -35,7 +35,6 @@ Support for Apple Silicon Macs | <img src="Images/greentick.png" width="20" heig
 Supports iOS 13 dark mode & iPad split view | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
 Execute custom action methods locally | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
 Apply configuration locally | <img src="Images/greentick.png" width="20" height="20"/> | <img src="Images/greentick.png" width="20" height="20"/>
-Apply configuration remotely (via SMS/Email) |  | <img src="Images/greentick.png" width="20" height="20"/>
 Your apps metadata shared across all Simulators | <img src="Images/greentick.png" width="20" height="20"/> |
 Your apps metadata securely stored on each Device |  | <img src="Images/greentick.png" width="20" height="20"/>
 Unlock Appfigurate with PIN/TouchID/FaceID |   | <img src="Images/greentick.png" width="20" height="20"/>

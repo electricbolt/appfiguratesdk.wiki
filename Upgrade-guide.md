@@ -9,7 +9,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;[Output Swift implementation](#output-swift-implementation)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Macros ‣ Property wrappers](#macros--property-wrappers)  
     &nbsp;&nbsp;&nbsp;&nbsp;[@objcMembers/@objc](#objcmembersobjc)  
-[Upgrading Appfigurate SDK 2.2.1 to 3.0.0](#upgrading-appfigurate-sdk-221-to-300)
+[Upgrading Appfigurate SDK 2.2.1 to 3.0.0](#upgrading-appfigurate-sdk-221-to-300)  
 
 ## Upgrading Appfigurate SDK 1.4.0 to 2.2.0
 

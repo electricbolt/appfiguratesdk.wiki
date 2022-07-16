@@ -1,86 +1,114 @@
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
+
 &nbsp;&nbsp;[Supported property types](#supported-property-types)   
-&nbsp;&nbsp;[UISlider icon types](#uislider-icon-types)   
-&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderSpeed](#apliconsliderspeed-speed)   
-&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderCapacity](#apliconslidercapacity-capacity)   
-&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderNumeric](#apliconslidernumeric-numeric)   
-&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderBrightness](#apliconsliderbrightness-brightness)   
-&nbsp;&nbsp;&nbsp;&nbsp;[APLIconSliderVolume](#apliconslidervolume-volume)   
-&nbsp;&nbsp;[APLConfiguration overrides](#aplconfiguration-overrides)   
+&nbsp;&nbsp;[Slider icon types](#slider-icon-types)   
+&nbsp;&nbsp;&nbsp;&nbsp;[Speed](#speed)   
+&nbsp;&nbsp;&nbsp;&nbsp;[Capacity](#capacity)   
+&nbsp;&nbsp;&nbsp;&nbsp;[Numeric](#numeric)   
+&nbsp;&nbsp;&nbsp;&nbsp;[Brightness](#brightness)   
+&nbsp;&nbsp;&nbsp;&nbsp;[Volume](#volume)   
+&nbsp;&nbsp;[APLConfiguration overrides](#aplconfiguration-overrides-ios-watchos)   
 &nbsp;&nbsp;&nbsp;&nbsp;[publicKey method](#publickey-method-mandatory)   
 &nbsp;&nbsp;&nbsp;&nbsp;[allowInvalidSignatures method](#allowinvalidsignatures-method-optional)   
 &nbsp;&nbsp;&nbsp;&nbsp;[reset method](#reset-method-optional)   
-&nbsp;&nbsp;&nbsp;&nbsp;[customIdentifier method](#customidentifier-method-optional)   
-&nbsp;&nbsp;[Mandatory functions](#mandatory-functions)   
+&nbsp;&nbsp;[Mandatory functions](#mandatory-functions-ios-watchos)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLConfigurationClass function](#aplconfigurationclass-function-mandatory)   
 
 ## Supported property types
 
 Appfigurate supports the following configurable property types:
 
-Objective-C | Swift | *
---- | --- | ---
-[BOOL](Subclassing-APLConfiguration-BOOL#objective-c-bool-switch-implementation) | [Bool](Subclassing-APLConfiguration-BOOL#swift-bool-switch-implementation) |
-[NSInteger](Subclassing-APLConfiguration-NSInteger#objective-c-nsinteger-slider-implementation) | [Int](Subclassing-APLConfiguration-NSInteger#swift-int-slider-implementation) | 
-[float](Subclassing-APLConfiguration-float#objective-c-Float-slider-implementation) | [Float](Subclassing-APLConfiguration-float#swift-float-slider-implementation) |
-[double](Subclassing-APLConfiguration-double#objective-c-double-slider-implementation) | [Double](Subclassing-APLConfiguration-double#swift-double-slider-implementation) |
-[NSString](Subclassing-APLConfiguration-plain-NSString#objective-c-nsstring-editable-implementation) | [String](Subclassing-APLConfiguration-plain-NSString#swift-string-editable-implementation) | Plain text strings
-[NSString](Subclassing-APLConfiguration-encrypted-NSString#objective-c-nsstring-editable-list-implementation) |[NSString](Subclassing-APLConfiguration-encrypted-NSString#swift-string-editable-list-implementation) | Encrypted text strings
+Objective-C | Swift | Java | Dart | *
+--- | --- | --- | --- | ---
+[BOOL](Subclassing-APLConfiguration-BOOL#objective-c-bool-switch-implementation) | [Bool](Subclassing-APLConfiguration-BOOL#swift-bool-switch-implementation) | [boolean](Subclassing-APLConfiguration-BOOL#java-boolean-switch-implementation) | [bool](Subclassing-APLConfiguration-BOOL#dart-bool-implementation) | 
+[NSInteger](Subclassing-APLConfiguration-NSInteger#objective-c-nsinteger-slider-implementation) | [Int](Subclassing-APLConfiguration-NSInteger#swift-int-slider-implementation) | [int](Subclassing-APLConfiguration-NSInteger#java-int-slider-implementation) | [int](Subclassing-APLConfiguration-NSInteger#dart-int-implementation) | 
+[float](Subclassing-APLConfiguration-float#objective-c-Float-slider-implementation) | [Float](Subclassing-APLConfiguration-float#swift-float-slider-implementation) | [float](Subclassing-APLConfiguration-float#java-float-slider-implementation) | [double](Subclassing-APLConfiguration-float#dart-implementation) | 
+[double](Subclassing-APLConfiguration-double#objective-c-double-slider-implementation) | [Double](Subclassing-APLConfiguration-double#swift-double-slider-implementation) | [double](Subclassing-APLConfiguration-double#java-double-slider-implementation) | [double](Subclassing-APLConfiguration-float#dart-implementation) | 
+[NSString](Subclassing-APLConfiguration-plain-NSString#objective-c-nsstring-editable-implementation) | [String](Subclassing-APLConfiguration-plain-NSString#swift-string-editable-implementation) | [String](Subclassing-APLConfiguration-plain-NSString#java-string-editable-implementation) | [String](Subclassing-APLConfiguration-plain-NSString#dart-implementation) | **Plain text strings**
+[NSString](Subclassing-APLConfiguration-encrypted-NSString#objective-c-nsstring-editable-list-implementation) |[NSString](Subclassing-APLConfiguration-encrypted-NSString#swift-string-editable-list-implementation) | [String](Subclassing-APLConfiguration-encrypted-NSString#java-string-editable-list-implementation) | [String](Subclassing-APLConfiguration-encrypted-NSString#dart-implementation) | **Encrypted text strings**
 
-## UISlider icon types
+## Slider icon types
 
-### APLIconSliderSpeed (.speed)
+### Speed
 
 Tortise (minimum) and Hare (maximum) images
 
+Objective-C | Swift | Java | Dart
+--- | --- | --- | --- | ---
+APLIconSliderSpeed | .speed | IconSlider.IconSliderSpeed | n/a
+
 <img src="Images/slow.png" width="26" height="13"/> ... <img src="Images/fast.png" width="19" height="17"/>
 
-### APLIconSliderCapacity (.capacity)
+### Capacity
 
 Battery empty (minimum) and Battery full (maximum) images
 
+Objective-C | Swift | Java | Dart
+--- | --- | --- | --- | ---
+APLIconSliderCapacity | .capacity | IconSlider.IconSliderCapacity | n/a
+
 <img src="Images/LowBattery.png" width="17" height="10"/> ... <img src="Images/FullBattery.png" width="17" height="10"/>
 
-### APLIconSliderNumeric (.numeric)
+### Numeric
 
 0 (minimum) and 1 (maximum) images
 
+Objective-C | Swift | Java | Dart
+--- | --- | --- | --- | ---
+APLIconSliderNumeric | .numeric | IconSlider.IconSliderNumeric | n/a
+
 <img src="Images/Zero.png" width="17" height="17"/> ... <img src="Images/One.png" width="17" height="17"/>
 
-### APLIconSliderBrightness (.brightness)
+### Brightness
 
 Dim (minimum) and Bright (maximum) images
 
+Objective-C | Swift | Java | Dart
+--- | --- | --- | --- | ---
+APLIconSliderBrightness | .brightness | IconSlider.IconSliderBrightness | n/a
+
 <img src="Images/Dim.png" width="17" height="17"/> ... <img src="Images/Bright.png" width="17" height="17"/>
 
-### APLIconSliderVolume (.volume)
+### Volume
 
 Low volume (minimum) and High volume (maximum) images
 
+Objective-C | Swift | Java | Dart
+--- | --- | --- | --- | ---
+APLIconSliderVolume | .volume | IconSlider.IconSliderVolume | n/a
+
 <img src="Images/Quiet.png" width="12" height="17"/> ... <img src="Images/Loud.png" width="17" height="17"/>
 
-## APLConfiguration overrides
+## APLConfiguration overrides (iOS, watchOS, Android)
 
 ### publicKey method (mandatory)
 
-> Objective-C
+> Objective-C (iOS, watchOS)
 
 ```objc
 - (NSString* _Nonnull) publicKey
 ```
 
-> Swift
+> Swift (iOS, watchOS)
 
 ```swift
 override func publicKey() -> String
+```
+
+> Java (Android)
+
+```java
+@override
+public String publicKey()
 ```
 
 Override the `publicKey` method to return the public key for this app.
 The Appfigurate app can export the correct public key for the app by:
 
 1. Tap `≡ <your app name here>`.
-2. Tap `Output .m implementation file` or `Output Swift file`.
+2. Tap `Output implementation file` under your chosen language library integration section.
 3. Choose your output method.
-4. Copy and paste the publicKey method into your `APLConfiguration` subclass implementation. If you have both an iOS app and a watchOS app then you will need to return the correct public key from the method as in the following examples:
+4. Copy and paste the publicKey method into your `APLConfiguration` subclass (iOS, watchOS) or `nz.co.electricbolt.appfiguratelibrary.Configuration` subclass (Android) implementation. If you have both an iOS app and a watchOS app then you will need to return the correct public key from the method as in the following examples:
 
 > Objective-C example
 
@@ -142,7 +170,25 @@ override func publicKey() -> String {
 }
 ```
 
-### allowInvalidSignatures method (optional)
+> Java example
+
+```java
+@Override
+public String publicKey() {
+    // 41 36 87 71 0D 05
+    return "-----BEGIN PUBLIC KEY-----\n"
+      + "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4TZnKfGeXttN7Rr3eiAZ\n"
+      + "PMEPsZvbo7lgIpMh6OjgBsoqkJJP0yXXLtpqsBCv8vm7RYqCn5+yfkiCQiXvkJBz\n"
+      + "FSKmLF9EPR9l1H+32Id82dDuseD70D66puPUHjciEgmU18DpW2NVvTAykMwTEsiR\n"
+      + "0h/ExBEhUe75qtwlVno8cMFbEfVtiGbKECvWIr122ED71T0Jt2Bcxqx1a7c1hPIV\n"
+      + "RwLxIfWfE0+2rB9nJVPBgsTVPywibDvjio82FousyMDmvkAbMq5iyuyvJ0+5bATz\n"
+      + "o12GEt5lSiQlCMzfmkWYBROMDCh27qGFVVo1XAUCVsMfsW9n4iQcoLAdUp/LI3B3\n"
+      + "ywIDAQAB\n"
+      + "-----END PUBLIC KEY-----\n";
+}
+```
+
+### allowInvalidSignatures method (optional but recommended)
 
 > Objective-C
 
@@ -156,14 +202,22 @@ override func publicKey() -> String {
 override func allowInvalidSignatures() -> Bool
 ```
 
-Override if required. Return `YES` if invalid signatures are allowed to apply configuration, or `NO` if only a correct signature is acceptable.
+> Java
 
-It is best practice to make release builds to only allow correct signatures.
+```java
+@Override
+public boolean allowInvalidSignatures()
+```
 
-The default implementation of `allowInvalidSignatures` is as follows:
+Override if required. Return `YES/true` if invalid digital signatures are allowed to apply configuration, or `NO/false` if only correct digital signatures are acceptable.
 
-- for Simulator builds, always returns `YES`.
-- for Device builds, returns `YES` if the embedded entitlements file has `get-task-allow = true`, otherwise returns `NO`. (Release builds distributed through the App Store, Testflight, Ad Hoc or Enterprise will have `get-task-allow = false`).
+**It is best practice to make release builds only allow correct digital signatures.**
+
+The *default* implementation of `allowInvalidSignatures` is as follows:
+
+- **iOS/watchOS Simulator**: always returns `YES/true`.
+- **iOS/watchOS Device**: returns `YES/true` if the embedded entitlements file has `get-task-allow = true`, otherwise returns `NO/false`. (Release builds distributed through the App Store, Testflight, Ad Hoc or Enterprise will have `get-task-allow = false`).
+- **Android**: returns `true` if a debugger is allowed to attach to the application (the AndroidManifest.xml's `android:debuggable` is `true`) otherwise `false`.
 
 > Objective-C example
 
@@ -179,11 +233,20 @@ The default implementation of `allowInvalidSignatures` is as follows:
 
 > Swift example
 
-Unlike Objective-C, Swift doesn't have a DEBUG active compilation condition by default, instead we use the provided `ENCRYPTED()` function. Ensure you negate the output as follows:
+Unlike Objective-C, Swift doesn't have a DEBUG active compilation condition by default, instead we use the provided `ENCRYPTED()` function. Ensure you negate the logic as follows:
 
 ```swift
 override func allowInvalidSignatures() -> Bool {
     return !ENCRYPTED()
+}
+```
+
+> Java example
+
+```java
+@Override
+public boolean allowInvalidSignatures() {
+    return BuildConfig.DEBUG;
 }
 ```
 
@@ -199,6 +262,13 @@ override func allowInvalidSignatures() -> Bool {
 
 ```swift
 override func reset()
+```
+
+> Java
+
+```java
+@Override
+public void reset()
 ```
 
 Override if required to change the default values of the configuration object. You must ensure the default values meet minimum/maximum, list or regex value specifications for the property type.
@@ -221,46 +291,17 @@ override func reset()
 }
 ```
 
-### customIdentifier method (optional)
+> Java example
 
-> Objective-C
-
-```objc
-- (NSString* _Nullable) customIdentifier
-```
-
-> Swift
-
-```swift
-override func customIdentifier() -> String?
-```
-
-Available for iOS apps & app extensions only. watchOS uses the paired device's vendor identifier or custom identifier to target configuration.
-
-By default Appfigurate uses the vendor identifier to target configuration to a specific device. The vendor identifier is the result of:
-`[[[UIDevice currentDevice] identifierForVendor] UUIDString]`
-
-Instead of the vendor identifier, you may prefer to use an application 
-specific custom identifier that you tie to a specific device. The default 
-value of `customIdentifier` is `nil`.
-
-> Objective-C example
-
-```objc
-- (NSString*) customIdentifier {
-	return myAppRegistration.hardwareIdentity;
+```java
+@Override
+public void reset() {
+    decibelLimit = 5.1;
+    foregroundColorHex = "fa3bcc";
 }
 ```
 
-> Swift example
-
-```swift
-override func customIdentifier() -> String? {
-	return myAppRegistration.hardwareIdentity
-}
-```
-
-## Mandatory functions
+## Mandatory functions (iOS, watchOS)
 
 The C `APLConfigurationClass` function must be implemented in your app otherwise a linker error will be issued. The recommended place to implement is at the bottom of your `APLConfiguration` subclass.
 

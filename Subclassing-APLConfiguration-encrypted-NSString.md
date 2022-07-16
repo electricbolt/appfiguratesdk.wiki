@@ -292,7 +292,7 @@ or the following for a **Release** build variant:
 
 `public static final boolean ENCRYPTED = true;`
 
-To generate the cipher text, use the macOS [AppfigurateSE](AppfigurateSE-(String-Encryption-utility)) String Encryption utility or source editor extension for Xcode.
+To generate the cipher text, use the macOS [AppfigurateSE](AppfigurateSE-(String-Encryption-utility)) String Encryption utility.
 
 #### Java String editable list implementation
 

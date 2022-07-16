@@ -168,7 +168,7 @@ In your apps `Info.plist` file (right click, Open As ‣ Source Code). Paste the
 ```
 If you already have an existing `CFBundleURLTypes` array in your `Info.plist` file, then insert just the `<dict> ... </dict>` portion.
 
-See also [Advanced configuration](advanced-configuration#ios-apps-without-flutter).
+See also [Advanced configuration - iOS apps without Flutter](advanced-configuration#ios-apps-without-flutter).
 
 ### Step 5: Update UIApplicationDelegate
 
@@ -185,7 +185,7 @@ In your apps `AppDelegate.m` file, include calls to `APLApplicationOpenURL` and 
 }
 ```
 
-See also [Advanced configuration - iOS apps](advanced-configuration#ios-apps-without-flutter).
+See also [Advanced configuration - iOS apps without Flutter](advanced-configuration#ios-apps-without-flutter).
 
 ### Step 6: Update UIWindowSceneDelegate
 
@@ -200,7 +200,7 @@ If your app targets iPadOS 13+, in your apps `SceneDelegate.m ` file, include a 
 }
 ```
 
-See also [Advanced configuration - iOS apps](advanced-configuration#ios-apps-without-flutter).
+See also [Advanced configuration - iOS apps without Flutter](advanced-configuration#ios-apps-without-flutter).
 
 ### Step 7: Test your configuration subclass
 
@@ -363,7 +363,7 @@ In your apps `Info.plist` file (right click, Open As ‣ Source Code). Paste the
 ```
 If you already have an existing `CFBundleURLTypes` array in your `Info.plist` file, then insert just the `<dict> ... </dict>` portion.
 
-See also [Advanced configuration](advanced-configuration#infoplist-configuration).
+See also [Advanced configuration - iOS apps without Flutter](advanced-configuration#ios-apps-without-flutter).
 
 ### Step 5: Update UIApplicationDelegate
 
@@ -380,7 +380,7 @@ func application(_ application: UIApplication, didFinishLaunchingWithOptions lau
 }
 ```
 
-See also [Advanced configuration - iOS apps](advanced-configuration#ios-apps).
+See also [Advanced configuration - iOS apps without Flutter](advanced-configuration#ios-apps-without-flutter).
 
 ### Step 6: Update UIWindowSceneDelegate
 
@@ -394,7 +394,7 @@ func scene(_ scene: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>)
 }
 ```
 
-See also [Advanced configuration - iOS apps](advanced-configuration#ios-apps).
+See also [Advanced configuration - iOS apps without Flutter](advanced-configuration#ios-apps-without-flutter).
 
 ### Step 7: Test your configuration subclass
 

@@ -67,6 +67,12 @@ void APLAddConfigurationUpdatedListener(APLConfigurationUpdatedListener listener
 
 Registers a delegate method that will be called back when Appfigurate has updated the configuration of the app or extension. See also [APLAddConfigurationUpdatedBlock](#apladdconfigurationupdatedblock-function) function for block based callback.
 
+*Objective-C, Swift*: if an action was executed, the `NSNotification.userInfo[APLConfigurationUpdatedAction]` will be a `NSString` of the action name. If the configuration was being updated or reset, then `NSNotification.userInfo` will be `nil`.
+
+*Java, Dart*: if an action was executed, the `action` parameter will contain the action name. If the configuration was being updated or reset, then the `action` parameter will be `null`.
+
+**:
+
 > Objective-C example
 
 ```objc
@@ -82,6 +88,11 @@ Registers a delegate method that will be called back when Appfigurate has update
 }
 
 - (void) configurationUpdated:(NSNotification *)notification {
+    if (notification.userInfo[APLConfigurationUpdatedAction] != nil) {
+        NSLog(@"Configuration updated by action %@", notification.userInfo[APLConfigurationUpdatedAction]);
+    } else {
+        NSLog(@"Configuration updated");
+    }
     [self.tableView reloadData];
 }
 ...
@@ -97,6 +108,11 @@ override func viewDidLoad() {
 }
 
 func configurationUpdated(_ notification: Notification?) {
+    if let action = notification?.userInfo?[APLConfigurationUpdatedAction] {
+        print("Configuration updated by action \(action)")
+    } else {
+        print("Configuration updated")
+    }
     self.tableView.reloadData()
 }
 ...

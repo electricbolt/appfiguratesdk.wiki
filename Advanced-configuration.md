@@ -9,6 +9,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessibility](#aplkeychainaccessibility-optional)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessGroup](#aplkeychainaccessgroup-optional)   
 &nbsp;&nbsp;&nbsp;&nbsp;[Key availability by platform](#key-availability-by-platform)   
+&nbsp;&nbsp;[AndroidManifest.xml configuration](#androidmanifestxml-configuration-android)
 &nbsp;&nbsp;[WCSession](#wcsession)   
 &nbsp;&nbsp;[Standard Info.plist behaviour](#standard-infoplist-behaviour)   
 

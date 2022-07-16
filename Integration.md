@@ -147,7 +147,7 @@ Class APLConfigurationClass() {
 }
 ```
 
-See also [Advanced configuration - Subclassing](subclassing-aplconfiguration).
+See also [subclassing](subclassing-aplconfiguration).
 
 ### Step 4: Edit Info.plist
 
@@ -168,7 +168,7 @@ In your apps `Info.plist` file (right click, Open As ‣ Source Code). Paste the
 ```
 If you already have an existing `CFBundleURLTypes` array in your `Info.plist` file, then insert just the `<dict> ... </dict>` portion.
 
-See also [Advanced configuration](advanced-configuration#infoplist-configuration).
+See also [Advanced configuration](advanced-configuration#infoplist-configuration-ios-watchos).
 
 ### Step 5: Update UIApplicationDelegate
 

@@ -53,6 +53,5 @@ We are now ready to apply the updated configuration to the AppfigurateExample ap
 
 <img src="Images/iOSExampleStep4.png" width="281" height="500"/>
 
-* If you're running on a real device rather than the Simulator, you'll have some additional options for applying configuration remotely (through SMS/Email).
 * Tap the `Reset this device` option.
 * The AppfigurateExample app will now be launched, and it's configuration reset back to defaults.

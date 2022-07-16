@@ -16,7 +16,7 @@
 
 **CONFIGURATION**  
     &nbsp;&nbsp;&nbsp;&nbsp;[APLConfiguration subclass](Subclassing-APLConfiguration)  
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Custom executable actions](Subclassing_APLConfiguration_actions)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Custom executable actions](Subclassing-APLConfiguration-actions)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Supported property types](Subclassing-APLConfiguration#supported-property-types)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[BOOL](Subclassing-APLConfiguration-BOOL)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NSInteger](Subclassing-APLConfiguration-NSInteger)  

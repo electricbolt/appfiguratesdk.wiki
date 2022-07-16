@@ -122,7 +122,7 @@ watchOS intent extensions don't have any additional startup requirements.
 
 ### Android apps
 
-Android app's don't have any methods to call during startup. There are however two mandatory elements you need to add into AndroidManifest.xml.
+Android app's don't have any methods to call during startup. There are however two mandatory elements you need to add into [AndroidManifest.xml](#androidmanifestxml-configuration-android).
 
 ## Info.plist configuration (iOS, watchOS)
 

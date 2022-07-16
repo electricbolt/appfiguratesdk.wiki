@@ -31,7 +31,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Overrides](Subclassing-APLConfiguration#aplconfiguration-overrides)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Advanced configuration](Advanced-configuration)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[App Startup](Advanced-configuration#ios-apps)  
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Info.plist](Advanced-configuration##infoplist-configuration-ios-watchos)  
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Info.plist](Advanced-configuration#infoplist-configuration-ios-watchos)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[WCSession](Advanced-configuration#wcsession)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Additional functions](Additional-functions)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Display overridden config](Displaying_overridden_configuration)  

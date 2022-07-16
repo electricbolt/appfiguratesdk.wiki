@@ -243,6 +243,8 @@ override func allowInvalidSignatures() -> Bool {
 
 > Java example
 
+Learn how to add custom [BuildConfig](https://github.com/electricbolt/appfiguratesdk/wiki/Subclassing-APLConfiguration-encrypted-NSString#java-buildconfigencrypted-build-constant) constant to your app.
+
 ```java
 @Override
 public boolean allowInvalidSignatures() {

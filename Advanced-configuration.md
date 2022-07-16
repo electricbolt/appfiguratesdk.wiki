@@ -3,6 +3,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[iOS app extensions](#ios-app-extensions)   
 &nbsp;&nbsp;&nbsp;&nbsp;[watchOS app extensions](#watchos-app-extensions)   
 &nbsp;&nbsp;&nbsp;&nbsp;[watchOS intent extensions](#watchos-intent-extensions)   
+&nbsp;&nbsp;&nbsp;&nbsp;[Android apps](#android-apps)   
 &nbsp;&nbsp;[Info.plist configuration](#infoplist-configuration)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLLogging](#apllogging-optional)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessibility](#aplkeychainaccessibility-optional)   
@@ -118,7 +119,11 @@ func applicationDidFinishLaunching {
 
 watchOS intent extensions don't have any additional startup requirements.
 
-## Info.plist configuration
+### Android apps
+
+Android app's don't have any methods to call during startup. There are however two mandatory elements you need to add into AndroidManifest.xml.
+
+## Info.plist configuration (iOS, watchOS)
 
 #### APLLogging (optional)
 
@@ -205,7 +210,69 @@ APLKeychainAccessGroup | <img src="Images/greentick.png" width="20" height="20"/
 
 2=watchOS intent extensions automatically use the `Info.plist` file from the containing watch app extension - you do not need to modify the watchOS intent extension's `Info.plist` file.
 
-## WCSession
+## AndroidManifest.xml configuration (Android)
+
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
+Add the following the your app's AndroidMainfest.xml inside the `application`:
+
+- Add `<meta-data android:name="APLConfigurationSubclass" android:value="className"/>` into AndroidManifest.xml. You can specify either: 1). a fully qualified class name, 2). a partial package followed by a class name.
+
+- Add a `provider` with your unique `android:authorities` value. This value is the URL scheme that you enter in `≡ ‣ <your app name here> ‣ URL scheme`. The `android:name` must be `"nz.co.electricbolt.appfiguratelibrary.CommandContentProvider"`. The `android:exported` value must be `true`.
+
+> AndroidManifest.xml example
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          xmlns:tools="http://schemas.android.com/tools" package="nz.co.electricbolt.appfigurateexample">
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:theme="@style/AppTheme">
+
+        <meta-data
+                android:name="APLConfigurationSubclass"
+                android:value=".ExampleConfiguration"/>
+        <provider
+                android:authorities="example"
+                android:name="nz.co.electricbolt.appfiguratelibrary.CommandContentProvider"
+                android:exported="true">
+        </provider>
+...        
+```
+
+#### APLLogging (optional)
+
+To enable debug logging in the Appfigurate library early on, add the `APLLogging` meta-data to the AndroidManifest.xml file:
+
+> AndroidManifest.xml example
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          xmlns:tools="http://schemas.android.com/tools" package="nz.co.electricbolt.appfigurateexample">
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:theme="@style/AppTheme">
+
+        <meta-data
+                android:name="APLLogging"
+                android:value="true"/>
+
+```
+
+The default value of `APLLogging` is false. You should not need to enable this to true unless you are having trouble integrating the library. It is best practice not to ship an app with this key set to true.
+
+You can also call [Appfigurate.setLogging()](Additional-functions#aplsetlogging-function) function to achieve the same result in code.
+
+## WCSession (watchOS)
 
 If your watch app already has a `WCSessionDelegate`, then call the `APLSessionDidReceiveMessage()` method as follows to allow Appfigurate library to receive configuration data from the Appfigurate app on the paired iPhone.
 
@@ -233,7 +300,7 @@ func session(_ session: WCSession, didReceiveMessage message: [String : Any], re
 ```
 If your watch app does not use `WCSessionDelegate` then a default implementation is provided.
 
-## Standard Info.plist behaviour
+## Standard Info.plist behaviour (iOS, watchOS)
 
 #### CFBundleDisplayName
 
@@ -250,3 +317,4 @@ To populate the icon of the app in Appfigurate, the following search order is us
 For iOS, the search order of app icon sizes is: 60x60@2x, 60x60@3x, 76x76@2x, 83.5x83.5@2x, 60x60@1x, 76x76@1x
 
 For watchOS, the search order of app icon sizes is: 40x40@2x
+

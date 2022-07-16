@@ -1,6 +1,6 @@
 &nbsp;&nbsp;[Application startup](#application-startup)   
-&nbsp;&nbsp;&nbsp;&nbsp;[iOS apps](#ios-apps-without-flutter)   
-&nbsp;&nbsp;&nbsp;&nbsp;[iOS apps](#ios-apps-with-flutter)   
+&nbsp;&nbsp;&nbsp;&nbsp;[iOS apps without Flutter](#ios-apps-without-flutter)   
+&nbsp;&nbsp;&nbsp;&nbsp;[iOS apps with Flutter](#ios-apps-with-flutter)   
 &nbsp;&nbsp;&nbsp;&nbsp;[iOS app extensions](#ios-app-extensions)   
 &nbsp;&nbsp;&nbsp;&nbsp;[watchOS app extensions](#watchos-app-extensions)   
 &nbsp;&nbsp;&nbsp;&nbsp;[watchOS intent extensions](#watchos-intent-extensions)   

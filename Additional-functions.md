@@ -5,6 +5,8 @@
 &nbsp;&nbsp;[APLRemoveConfigurationUpdatedBlock function](#aplremoveconfigurationupdatedblock-function)   
 &nbsp;&nbsp;[APLSetLogging function](#aplsetlogging-function)   
 
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
+
 ### APLVersion function
 
 > Objective-C
@@ -17,6 +19,20 @@ NSString* _Nonnull APLVersion(void)
 
 ```swift
 func APLVersion() -> String
+```
+
+> Java
+
+```java
+public class Appfigurate {
+    public static @NonNull String version()
+    ...
+```
+
+> Dart
+
+```dart
+String APLVersion()
 ```
 
 Returns the version of the Appfigurate library in the format "major.minor.patch". e.g. "5.1.2"
@@ -33,6 +49,20 @@ APLAddConfigurationUpdatedListener(_Nonnull id<APLConfigurationUpdated> target)
 
 ```swift
 func APLAddConfigurationUpdatedListener(target: APLConfigurationUpdated)
+```
+
+> Java
+
+```java
+public class Appfigurate {
+    public static void addConfigurationUpdatedListener(@NonNull ConfigurationUpdated target)
+    ...
+```
+
+> Dart
+
+```dart
+void APLAddConfigurationUpdatedListener(APLConfigurationUpdatedListener listener)
 ```
 
 Registers a delegate method that will be called back when Appfigurate has updated the configuration of the app or extension. See also [APLAddConfigurationUpdatedBlock](#apladdconfigurationupdatedblock-function) function for block based callback.
@@ -72,19 +102,72 @@ func configurationUpdated(_ notification: Notification?) {
 ...
 ```
 
+> Java example
+
+```java
+Appfigurate.addConfigurationUpdatedListener((String action) -> {
+    if (action != null) {
+        System.out.println("Configuration updated by action " + action);
+    } else {
+        System.out.println("Configuration updated");
+    }
+    adapter.notifyDataSetChanged();
+});
+```
+
+> Dart example
+
+```dart
+class _MyHomePageState extends State<MyHomePage> {
+
+  @override
+  void initState() {
+    super.initState();
+    APLAddConfigurationUpdatedListener(configurationUpdated);
+  }
+
+  @override
+  void dispose() {
+    APLRemoveConfigurationUpdatedListener(configurationUpdated);
+    super.dispose();
+  }
+
+  void configurationUpdated(String? action) {
+    if (action != null) {
+      print('Configuration updated by action $action');
+    } else {
+      print('Configuration updated');
+    }
+    setState(() {});
+  }
+```
+
 ### APLRemoveConfigurationUpdatedListener function
 
 > Objective-C
 
 ```objc
-void APLRemoveConfigurationUpdatedListener(_Nonnull id<APLConfigurationUpdated> target)`
+void APLRemoveConfigurationUpdatedListener(_Nonnull id<APLConfigurationUpdated> target)
 ```
 
 > Swift
 
 ```swift
 func APLRemoveConfigurationUpdatedListener(target: APLConfigurationUpdated)
+```
 
+> Java
+
+```java
+public class Appfigurate {
+    public static void removeConfigurationUpdatedListener(@NonNull ConfigurationUpdated target)
+    ...
+```
+
+> Dart
+
+```dart
+void APLRemoveConfigurationUpdatedListener(APLConfigurationUpdatedListener listener)
 ```
 
 Unregisters the delegate method that will be called back when Appfigurate has updated the configuration of the app or extension. See also [APLRemoveConfigurationUpdatedBlock](#aplremoveconfigurationupdatedblock-function) function.
@@ -167,5 +250,19 @@ void APLSetLogging(BOOL logging)
 func APLSetLogging(logging: Bool)
 ```
 
-When YES, debugging messages will be output to the console. The default is NO.
+> Java
+
+```java
+public class Appfigurate {
+    public static void setLogging(boolean logging)
+    ...
+```
+
+> Dart
+
+```dart
+Future<void> APLSetLogging(bool logging) async
+```
+
+When `YES/true`, debugging messages will be output to the console. The default is `NO/false`.
 See also [APLLogging Info.plist](Advanced-configuration#apllogging-optional) key.

@@ -214,6 +214,7 @@ APLKeychainAccessGroup | <img src="Images/greentick.png" width="20" height="20"/
 ## AndroidManifest.xml configuration (Android)
 
 > :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
+
 Add the following the your app's AndroidMainfest.xml inside the `application`:
 
 - Add `<meta-data android:name="APLConfigurationSubclass" android:value="className"/>` into AndroidManifest.xml. You can specify either: 1). a fully qualified class name, 2). a partial package followed by a class name.

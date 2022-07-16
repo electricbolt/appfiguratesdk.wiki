@@ -4,7 +4,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[watchOS app extensions](#watchos-app-extensions)   
 &nbsp;&nbsp;&nbsp;&nbsp;[watchOS intent extensions](#watchos-intent-extensions)   
 &nbsp;&nbsp;&nbsp;&nbsp;[Android apps](#android-apps)   
-&nbsp;&nbsp;[Info.plist configuration](#infoplist-configuration)   
+&nbsp;&nbsp;[Info.plist configuration](#infoplist-configuration-ios-watchos)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLLogging](#apllogging-optional)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessibility](#aplkeychainaccessibility-optional)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessGroup](#aplkeychainaccessgroup-optional)   

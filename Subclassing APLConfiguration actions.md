@@ -1,5 +1,7 @@
 [Objective-C actions](#objective-c)  
 [Swift actions](#swift)  
+[Java actions](#java)  
+[Dart actions](#dart)
 
 ## Objective-C
 
@@ -76,3 +78,52 @@ Allows the custom executable action to be executed by Appfigurate. If you return
 > Appfigurate UI element example
 
 <img src="Images/Action.png" width="375" height="103"/>
+
+## Java
+
+@ActionMethod annotation implements custom executable actions. Any configuration properties you modify in the action method are persisted. Actions appear below properties in Appfigurate.
+
+#### Java @ActionMethod implementation
+
+`@ActionMethod(description, restart)`
+
+Allows the custom executable action to be executed by Appfigurate. If restart is true then the app will be restarted after the action method is executed.
+
+> Java example
+
+```java
+    @ActionMethod(description = "Resets application to fresh install state", restart = false)
+    public void freshInstall() {
+       SharedPreferences preferences = context.getSharedPreferences("storage", MODE_PRIVATE);
+       SharedPreferences.Editor editor = preferences.edit();
+       editor.clear();
+       editor.apply();
+    }
+```
+
+> Appfigurate UI element example
+
+<img src="Images/Action.png" width="375" height="103"/>
+
+## Dart
+
+When an action is executed in the underlying native `APLConfiguration` (iOS) or `nz.co.electricbolt.appfiguratelibrary.Configuration` (Android) subclass, Flutter is also notified. Override the `actionExecuted(action)` method in `APLNativeConfiguration` as follows to receive the action:
+
+> Dart example
+
+```dart
+class ExampleConfiguration extends APLNativeConfiguration {
+  factory ExampleConfiguration() => _instance;
+
+  static final ExampleConfiguration _instance = ExampleConfiguration._internal();
+
+  ExampleConfiguration._internal();
+
+  @override
+  void actionExecuted(String action) {
+    if (action == 'freshInstall') {
+      ...
+    }
+  }
+...
+```

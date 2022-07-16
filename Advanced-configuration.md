@@ -1,9 +1,11 @@
 &nbsp;&nbsp;[Application startup](#application-startup)   
-&nbsp;&nbsp;&nbsp;&nbsp;[iOS apps](#ios-apps)   
+&nbsp;&nbsp;&nbsp;&nbsp;[iOS apps](#ios-apps-without-flutter)   
+&nbsp;&nbsp;&nbsp;&nbsp;[iOS apps](#ios-apps-with-flutter)   
 &nbsp;&nbsp;&nbsp;&nbsp;[iOS app extensions](#ios-app-extensions)   
 &nbsp;&nbsp;&nbsp;&nbsp;[watchOS app extensions](#watchos-app-extensions)   
 &nbsp;&nbsp;&nbsp;&nbsp;[watchOS intent extensions](#watchos-intent-extensions)   
 &nbsp;&nbsp;&nbsp;&nbsp;[Android apps](#android-apps)   
+&nbsp;&nbsp;&nbsp;&nbsp;[Flutter apps](#flutter-apps)   
 &nbsp;&nbsp;[Info.plist configuration](#infoplist-configuration-ios-watchos)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLLogging](#apllogging-optional)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLKeychainAccessibility](#aplkeychainaccessibility-optional)   
@@ -13,9 +15,11 @@
 &nbsp;&nbsp;[WCSession](#wcsession)   
 &nbsp;&nbsp;[Standard Info.plist behaviour](#standard-infoplist-behaviour)   
 
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
+
 ## Application startup
 
-### iOS apps
+### iOS apps without Flutter
 
 - Add Info.plist URL scheme mapping.
 - Call `APLApplicationDidFinishLaunchingWithOptions()` in your app delegate's `application:didFinishLaunchingWithOptions:` method.
@@ -91,6 +95,27 @@ func scene(_ scene: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>)
 }
 ```
 
+### iOS apps with Flutter
+
+- Add Info.plist URL scheme mapping.
+- You do not need to call `APLApplicationOpenURL` or `APLApplicationDidFinishLaunchingWithOptions` as they're implicity called by the iOS Flutter Plugin.
+
+> Info.plist example
+
+```xml
+<key>CFBundleURLTypes</key>
+<array>
+    <dict>
+        <key>CFBundleURLName</key>
+        <string>appfigurate.Example</string>
+        <key>CFBundleURLSchemes</key>
+        <array>
+            <string>example</string>
+        </array>
+    </dict>
+</array>
+```
+
 ### iOS app extensions
 
 iOS app extensions don't have any additional startup requirements.
@@ -108,7 +133,7 @@ iOS app extensions don't have any additional startup requirements.
 }
 ```
 
-> Swift WKExtensionDelegate  example
+> Swift WKExtensionDelegate example
 
 ```swift
 func applicationDidFinishLaunching {
@@ -123,6 +148,21 @@ watchOS intent extensions don't have any additional startup requirements.
 ### Android apps
 
 Android app's don't have any methods to call during startup. There are however two mandatory elements you need to add into [AndroidManifest.xml](#androidmanifestxml-configuration-android).
+
+### Flutter apps
+
+In addition to iOS and Android native integration, your Flutter app must *also* perform the following:
+
+Call `AppfigurateLibrary.initialize()` in `main()` and wait for it to return.
+
+> Dart main.dart example
+
+```dart
+void main() async {
+  await AppfigurateLibrary.initialize();
+  runApp(const MyApp());
+}
+```
 
 ## Info.plist configuration (iOS, watchOS)
 
@@ -212,8 +252,6 @@ APLKeychainAccessGroup | <img src="Images/greentick.png" width="20" height="20"/
 2=watchOS intent extensions automatically use the `Info.plist` file from the containing watch app extension - you do not need to modify the watchOS intent extension's `Info.plist` file.
 
 ## AndroidManifest.xml configuration (Android)
-
-> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
 
 Add the following the your app's AndroidMainfest.xml inside the `application`:
 

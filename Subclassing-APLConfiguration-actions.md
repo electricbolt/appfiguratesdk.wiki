@@ -1,6 +1,7 @@
 [Objective-C actions](#objective-c)  
 [Swift actions](#swift)  
 [Java actions](#java)  
+[Kotlin actions](#kotlin)  
 [Dart actions](#dart)
 
 ## Objective-C
@@ -100,6 +101,28 @@ Allows the custom executable action to be executed by Appfigurate. If restart is
        SharedPreferences.Editor editor = preferences.edit();
        editor.clear();
        editor.apply();
+    }
+```
+
+> Appfigurate UI element example
+
+<img src="Images/Action.png" width="375" height="103"/>
+
+#### Kotlin @ActionMethod implementation
+
+`@ActionMethod(description, restart)`
+
+Allows the custom executable action to be executed by Appfigurate. If restart is true then the app will be restarted after the action method is executed.
+
+> Kotlin example
+
+```kotlin
+    @ActionMethod(description = "Resets application to fresh install state", restart = false)
+    fun freshInstall() {
+       var preferences = context.getSharedPreferences("storage", MODE_PRIVATE)
+       var editor = preferences.edit()
+       editor.clear()
+       editor.apply()
     }
 ```
 

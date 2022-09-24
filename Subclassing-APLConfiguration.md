@@ -33,9 +33,9 @@ Objective-C | Swift | Java | Kotlin | Dart | *
 
 Tortise (minimum) and Hare (maximum) images
 
-Objective-C | Swift | Java | Dart
---- | --- | --- | ---
-APLIconSliderSpeed | .speed | IconSlider.IconSliderSpeed | n/a
+Objective-C | Swift | Java | Kotlin | Dart
+--- | --- | --- | --- | ---
+APLIconSliderSpeed | .speed | IconSlider.IconSliderSpeed | IconSlider.IconSliderSpeed | n/a
 
 <img src="Images/slow.png" width="26" height="13"/> ... <img src="Images/fast.png" width="19" height="17"/>
 
@@ -43,9 +43,9 @@ APLIconSliderSpeed | .speed | IconSlider.IconSliderSpeed | n/a
 
 Battery empty (minimum) and Battery full (maximum) images
 
-Objective-C | Swift | Java | Dart
---- | --- | --- | ---
-APLIconSliderCapacity | .capacity | IconSlider.IconSliderCapacity | n/a
+Objective-C | Swift | Java | Kotlin | Dart
+--- | --- | --- | --- | ---
+APLIconSliderCapacity | .capacity | IconSlider.IconSliderCapacity | IconSlider.IconSliderCapacity | n/a
 
 <img src="Images/LowBattery.png" width="17" height="10"/> ... <img src="Images/FullBattery.png" width="17" height="10"/>
 
@@ -53,9 +53,9 @@ APLIconSliderCapacity | .capacity | IconSlider.IconSliderCapacity | n/a
 
 0 (minimum) and 1 (maximum) images
 
-Objective-C | Swift | Java | Dart
---- | --- | --- | ---
-APLIconSliderNumeric | .numeric | IconSlider.IconSliderNumeric | n/a
+Objective-C | Swift | Java | Kotlin | Dart
+--- | --- | --- | --- | ---
+APLIconSliderNumeric | .numeric | IconSlider.IconSliderNumeric | IconSlider.IconSliderNumeric | n/a
 
 <img src="Images/Zero.png" width="17" height="17"/> ... <img src="Images/One.png" width="17" height="17"/>
 
@@ -63,9 +63,9 @@ APLIconSliderNumeric | .numeric | IconSlider.IconSliderNumeric | n/a
 
 Dim (minimum) and Bright (maximum) images
 
-Objective-C | Swift | Java | Dart
---- | --- | --- | ---
-APLIconSliderBrightness | .brightness | IconSlider.IconSliderBrightness | n/a
+Objective-C | Swift | Java | Kotlin | Dart
+--- | --- | --- | --- | ---
+APLIconSliderBrightness | .brightness | IconSlider.IconSliderBrightness | IconSlider.IconSliderBrightness | n/a
 
 <img src="Images/Dim.png" width="17" height="17"/> ... <img src="Images/Bright.png" width="17" height="17"/>
 
@@ -73,9 +73,9 @@ APLIconSliderBrightness | .brightness | IconSlider.IconSliderBrightness | n/a
 
 Low volume (minimum) and High volume (maximum) images
 
-Objective-C | Swift | Java | Dart
---- | --- | --- | ---
-APLIconSliderVolume | .volume | IconSlider.IconSliderVolume | n/a
+Objective-C | Swift | Java | Kotlin | Dart
+--- | --- | --- | --- | ---
+APLIconSliderVolume | .volume | IconSlider.IconSliderVolume | IconSlider.IconSliderVolume | n/a
 
 <img src="Images/Quiet.png" width="12" height="17"/> ... <img src="Images/Loud.png" width="17" height="17"/>
 

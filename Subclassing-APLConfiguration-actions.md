@@ -125,7 +125,7 @@ Allows the custom executable action to be executed by Appfigurate. If restart is
 ```kotlin
     @ActionMethod(description = "Resets application to fresh install state", restart = false)
     fun freshInstall() {
-       var preferences = context.getSharedPreferences("storage", MODE_PRIVATE)
+       var preferences = context.getSharedPreferences("storage", Context.MODE_PRIVATE)
        var editor = preferences.edit()
        editor.clear()
        editor.apply()

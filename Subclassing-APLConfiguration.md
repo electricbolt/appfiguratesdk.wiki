@@ -234,6 +234,12 @@ override func allowInvalidSignatures() -> Bool
 public boolean allowInvalidSignatures()
 ```
 
+> Kotlin
+
+```kotlin
+override fun allowInvalidSignatures(): Boolean
+```
+
 Override if required. Return `YES/true` if invalid digital signatures are allowed to apply configuration, or `NO/false` if only correct digital signatures are acceptable.
 
 **It is best practice to make release builds only allow correct digital signatures.**
@@ -277,6 +283,16 @@ public boolean allowInvalidSignatures() {
 }
 ```
 
+> Kotlin example
+
+Learn how to add custom [BuildConfig](https://github.com/electricbolt/appfiguratesdk/wiki/Subclassing-APLConfiguration-encrypted-NSString#java-buildconfigencrypted-build-constant) constant to your app.
+
+```kotlin
+override fun allowInvalidSignatures(): Boolean {
+    return BuildConfig.DEBUG
+}
+```
+
 ### reset method (optional)
 
 > Objective-C
@@ -296,6 +312,12 @@ override func reset()
 ```java
 @Override
 public void reset()
+```
+
+> Kotlin
+
+```kotlin
+override fun reset()
 ```
 
 Override if required to change the default values of the configuration object. You must ensure the default values meet minimum/maximum, list or regex value specifications for the property type.
@@ -325,6 +347,16 @@ override func reset()
 public void reset() {
     decibelLimit = 5.1;
     foregroundColorHex = "fa3bcc";
+}
+```
+
+> Kotlin example
+
+```kotlin
+override fun reset() {
+    super.reset()
+    decibelLimit = 5.1
+    foregroundColorHex = "fa3bcc"
 }
 ```
 

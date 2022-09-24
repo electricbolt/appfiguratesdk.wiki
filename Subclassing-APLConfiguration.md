@@ -102,6 +102,12 @@ override func publicKey() -> String
 public String publicKey()
 ```
 
+> Kotlin (Android)
+
+```kotlin
+override fun publicKey(): String
+```
+
 Override the `publicKey` method to return the public key for this app.
 The Appfigurate app can export the correct public key for the app by:
 
@@ -185,6 +191,25 @@ public String publicKey() {
       + "o12GEt5lSiQlCMzfmkWYBROMDCh27qGFVVo1XAUCVsMfsW9n4iQcoLAdUp/LI3B3\n"
       + "ywIDAQAB\n"
       + "-----END PUBLIC KEY-----\n";
+}
+```
+
+> Kotlin example
+
+```kotlin
+override fun publicKey(): String {
+    // 41 36 87 71 0D 05
+    return """
+        -----BEGIN PUBLIC KEY-----
+        MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4TZnKfGeXttN7Rr3eiAZ
+        PMEPsZvbo7lgIpMh6OjgBsoqkJJP0yXXLtpqsBCv8vm7RYqCn5+yfkiCQiXvkJBz
+        FSKmLF9EPR9l1H+32Id82dDuseD70D66puPUHjciEgmU18DpW2NVvTAykMwTEsiR
+        0h/ExBEhUe75qtwlVno8cMFbEfVtiGbKECvWIr122ED71T0Jt2Bcxqx1a7c1hPIV
+        RwLxIfWfE0+2rB9nJVPBgsTVPywibDvjio82FousyMDmvkAbMq5iyuyvJ0+5bATz
+        o12GEt5lSiQlCMzfmkWYBROMDCh27qGFVVo1XAUCVsMfsW9n4iQcoLAdUp/LI3B3
+        ywIDAQAB
+        -----END PUBLIC KEY-----
+        """.trimIndent()
 }
 ```
 

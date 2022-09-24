@@ -108,6 +108,12 @@ Allows the custom executable action to be executed by Appfigurate. If restart is
 
 <img src="Images/Action.png" width="375" height="103"/>
 
+## Kotlin
+
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
+
+@ActionMethod annotation implements custom executable actions. Any configuration properties you modify in the action method are persisted. Actions appear below properties in Appfigurate.
+
 #### Kotlin @ActionMethod implementation
 
 `@ActionMethod(description, restart)`

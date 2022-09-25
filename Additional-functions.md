@@ -149,26 +149,27 @@ Appfigurate.addConfigurationUpdatedListener { action: String? ->
 ```dart
 class _MyHomePageState extends State<MyHomePage> {
 
-  @override
-  void initState() {
-    super.initState();
-    APLAddConfigurationUpdatedListener(configurationUpdated);
-  }
-
-  @override
-  void dispose() {
-    APLRemoveConfigurationUpdatedListener(configurationUpdated);
-    super.dispose();
-  }
-
-  void configurationUpdated(String? action) {
-    if (action != null) {
-      print('Configuration updated by action $action');
-    } else {
-      print('Configuration updated');
+    @override
+    void initState() {
+        super.initState();
+        APLAddConfigurationUpdatedListener(configurationUpdated);
     }
-    setState(() {});
-  }
+
+    @override
+    void dispose() {
+        APLRemoveConfigurationUpdatedListener(configurationUpdated);
+        super.dispose();
+    }
+
+    void configurationUpdated(String? action) {
+        if (action != null) {
+            print('Configuration updated by action $action');
+        } else {
+            print('Configuration updated');
+        }
+        setState(() {});
+    }
+    ...
 ```
 
 ### APLRemoveConfigurationUpdatedListener function

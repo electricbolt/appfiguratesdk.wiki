@@ -4,7 +4,7 @@
 
 &nbsp;&nbsp;[Java boolean switch implementation](#java-boolean-switch-implementation)    
 
-&nbsp;&nbsp;[Kotlin boolean switch implementation](#kotlin-boolean-switch-implementation)    
+&nbsp;&nbsp;[Kotlin Boolean switch implementation](#kotlin-boolean-switch-implementation)    
 
 &nbsp;&nbsp;[Dart bool implementation](#dart-bool-implementation)    
 

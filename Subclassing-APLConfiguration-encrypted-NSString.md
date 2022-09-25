@@ -11,6 +11,8 @@
 &nbsp;&nbsp;[Java BuildConfig.ENCRYPTED constant](#java-buildconfigencrypted-build-constant)   
 &nbsp;&nbsp;[Java String editable list implementation](#java-string-editable-list-implementation)    
 
+&nbsp;&nbsp;[Kotlin String editable list implementation](#kotlin-string-editable-list-implementation)    
+
 &nbsp;&nbsp;[Dart implementation](#dart-implementation)    
 
 ## Encryption best practice
@@ -225,20 +227,6 @@ Then call your own `isEncrypted()` function instead of the provided `ENCRYPTED()
 
 `... description: "url", encrypted: isEncrypted(), restart: ...`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Java (Android)
 
 > :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
@@ -328,8 +316,9 @@ import nz.co.electricbolt.appfiguratelibrary.annotations.EncryptedStringProperty
 
 public class AppConfiguration extends Configuration {
 
-    @EncryptedStringPropertyListEdit(description: "url", regularExpression = #"https://[\w\.-]+\.appfigurate.io/.*"#, encrypted: BuildConfig.ENCRYPTED, restart: false)
-    var url: String;
+    @EncryptedStringPropertyListEdit(description: "url", regularExpression = #"https://[\w\.-]+\.appfigurate.io/.*"#, encrypted = 
+ BuildConfig.ENCRYPTED, restart = false)
+    String url;
     
     static Map<String, String> _urlValues = new HashMap<>();
 
@@ -341,6 +330,77 @@ public class AppConfiguration extends Configuration {
 
     public Map<String, String> urlValues() {
         return _urlValues;
+    } 
+...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/EncryptedStringListEdit.png" width="375" height="72"/>
+
+
+## Java (Android)
+
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
+
+The default value of an encrypted `String` is null. You can change the default value of the property by assigning a new plain text value in an overridden `reset` method.
+
+This page describes encrypted strings. Appfigurate also supports [plain textual strings](./Subclassing-APLConfiguration-plain-NSString).
+
+To generate the cipher text, use the macOS [AppfigurateSE](AppfigurateSE-(String-Encryption-utility)) String Encryption utility.
+
+#### Kotlin String editable list implementation
+
+```kotlin
+@EncryptedStringPropertyListEdit(description, regularExpression, encrypted, restart)
+var propertyName: String? = null
+
+companion object {
+    var _propertyNameValues: MutableMap<String, String> = HashMap()
+
+    init {
+        _propertyNameValues["key1"] = if (BuildConfig.ENCRYPTED) "cipher1" else "plain1"
+    }
+}
+
+fun propertyNameValues(): Map<String, String> {
+    return _propertyNameValues;
+}
+
+```
+
+The `String` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a text field and a regular expression validating input. 
+
+- The `encrypted` parameter of `EncryptedStringPropertyListEdit` must be the result of calling `BuildConfig.ENCRYPTED`. e.g. 
+
+ `... description = "url", encrypted = BuildConfig.ENCRYPTED, restart: ...`
+
+- You must implement a method with the same name as the property, but ending with `Values`. e.g. if your property name is `url`, your method must be named `urlValues`. The method must return a `Map<String, String>` of the possible property values.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.EncryptedStringPropertyListEdit
+
+class AppConfiguration : Configuration() {
+
+    @EncryptedStringPropertyListEdit(description = "url", regularExpression = #"https://[\w\.-]+\.appfigurate.io/.*"#, encrypted = 
+BuildConfig.ENCRYPTED, restart = false)
+    var url: String? = null
+    
+    companion object {
+        var _urlValues: MutableMap<String, String> _urlValues = HashMap()  
+
+        init {
+            _urlValues["Dev"] = if (BuildConfig.ENCRYPTED) "H7o9Lgqd4RgMJ...rtJQGh8DiiSAQ==" else "https://dev.appfigurate.io/list"
+            _urlValues["Test"] = if (BuildConfig.ENCRYPTED) "PL+UtWB9WHuO7...aX5BdNqEcbmQE=" else "https://test.appfigurate.io/list"
+            _urlValues["Prod"] = if (BuildConfig.ENCRYPTED) "IxrJFFUarMg6p...E7OWYOC2uJ1AQ==" else "https://m.appfigurate.io/list"
+        }
+    }
+
+    fun urlValues(): Map<String, String> {
+        return _urlValues
     } 
 ...
 ```

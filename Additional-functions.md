@@ -34,9 +34,9 @@ public class Appfigurate {
 ```kotlin
 
 class Appfigurate {
-  companion object {
-    fun version(): String
-  ...
+    companion object {
+        fun version(): String
+        ...
 ```
 
 > Dart

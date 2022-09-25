@@ -10,6 +10,10 @@
 &nbsp;&nbsp;[Java String list implementation](#java-string-list-implementation)   
 &nbsp;&nbsp;[Java String editable list implementation](#java-string-editable-list-implementation)  
 
+&nbsp;&nbsp;[Kotlin String editable implementation](#kotlin-string-editable-implementation)   
+&nbsp;&nbsp;[Kotlin String list implementation](#kotlin-string-list-implementation)   
+&nbsp;&nbsp;[Kotlin String editable list implementation](#kotlin-string-editable-list-implementation)  
+
 &nbsp;&nbsp;[Dart implementation](#dart-implementation)   
 
 ## Objective-C (iOS, watchOS)
@@ -259,8 +263,94 @@ import nz.co.electricbolt.appfiguratelibrary.annotations.StringPropertyListEdit;
 
 public class AppConfiguration extends Configuration {
 
-    @StringPropertyListEdit(description = "Color of foreground", regularExpression = "^#([a-f0-9]{6})$", keys = {"Black", "MistyRose", "LightBlue"}, values = {"#000000", "#ffe4e1", "add8e6"}, restart: false)
+    @StringPropertyListEdit(description = "Color of foreground", regularExpression = "^#([a-f0-9]{6})$", keys = {"Black", "MistyRose", "LightBlue"}, values = {"#000000", "#ffe4e1", "add8e6"}, restart = false)
     public String foregroundColorHex;
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/StringListEdit.png" width="375" height="72"/>
+
+## Kotlin (Android)
+
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
+
+The default value of a `String` is null. You can change the default value of the property by assigning a new value in an overridden `reset` method.
+
+This page describes plain textual strings. Appfigurate also supports [encrypted strings](./Subclassing-APLConfiguration-encrypted-NSString).
+
+#### Kotlin String editable implementation
+
+```kotlin
+@StringPropertyEdit(description, regularExpression, restart)
+var propertyName: String? = null
+```
+
+The `String` property can be changed in Appfigurate using a text field with an optional regular expression validating input.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.StringPropertyEdit
+
+class AppConfiguration : Configuration() {
+
+    @StringPropertyEdit(description = "Overridden session username", regularExpression = "", restart = false)
+    var usernameOverride: String? = null
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/StringEdit.png" width="375" height="74"/>
+
+#### Kotlin String list implementation
+
+```kotlin
+@StringPropertyList(description, keys, values, restart)
+var propertyName: String? = null
+```
+
+The `String` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.StringPropertyList
+
+class AppConfiguration : Configuration() {
+
+    @StringPropertyList(description = "Color of background", keys = ["LightGray", "White", "Beige"], values = ["#d3d3d3", "#ffffff", "f5fcdc"], restart = false) 
+    var backgroundColorHex: String? = null
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/StringList.png" width="375" height="72"/>
+
+#### Kotlin String editable list implementation
+
+```kotlin
+@StringPropertyListEdit(description, regularExpression, keys, values, restart)
+var propertyName: String? = null
+```
+
+The `String` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a text field and an optional regular expression validating input.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.StringPropertyListEdit
+
+class AppConfiguration : Configuration() {
+
+    @StringPropertyListEdit(description = "Color of foreground", regularExpression = "^#([a-f0-9]{6})$", keys = ["Black", "MistyRose", "LightBlue"], values = ["#000000", "#ffe4e1", "add8e6"], restart = false)
+    var foregroundColorHex: String? = null
     ...
 ```
 

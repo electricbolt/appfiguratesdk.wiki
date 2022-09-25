@@ -141,7 +141,8 @@ Appfigurate.addConfigurationUpdatedListener { action: String? ->
         println("Configuration updated")
     }
     (adapter as ConfigurationAdapter).notifyDataSetChanged()
-}```
+}
+```
 
 > Dart example
 

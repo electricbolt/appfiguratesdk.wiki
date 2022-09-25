@@ -13,6 +13,11 @@
 &nbsp;&nbsp;[Java int list implementation](#java-int-list-implementation)   
 &nbsp;&nbsp;[Java int editable list implementation](#java-int-editable-list-implementation)  
 
+&nbsp;&nbsp;[Kotlin Int slider implementation](#kotlin-int-slider-implementation)   
+&nbsp;&nbsp;[Kotlin Int editable implementation](#kotlin-int-editable-implementation)   
+&nbsp;&nbsp;[Kotlin Int list implementation](#kotlin-int-list-implementation)   
+&nbsp;&nbsp;[Kotlin Int editable list implementation](#kotlin-int-editable-list-implementation)  
+
 &nbsp;&nbsp;[Dart int implementation](#dart-int-implementation)  
 
 ## Objective-C (iOS, watchOS)
@@ -341,6 +346,117 @@ public class AppConfiguration extends Configuration {
 
     @IntPropertyListEdit(description = "Duration in days emails are available", minValue = 0, maxValue = 365, regularExpression = "^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", keys = {"7 days", "1 month", "1 Year"}, values = {7, 30, 365})
     public int availablityDuration;
+```
+
+> Appfigurate UI element example
+
+<img src="Images/IntListEdit.png" width="375" height="72"/>
+
+## Kotlin (Android)
+
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
+
+The default value of an `Int` is 0. You can change the default value of the property by assigning a new value in an overridden `reset` method.
+
+#### Kotlin Int slider implementation
+
+```kotlin
+@IntPropertySlider(description, minValue, maxValue, sliderIcon, restart)
+var propertyName = 0
+```
+
+The `Int` property can be changed in Appfigurate using a slider between minimum and maximum values. You can customize the minimum and maximum images using the `sliderIcon` parameter. If `restart` is `true`, then the app will be restarted if the property value changes.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.IntPropertySlider
+import nz.co.electricbolt.appfiguratelibrary.annotations.IconSlider
+
+class AppConfiguration : Configuration() {
+
+    @IntPropertySlider(description = "Limit volume level", minValue = 50, maxValue = 100, sliderIcon = IconSlider.IconSliderVolume, restart = false)
+    var volumeRange = 0
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/IntSlider.png" width="375" height="110"/>
+
+#### Kotlin Int editable implementation
+
+```kotlin
+@IntPropertyEdit(description, minValue, maxValue, regularExpression, restart)
+var propertyName = 0
+```
+
+The `Int` property can be changed in Appfigurate using a text field between minimum and maximum values, and an optional regular expression validating input. If `restart` is `true`, then the app will be restarted if the property value changes.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.IntPropertyEdit
+
+class AppConfiguration : Configuration() {
+
+    @IntPropertyEdit(description = "Maximum number of game levels", minValue = 1, maxValue = 5, restart = false)
+    var gameLevels = 0
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/IntEdit.png" width="375" height="74"/>
+
+#### Kotlin Int list implementation
+
+```kotlin
+@IntPropertyList(description, keys, values, restart)
+var propertyName = 0
+```
+
+The `Int` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. If `restart` is `true`, then the app will be restarted if the property value changes.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.IntPropertyList
+
+class AppConfiguration : Configuration() {
+
+    @IntPropertyList(description = "Quality rating", keys = ["Low", "Average", "Excellent"], values = [10, 50, 95], restart = false)
+    var rating = 0
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/IntList.png" width="375" height="72"/>
+
+#### Kotlin Int editable list implementation
+
+```kotlin
+@IntPropertyListEdit(description, regularExpression, minValue, maxValue, keys, values, restart)
+Int propertyName;
+```
+
+The `Int` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a text field between minimum and maximum values, and an optional regular expression validating input. If `restart` is `true`, then the app will be restarted if the property value changes.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.IntPropertyListEdit
+
+class AppConfiguration : Configuration() {
+
+    @IntPropertyListEdit(description = "Duration in days emails are available", minValue = 0, maxValue = 365, regularExpression = "^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", keys = ["7 days", "1 month", "1 Year"], values = [7, 30, 365])
+    var availablityDuration = 0
+    ...
 ```
 
 > Appfigurate UI element example

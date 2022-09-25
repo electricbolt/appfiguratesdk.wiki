@@ -9,7 +9,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Volume](#volume)   
 &nbsp;&nbsp;[APLConfiguration overrides](#aplconfiguration-overrides-ios-watchos)   
 &nbsp;&nbsp;&nbsp;&nbsp;[publicKey method](#publickey-method-mandatory)   
-&nbsp;&nbsp;&nbsp;&nbsp;[allowInvalidSignatures method](#allowinvalidsignatures-method-optional)   
+&nbsp;&nbsp;&nbsp;&nbsp;[allowInvalidSignatures method](#allowinvalidsignatures-method-optional-but-recommended)   
 &nbsp;&nbsp;&nbsp;&nbsp;[reset method](#reset-method-optional)   
 &nbsp;&nbsp;[Mandatory functions](#mandatory-functions-ios-watchos)   
 &nbsp;&nbsp;&nbsp;&nbsp;[APLConfigurationClass function](#aplconfigurationclass-function-mandatory)   

@@ -346,6 +346,7 @@ public class AppConfiguration extends Configuration {
 
     @IntPropertyListEdit(description = "Duration in days emails are available", minValue = 0, maxValue = 365, regularExpression = "^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", keys = {"7 days", "1 month", "1 Year"}, values = {7, 30, 365})
     public int availablityDuration;
+    ...
 ```
 
 > Appfigurate UI element example

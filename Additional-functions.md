@@ -32,7 +32,6 @@ public class Appfigurate {
 > Kotlin
 
 ```kotlin
-
 class Appfigurate {
     companion object {
         fun version(): String
@@ -61,12 +60,21 @@ APLAddConfigurationUpdatedListener(_Nonnull id<APLConfigurationUpdated> target)
 func APLAddConfigurationUpdatedListener(target: APLConfigurationUpdated)
 ```
 
-> Java/Kotlin
+> Java
 
 ```java
 public class Appfigurate {
     public static void addConfigurationUpdatedListener(@NonNull ConfigurationUpdated target)
     ...
+```
+
+> Kotlin
+
+```kotlin
+class Appfigurate {
+    companion object {
+        fun addConfigurationUpdatedListener(target: ConfigurationUpdated)
+        ...
 ```
 
 > Dart
@@ -196,12 +204,21 @@ void APLRemoveConfigurationUpdatedListener(_Nonnull id<APLConfigurationUpdated> 
 func APLRemoveConfigurationUpdatedListener(target: APLConfigurationUpdated)
 ```
 
-> Java/Kotlin
+> Java
 
 ```java
 public class Appfigurate {
     public static void removeConfigurationUpdatedListener(@NonNull ConfigurationUpdated target)
     ...
+```
+
+> Kotlin
+
+```kotlin
+class Appfigurate {
+    companion object {
+        fun removeConfigurationUpdatedListener(target: ConfigurationUpdated)
+        ...
 ```
 
 > Dart
@@ -290,12 +307,21 @@ void APLSetLogging(BOOL logging)
 func APLSetLogging(logging: Bool)
 ```
 
-> Java/Kotlin
+> Java
 
 ```java
 public class Appfigurate {
     public static void setLogging(boolean logging)
     ...
+```
+
+> Kotlin
+
+```kotlin
+class Appfigurate {
+    companion object {
+        fun setLogging(logging: Boolean)
+        ...
 ```
 
 > Dart

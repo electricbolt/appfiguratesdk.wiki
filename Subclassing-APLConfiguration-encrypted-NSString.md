@@ -306,7 +306,7 @@ The `String` property can be changed in Appfigurate by allowing the user to sele
 
  `... description = "url", encrypted = BuildConfig.ENCRYPTED, restart = ...`
 
-- You must implement a method with the same name as the property, but ending with `Values`. e.g. if your property name is `url`, your method must be named `urlValues`. The method must return a `HashMap<String, String>` of the possible property values.
+- You must implement a method with the same name as the property, but ending with `Values`. e.g. if your property name is `url`, your method must be named `urlValues`. The method must return a `Map<String, String>` of the possible property values.
 
 > Java example
 
@@ -316,8 +316,7 @@ import nz.co.electricbolt.appfiguratelibrary.annotations.EncryptedStringProperty
 
 public class AppConfiguration extends Configuration {
 
-    @EncryptedStringPropertyListEdit(description: "url", regularExpression = #"https://[\w\.-]+\.appfigurate.io/.*"#, encrypted = 
- BuildConfig.ENCRYPTED, restart = false)
+    @EncryptedStringPropertyListEdit(description: "url", regularExpression = #"https://[\w\.-]+\.appfigurate.io/.*"#, encrypted = BuildConfig.ENCRYPTED, restart = false)
     String url;
     
     static Map<String, String> _urlValues = new HashMap<>();
@@ -385,8 +384,7 @@ import nz.co.electricbolt.appfiguratelibrary.annotations.EncryptedStringProperty
 
 class AppConfiguration : Configuration() {
 
-    @EncryptedStringPropertyListEdit(description = "url", regularExpression = #"https://[\w\.-]+\.appfigurate.io/.*"#, encrypted = 
-BuildConfig.ENCRYPTED, restart = false)
+    @EncryptedStringPropertyListEdit(description = "url", regularExpression = #"https://[\w\.-]+\.appfigurate.io/.*"#, encrypted = BuildConfig.ENCRYPTED, restart = false)
     var url: String? = null
     
     companion object {

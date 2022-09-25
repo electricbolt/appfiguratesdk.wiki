@@ -21,7 +21,7 @@ NSString* _Nonnull APLVersion(void)
 func APLVersion() -> String
 ```
 
-> Java
+> Java/Kotlin
 
 ```java
 public class Appfigurate {
@@ -51,7 +51,7 @@ APLAddConfigurationUpdatedListener(_Nonnull id<APLConfigurationUpdated> target)
 func APLAddConfigurationUpdatedListener(target: APLConfigurationUpdated)
 ```
 
-> Java
+> Java/Kotlin
 
 ```java
 public class Appfigurate {
@@ -69,7 +69,7 @@ Registers a delegate method that will be called back when Appfigurate has update
 
 *Objective-C, Swift*: if an action was executed, the `NSNotification.userInfo[APLConfigurationUpdatedAction]` will be a `NSString` of the action name. If the configuration was being updated or reset, then `NSNotification.userInfo` will be `nil`.
 
-*Java, Dart*: if an action was executed, the `action` parameter will contain the action name. If the configuration was being updated or reset, then the `action` parameter will be `null`.
+*Java, Kotlin, Dart*: if an action was executed, the `action` parameter will contain the action name. If the configuration was being updated or reset, then the `action` parameter will be `null`.
 
 **:
 
@@ -131,6 +131,18 @@ Appfigurate.addConfigurationUpdatedListener((String action) -> {
 });
 ```
 
+> Kotlin example
+
+```kotlin
+Appfigurate.addConfigurationUpdatedListener { action: String? ->
+    if (action != null) {
+        println("Configuration updated by action $action")
+    } else {
+        println("Configuration updated")
+    }
+    (adapter as ConfigurationAdapter).notifyDataSetChanged()
+}```
+
 > Dart example
 
 ```dart
@@ -172,7 +184,7 @@ void APLRemoveConfigurationUpdatedListener(_Nonnull id<APLConfigurationUpdated> 
 func APLRemoveConfigurationUpdatedListener(target: APLConfigurationUpdated)
 ```
 
-> Java
+> Java/Kotlin
 
 ```java
 public class Appfigurate {
@@ -266,7 +278,7 @@ void APLSetLogging(BOOL logging)
 func APLSetLogging(logging: Bool)
 ```
 
-> Java
+> Java/Kotlin
 
 ```java
 public class Appfigurate {

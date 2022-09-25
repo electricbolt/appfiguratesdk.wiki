@@ -36,8 +36,7 @@ public class Appfigurate {
 class Appfigurate {
   companion object {
     fun version(): String
-  }
-}
+  ...
 ```
 
 > Dart

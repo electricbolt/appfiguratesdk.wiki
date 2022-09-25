@@ -38,6 +38,7 @@ class Appfigurate {
     fun version(): String
   }
 }
+```
 
 > Dart
 

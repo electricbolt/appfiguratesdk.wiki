@@ -13,6 +13,11 @@
 &nbsp;&nbsp;[Java float list implementation](#java-float-list-implementation)   
 &nbsp;&nbsp;[Java float editable list implementation](#java-float-editable-list-implementation)   
 
+&nbsp;&nbsp;[Kotlin Float slider implementation](#kotlin-float-slider-implementation)   
+&nbsp;&nbsp;[Kotlin Float editable implementation](#kotlin-float-editable-implementation)   
+&nbsp;&nbsp;[Kotlin Float list implementation](#kotlin-float-list-implementation)   
+&nbsp;&nbsp;[Kotlin Float editable list implementation](#kotlin-float-editable-list-implementation)   
+
 &nbsp;&nbsp;[Dart implementation](#dart-implementation)   
 
 ## Objective-C (iOS, watchOS)
@@ -269,7 +274,7 @@ import nz.co.electricbolt.appfiguratelibrary.annotations.IconSlider;
 
 public class AppConfiguration extends Configuration {
 
-    @FloatPropertySlider(minValue = 60.5f, max = 120.41f, sliderIcon = IconSlider.IconSliderVolume, description: "Clipping - decibels", restart: false)
+    @FloatPropertySlider(minValue = 60.5f, max = 120.41f, sliderIcon = IconSlider.IconSliderVolume, description = "Clipping - decibels", restart = false)
     public float maxDecibel;
     ...
 ```
@@ -290,8 +295,6 @@ The `float` property can be changed in Appfigurate using a text field between mi
 > Java example
 
 ```java
-import AppfigurateLibrary
-
 import nz.co.electricbolt.appfiguratelibrary.Configuration;
 import nz.co.electricbolt.appfiguratelibrary.annotations.FloatPropertyEdit;
 
@@ -324,7 +327,7 @@ import nz.co.electricbolt.appfiguratelibrary.annotations.FloatPropertyList;
 
 public class AppConfiguration extends Configuration {
 
-    @ FloatPropertyList(description = "Quality rating", keys = {"Low", "Average", "Excellent"}, values = {10.0f, 50.0f, 95.0f}, restart = false)
+    @FloatPropertyList(description = "Quality rating", keys = {"Low", "Average", "Excellent"}, values = {10.0f, 50.0f, 95.0f}, restart = false)
     public float rating;
     ...
 ```
@@ -352,6 +355,119 @@ public class AppConfiguration extends Configuration {
 
     @FloatPropertyListEdit(description = "Forward server time (days)", minValue = 0.0f, maxValue = 366.0f, regularExpression = "^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", keys = {"7 days", "1 month", "1 Year"}, values = {7.0f, 30.0f, 365.0f})
     public float forwardServerTime;
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/FloatListEdit.png" width="375" height="72"/>
+
+## Kotlin (Android)
+
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
+
+`Float` is a single-precision 4 byte floating-point type with an approximate range of 1.2E-38 to 3.4E+38. 
+
+The default value of a `Float` is 0.0f. You can change the default value of the property by assigning a new value in an overridden `reset` method.
+
+#### Kotlin Float slider implementation
+
+```kotlin
+@FloatPropertySlider(description, minValue, maxValue, sliderIcon, restart)
+var propertyName = 0.0f
+```
+
+The `Float` property can be changed in Appfigurate using a slider between minimum and maximum values. You can customize the minimum and maximum images using the `sliderIcon` parameter. If `restart` is `true`, then the app will be restarted if the property value changes.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.FloatPropertySlider
+import nz.co.electricbolt.appfiguratelibrary.annotations.IconSlider
+
+class AppConfiguration : Configuration() {
+
+    @FloatPropertySlider(minValue = 60.5f, max = 120.41f, sliderIcon = IconSlider.IconSliderVolume, description = "Clipping - decibels", restart = false)
+    var maxDecibel = 0.0f
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/FloatSlider.png" width="375" height="110"/>
+
+#### Kotlin Float editable implementation
+
+```kotlin
+@FloatPropertyEdit(description, minValue, maxValue, regularExpression, restart)
+var propertyName = 0.0f
+```
+
+The `Float` property can be changed in Appfigurate using a text field between minimum and maximum values, and an optional regular expression validating input. If `restart` is `true`, then the app will be restarted if the property value changes.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.FloatPropertyEdit
+
+class AppConfiguration : Configuration() {
+
+    @FloatPropertyEdit(description = "Shot accuracy", minValue = -2.1f, maxValue = 4.1f, regularExpression = "", restart = false)
+    var shotAccuracy = 0.0f
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/FloatEdit.png" width="375" height="74"/>
+
+#### Kotlin Float list implementation
+
+```kotlin
+@FloatPropertyList(description, keys, values, restart)
+var propertyName = 0.0f
+```
+
+The `Float` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. If `restart` is `true`, then the app will be restarted if the property value changes.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.FloatPropertyList
+
+class AppConfiguration : Configuration() {
+
+    @FloatPropertyList(description = "Quality rating", keys = ["Low", "Average", "Excellent"], values = [10.0f, 50.0f, 95.0f], restart = false)
+    var rating = 0.0f
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/FloatList.png" width="375" height="72"/>
+
+#### Kotlin Float editable list implementation
+
+```kotlin
+@FloatPropertyListEdit(description, regularExpression, minValue, maxValue, keys, values, restart)
+var propertyName = 0.0f
+```
+
+The `Float` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a text field between minimum and maximum values, and an optional regular expression validating input. If `restart` is `true`, then the app will be restarted if the property value changes.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.FloatPropertyListEdit
+
+class AppConfiguration : Configuration() {
+
+    @FloatPropertyListEdit(description = "Forward server time (days)", minValue = 0.0f, maxValue = 366.0f, regularExpression = "^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", keys = ["7 days", "1 month", "1 Year"], values = [7.0f, 30.0f, 365.0f])
+    var forwardServerTime = 0.0f
     ...
 ```
 

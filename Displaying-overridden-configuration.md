@@ -1,7 +1,7 @@
 It is useful to display the currently applied overridden configuration in your app. We suggest you display this on your app's home screen.
 
 
-The provided `APLConfigurationLabel` (Objective-C, Swift, Dart) or `nz.co.electricbolt.appfiguratelibrary.ConfigurationLabel` (Java) displays overridden configuration drawn in a vertical orientation attached to the left hand side of the screen as follows:
+The provided `APLConfigurationLabel` (Objective-C, Swift, Dart) or `nz.co.electricbolt.appfiguratelibrary.ConfigurationLabel` (Java, Kotlin) displays overridden configuration drawn in a vertical orientation attached to the left hand side of the screen as follows:
 
 <img src="Images/ConfigurationLabel.png" width="96" height="271"/>
 
@@ -27,7 +27,7 @@ override func viewDidLoad() {
 }
 ```
 
-> Java (Android) example:
+> Java/Kotlin (Android) example:
 
 Embed your original layout inside a `FrameLayout`. The `ConfigurationLabel` must come *after* the original layout for it to appear on top.
 
@@ -114,6 +114,17 @@ protected void onCreate(Bundle savedInstanceState) {
         label.text = Configuration.sharedConfiguration().modifications();
     });
 ...    
+```
+
+> Kotlin (Android) example:
+
+```kotlin
+override fun onCreate(savedInstanceState: Bundle?) {
+    super.onCreate(savedInstanceState)
+    Appfigurate.addConfigurationUpdatedListener { action: String? ->
+        label.text = Configuration.sharedConfiguration().modifications()
+    }
+...
 ```
 
 > Dart (Flutter) example:

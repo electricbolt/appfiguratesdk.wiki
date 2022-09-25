@@ -304,7 +304,7 @@ The `String` property can be changed in Appfigurate by allowing the user to sele
 
 - The `encrypted` parameter of `EncryptedStringPropertyListEdit` must be the result of calling `BuildConfig.ENCRYPTED`. e.g. 
 
- `... description = "url", encrypted = BuildConfig.ENCRYPTED, restart: ...`
+ `... description = "url", encrypted = BuildConfig.ENCRYPTED, restart = ...`
 
 - You must implement a method with the same name as the property, but ending with `Values`. e.g. if your property name is `url`, your method must be named `urlValues`. The method must return a `HashMap<String, String>` of the possible property values.
 
@@ -339,7 +339,7 @@ public class AppConfiguration extends Configuration {
 <img src="Images/EncryptedStringListEdit.png" width="375" height="72"/>
 
 
-## Java (Android)
+## Kotlin (Android)
 
 > :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
 
@@ -373,7 +373,7 @@ The `String` property can be changed in Appfigurate by allowing the user to sele
 
 - The `encrypted` parameter of `EncryptedStringPropertyListEdit` must be the result of calling `BuildConfig.ENCRYPTED`. e.g. 
 
- `... description = "url", encrypted = BuildConfig.ENCRYPTED, restart: ...`
+ `... description = "url", encrypted = BuildConfig.ENCRYPTED, restart = ...`
 
 - You must implement a method with the same name as the property, but ending with `Values`. e.g. if your property name is `url`, your method must be named `urlValues`. The method must return a `Map<String, String>` of the possible property values.
 

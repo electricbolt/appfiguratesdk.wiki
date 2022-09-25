@@ -372,7 +372,7 @@ The `String` property can be changed in Appfigurate by allowing the user to sele
 
 - The `encrypted` parameter of `EncryptedStringPropertyListEdit` must be the result of calling `BuildConfig.ENCRYPTED`. e.g. 
 
- `... description = "url", encrypted = BuildConfig.ENCRYPTED, restart = ...`
+    `... description = "url", encrypted = BuildConfig.ENCRYPTED, restart = ...`
 
 - You must implement a method with the same name as the property, but ending with `Values`. e.g. if your property name is `url`, your method must be named `urlValues`. The method must return a `Map<String, String>` of the possible property values.
 

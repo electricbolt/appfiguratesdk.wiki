@@ -4,6 +4,8 @@
 
 &nbsp;&nbsp;[Java boolean switch implementation](#java-boolean-switch-implementation)    
 
+&nbsp;&nbsp;[Kotlin boolean switch implementation](#kotlin-boolean-switch-implementation)    
+
 &nbsp;&nbsp;[Dart bool implementation](#dart-bool-implementation)    
 
 ## Objective-C (iOS, watchOS)
@@ -102,6 +104,34 @@ public class AppConfiguration extends Configuration {
 
     @BooleanProperty(description = "Enable debug logging to console", restart = false)
     public boolean logging;
+    ...
+```
+
+## Kotlin (Android)
+
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
+
+`Boolean` properties must be either `true` or `false`. The default value of a `Boolean` property is `false`. You can change the default value of the property by assigning a new value in an overridden `reset` method.
+
+#### Kotlin Boolean switch implementation
+
+```kotlin
+@BooleanProperty(description, restart)
+var propertyName = false
+```
+
+Allows the `Boolean` property to be changed in Appfigurate using a switch. If `restart` is `true`, then the app will be restarted if the property value changes.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.BooleanProperty
+
+public class AppConfiguration : Configuration() {
+
+    @BooleanProperty(description = "Enable debug logging to console", restart = false)
+    var logging = false
     ...
 ```
 

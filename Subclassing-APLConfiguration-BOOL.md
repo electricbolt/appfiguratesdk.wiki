@@ -107,6 +107,10 @@ public class AppConfiguration extends Configuration {
     ...
 ```
 
+> Appfigurate UI element example
+
+<img src="Images/UISwitch.png" width="375" height="72"/>
+
 ## Kotlin (Android)
 
 > :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
@@ -134,6 +138,10 @@ public class AppConfiguration : Configuration() {
     var logging = false
     ...
 ```
+
+> Appfigurate UI element example
+
+<img src="Images/UISwitch.png" width="375" height="72"/>
 
 ## Dart (Flutter for iOS, Flutter for Android)
 

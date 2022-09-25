@@ -13,6 +13,11 @@
 &nbsp;&nbsp;[Java double list implementation](#java-double-list-implementation)   
 &nbsp;&nbsp;[Java double editable list implementation](#java-double-editable-list-implementation)   
 
+&nbsp;&nbsp;[Kotlin Double slider implementation](#kotlin-double-slider-implementation)   
+&nbsp;&nbsp;[Kotlin Double editable implementation](#kotlin-double-editable-implementation)   
+&nbsp;&nbsp;[Kotlin Double list implementation](#kotlin-double-list-implementation)   
+&nbsp;&nbsp;[Kotlin Double editable list implementation](#kotlin-double-editable-list-implementation)   
+
 &nbsp;&nbsp;[Dart implementation](#dart-implementation)   
 
 ## Objective-C (iOS, watchOS)
@@ -268,7 +273,7 @@ import nz.co.electricbolt.appfiguratelibrary.annotations.IconSlider;
 
 public class AppConfiguration extends Configuration {
 
-    @DoublePropertySlider(minValue = 60.5, max = 120.41, sliderIcon = IconSlider.IconSliderVolume, description: "Clipping - decibels", restart: false)
+    @DoublePropertySlider(minValue = 60.5, max = 120.41, sliderIcon = IconSlider.IconSliderVolume, description = "Clipping - decibels", restart = false)
     public double maxDecibel;
     ...
 ```
@@ -289,8 +294,6 @@ The `double` property can be changed in Appfigurate using a text field between m
 > Java example
 
 ```java
-import AppfigurateLibrary
-
 import nz.co.electricbolt.appfiguratelibrary.Configuration;
 import nz.co.electricbolt.appfiguratelibrary.annotations.DoublePropertyEdit;
 
@@ -351,6 +354,119 @@ public class AppConfiguration extends Configuration {
 
     @DoublePropertyListEdit(description = "Forward server time (days)", minValue = 0.0, maxValue = 366.0, regularExpression = "^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", keys = {"7 days", "1 month", "1 Year"}, values = {7.0, 30.0, 365.0})
     public double forwardServerTime;
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/FloatListEdit.png" width="375" height="72"/>
+
+## Kotlin (Android)
+
+> :warning: Appfigurate 3 (supporting iOS, watchOS, Android and Flutter) is currently in closed beta. SDK and Documentation is  subject to change.
+
+`Double` is a double-precision 8 byte floating-point type with an approximate range of 2.3E-308 to 1.7E+308. 
+
+The default value of a `Double` is 0.0. You can change the default value of the property by assigning a new value in an overridden `reset` method.
+
+#### Kotlin Double slider implementation
+
+```kotlin
+@DoublePropertySlider(description, minValue, maxValue, sliderIcon, restart)
+var propertyName = 0.0
+```
+
+The `Double` property can be changed in Appfigurate using a slider between minimum and maximum values. You can customize the minimum and maximum images using the `sliderIcon` parameter. If `restart` is `true`, then the app will be restarted if the property value changes.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.DoublePropertySlider
+import nz.co.electricbolt.appfiguratelibrary.annotations.IconSlider
+
+class AppConfiguration : Configuration() {
+
+    @DoublePropertySlider(minValue = 60.5, max = 120.41, sliderIcon = IconSlider.IconSliderVolume, description = "Clipping - decibels", restart = false)
+    var maxDecibel = 0.0
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/FloatSlider.png" width="375" height="110"/>
+
+#### Kotlin Double editable implementation
+
+```kotlin
+@DoublePropertyEdit(description, minValue, maxValue, regularExpression, restart)
+var propertyName = 0.0
+```
+
+The `Double` property can be changed in Appfigurate using a text field between minimum and maximum values, and an optional regular expression validating input. If `restart` is `true`, then the app will be restarted if the property value changes.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.DoublePropertyEdit
+
+class AppConfiguration : Configuration() {
+
+    @DoublePropertyEdit(description = "Shot accuracy", minValue = -2.1, maxValue = 4.1, regularExpression = "", restart = false)
+    var shotAccuracy = 0.0
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/FloatEdit.png" width="375" height="74"/>
+
+#### Kotlin Double list implementation
+
+```java
+@DoublePropertyList(description, keys, values, restart)
+var propertyName = 0.0
+```
+
+The `Double` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. If `restart` is `true`, then the app will be restarted if the property value changes.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.DoublePropertyList
+
+class AppConfiguration : Configuration() {
+
+    @DoublePropertyList(description = "Quality rating", keys = ["Low", "Average", "Excellent"], values = [10.0, 50.0, 95.0], restart = false)
+    var rating = 0.0
+    ...
+```
+
+> Appfigurate UI element example
+
+<img src="Images/FloatList.png" width="375" height="72"/>
+
+#### Kotlin Double editable list implementation
+
+```kotlin
+@DoublePropertyListEdit(description, regularExpression, minValue, maxValue, keys, values, restart)
+var propertyName = 0.0
+```
+
+The `Double` property can be changed in Appfigurate by allowing the user to select from a predefined list of valid choices. The user can customize the list adding by additional values using a text field between minimum and maximum values, and an optional regular expression validating input. If `restart` is `true`, then the app will be restarted if the property value changes.
+
+> Kotlin example
+
+```kotlin
+import nz.co.electricbolt.appfiguratelibrary.Configuration
+import nz.co.electricbolt.appfiguratelibrary.annotations.DoublePropertyListEdit
+
+class AppConfiguration : Configuration() {
+
+    @DoublePropertyListEdit(description = "Forward server time (days)", minValue = 0.0, maxValue = 366.0, regularExpression = "^(0?[0-9]?[0-9]|[1-2][0-9][0-9]|3[0-5][0-9]|36[0-5])$", keys = ["7 days", "1 month", "1 Year"], values = [7.0, 30.0, 365.0])
+    var forwardServerTime = 0.0
     ...
 ```
 

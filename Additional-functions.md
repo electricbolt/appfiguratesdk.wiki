@@ -21,13 +21,23 @@ NSString* _Nonnull APLVersion(void)
 func APLVersion() -> String
 ```
 
-> Java/Kotlin
+> Java
 
 ```java
 public class Appfigurate {
     public static @NonNull String version()
     ...
 ```
+
+> Kotlin
+
+```kotlin
+
+class Appfigurate {
+  companion object {
+    fun version(): String
+  }
+}
 
 > Dart
 

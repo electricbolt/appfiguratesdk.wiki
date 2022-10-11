@@ -19,7 +19,7 @@ Java examples are in the git repository [appfiguratesdk-javaexample](https://git
 
 ### Kotlin (Android)
 
-Kotlin examples are in the git repository [appfiguratesdk-javaexample](https://github.com/electricbolt/appfiguratesdk-kotlinexample).
+Kotlin examples are in the git repository [appfiguratesdk-kotlinexample](https://github.com/electricbolt/appfiguratesdk-kotlinexample).
 
 ### Prerequisites
 

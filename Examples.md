@@ -1,4 +1,4 @@
-Examples that demonstrate the use of AppfigurateLibrary are available in both Objective-C and Swift languages:
+Examples that demonstrate the use of AppfigurateLibrary:
 
 ### Objective-C (iOS & watchOS)
 

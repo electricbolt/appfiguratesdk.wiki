@@ -7,7 +7,7 @@
 **[UPGRADE 2.2.1 to 3.0.0](Upgrade-guide#upgrading-appfigurate-sdk-221-to-300)**  
 
 **[INTEGRATION](integration)**  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Obj-C](integration#integrating-appfigurate-library-using-objective-c)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Objective-C](integration#integrating-appfigurate-library-using-objective-c)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Swift](integration#integrating-appfigurate-library-using-swift)  
 
 **[EXAMPLES](Examples)**  

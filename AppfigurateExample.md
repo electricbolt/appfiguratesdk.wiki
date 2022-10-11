@@ -42,7 +42,7 @@ We are now ready to apply the updated configuration to the AppfigurateExample ap
 <img src="Images/iOSExampleStep3.png" width="281" height="500"/>
 
 * The configuration is persisted to the keychain, and will reset to defaults after 7 days.
-* The `APLConfigurationLabel` on the left hand side of the view controller is optional. For more information see [displaying overridden configuration](Displaying_overridden_configuration).
+* The `APLConfigurationLabel` on the left hand side of the view controller is optional. For more information see [displaying overridden configuration](Displaying-overridden-configuration).
 
 #### Resetting configuration
 

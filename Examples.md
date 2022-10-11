@@ -1,6 +1,6 @@
 Examples that demonstrate the use of AppfigurateLibrary are available in both Objective-C and Swift languages:
 
-### Objective-C
+### Objective-C (iOS & watchOS)
 
 Objective-C examples are in the git repository [appfiguratesdk-objcexample](https://github.com/electricbolt/appfiguratesdk-objcexample).
 
@@ -9,9 +9,17 @@ Objective-C examples are in the git repository [appfiguratesdk-objcexample](http
 * [WatchExample](WatchExample) - watchOS app extension - embedded in AppfigurateExample
 * [WatchExample Intent Extension](WatchExample-Intent-Extension) - watchOS intent extension - embedded in WatchExample
 
-### Swift
+### Swift (iOS & watchOS)
 
 Swift examples are in the git repository [appfiguratesdk-swiftexample](https://github.com/electricbolt/appfiguratesdk-swiftexample), and have identical functionality to the Objective-C examples.
+
+### Java (Android)
+
+Java examples are in the git repository [appfiguratesdk-javaexample](https://github.com/electricbolt/appfiguratesdk-javaexample).
+
+### Kotlin (Android)
+
+Kotlin examples are in the git repository [appfiguratesdk-javaexample](https://github.com/electricbolt/appfiguratesdk-kotlinexample).
 
 ### Prerequisites
 

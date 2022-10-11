@@ -35,7 +35,7 @@
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[AndroidManifest.xml](Advanced-configuration#androidmanifestxml-configuration-android)  
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[WCSession](Advanced-configuration#wcsession-watchos)  
     &nbsp;&nbsp;&nbsp;&nbsp;[Additional functions](Additional-functions)  
-    &nbsp;&nbsp;&nbsp;&nbsp;[Display overridden config](Displaying_overridden_configuration)  
+    &nbsp;&nbsp;&nbsp;&nbsp;[Display overridden config](Displaying-overridden-configuration)  
 
 **SECURITY**  
     &nbsp;&nbsp;&nbsp;&nbsp;[Export compliance](Security-and-export-compliance)  

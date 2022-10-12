@@ -6,10 +6,9 @@
 **[UPGRADE 2.1.1 to 2.2.0](Upgrade-guide#upgrading-appfigurate-sdk-211-to-220)**  
 **[UPGRADE 2.2.1 to 3.0.0](Upgrade-guide#upgrading-appfigurate-sdk-221-to-300)**  
 
-**[INTEGRATION](integration)**  
-    &nbsp;&nbsp;&nbsp;&nbsp;**IOS/WATCHOS**  
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Objective-C](integration#integrating-appfigurate-library-using-objective-c)  
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Swift](integration#integrating-appfigurate-library-using-swift)  
+**[**IOS/WATCHOS LIBRARY INTEGRATION**](integration)**  
+        &nbsp;&nbsp;&nbsp;&nbsp;[Objective-C](integration#integrating-appfigurate-library-using-objective-c)  
+        &nbsp;&nbsp;&nbsp;&nbsp;[Swift](integration#integrating-appfigurate-library-using-swift)  
 
 **[EXAMPLES](Examples)**  
     &nbsp;&nbsp;&nbsp;&nbsp;[AppfigurateExample](AppfigurateExample)  

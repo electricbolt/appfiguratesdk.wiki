@@ -57,7 +57,7 @@ The Appfigurate Simulator app cannot be installed onto a real device, you must i
 
 ## Integrate Appfigurate Library
 
-Learn how to [integrate](integration) Appfigurate Library into your app using Swift Package Manager, CocoaPods, Carthage or manually using Objective-C or Swift.
+Learn how to [integrate](iOS-watchOS-Library-Integration) Appfigurate Library into your app using Swift Package Manager, CocoaPods, Carthage or manually using Objective-C or Swift.
 
 ## Guides
 

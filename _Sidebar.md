@@ -7,8 +7,8 @@
 **[UPGRADE 2.2.1 to 3.0.0](Upgrade-guide#upgrading-appfigurate-sdk-221-to-300)**  
 
 **[**IOS/WATCHOS LIBRARY INTEGRATION**](integration)**  
-        &nbsp;&nbsp;&nbsp;&nbsp;[Objective-C](integration#integrating-appfigurate-library-using-objective-c)  
-        &nbsp;&nbsp;&nbsp;&nbsp;[Swift](integration#integrating-appfigurate-library-using-swift)  
+        &nbsp;&nbsp;&nbsp;&nbsp;[Objective-C](iOS-watchOS-Library-Integration#integrating-appfigurate-library-using-objective-c)  
+        &nbsp;&nbsp;&nbsp;&nbsp;[Swift](iOS-watchOS-Library-Integration#integrating-appfigurate-library-using-swift)  
 
 **[EXAMPLES](Examples)**  
     &nbsp;&nbsp;&nbsp;&nbsp;[AppfigurateExample](AppfigurateExample)  
